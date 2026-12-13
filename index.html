@@ -1,4 +1,3 @@
-```html
 <!DOCTYPE html>
 <html lang="ar" dir="rtl" class="dark">
 <head>
@@ -219,7 +218,7 @@
       </div>
 
       <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
-        بياناتك تُحفظ في السحابة مباشرة ولا تُخزن على المتصفح. لربط اللابتوب والهاتف معاً، انسخ <strong>رابط المزامنة المباشر</strong> أو <strong>رمز المحفظة</strong> وافتحه في الجهاز الآخر:
+        بياناتك تُحفظ في السحابة مباشرة مع نسخة احتياطية على الجهاز. لربط اللابتوب والهاتف معاً، انسخ <strong>رابط المزامنة المباشر</strong> أو <strong>رمز المحفظة</strong> وافتحه في الجهاز الآخر:
       </p>
 
       <div class="space-y-2">
@@ -240,7 +239,7 @@
 
       <div class="pt-3 border-t border-white/10 space-y-2">
         <label class="block text-xs font-bold text-amber-300">3. الربط بمحفظة موجودة أو تعيين رمز خاص بك (للتنقل السهل بين اللابتوب والهاتف)</label>
-        <p class="text-[11px] text-slate-400">يمكنك كتابة اسم مخصص لك (مثل: <span class="font-mono text-amber-200">tariq2026</span>) في كلا الجهازين لربطهما فوراً دون الحاجة لنسخ روابط طويلة.</p>
+        <p class="text-[11px] text-slate-400">يمكنك كتابة اسم مخصص لك (مثل: <span class="font-mono text-amber-200">abdallah2026</span>) في كلا الجهازين لربطهما فوراً دون الحاجة لنسخ روابط طويلة.</p>
         <div class="flex items-center gap-2">
           <input type="text" id="join-wallet-input" placeholder="أدخل الرمز المشترك بين الجهازين..." class="w-full bg-black/50 border border-white/20 focus:border-amber-400 rounded-xl px-3 py-2 text-xs font-mono text-white focus:outline-none" />
           <button type="button" id="join-wallet-btn" class="px-4 py-2 rounded-xl bg-amber-500/25 hover:bg-amber-500/35 border border-amber-400/60 text-amber-100 text-xs font-extrabold whitespace-nowrap">ربط الآن</button>
@@ -1604,19 +1603,50 @@
 
     function resolveWorkspaceId() {
       const params = new URLSearchParams(window.location.search);
-      let wallet = (params.get('wallet') || '').trim().replace(/[^a-zA-Z0-9_-]/g, '');
+      let wallet = (params.get('wallet') || localStorage.getItem('my_wallet_active_id') || '').trim().replace(/[^a-zA-Z0-9_-]/g, '');
       if (!wallet) {
         wallet = 'w_' + Math.random().toString(36).substring(2, 10) + Date.now().toString(36).slice(-4);
-        try {
-          const newUrl = new URL(window.location.href);
-          newUrl.searchParams.set('wallet', wallet);
-          window.history.replaceState({}, '', newUrl.toString());
-        } catch (e) {}
       }
+      try {
+        localStorage.setItem('my_wallet_active_id', wallet);
+        const newUrl = new URL(window.location.href);
+        newUrl.searchParams.set('wallet', wallet);
+        window.history.replaceState({}, '', newUrl.toString());
+      } catch (e) {}
       return wallet;
     }
 
     let activeWorkspaceId = resolveWorkspaceId();
+
+    function saveLocalBackup() {
+      try {
+        localStorage.setItem(`my_wallet_cache_${activeWorkspaceId}`, JSON.stringify({
+          transactions: state.transactions,
+          investments: state.investments,
+          appCurrentValueUSD: state.appCurrentValueUSD,
+          fundValuesUSD: state.fundValuesUSD,
+          targetAllocations: state.targetAllocations,
+          goldPricePerGramUSD: state.goldPricePerGramUSD
+        }));
+      } catch (e) {}
+    }
+
+    function loadLocalBackup() {
+      try {
+        const raw = localStorage.getItem(`my_wallet_cache_${activeWorkspaceId}`);
+        if (!raw) return;
+        const data = JSON.parse(raw);
+        if (Array.isArray(data.transactions)) state.transactions = data.transactions;
+        if (Array.isArray(data.investments)) state.investments = data.investments;
+        if (typeof data.appCurrentValueUSD === 'number') state.appCurrentValueUSD = data.appCurrentValueUSD;
+        if (data.fundValuesUSD) state.fundValuesUSD = data.fundValuesUSD;
+        if (data.targetAllocations) state.targetAllocations = data.targetAllocations;
+        if (typeof data.goldPricePerGramUSD === 'number') state.goldPricePerGramUSD = data.goldPricePerGramUSD;
+      } catch (e) {}
+    }
+
+    loadLocalBackup();
+
     let pendingDeleteId = null;
     let invTimelineChart = null;
     let invDonutChart = null;
@@ -2148,6 +2178,7 @@
     // دوال العرض والتحديث لكافة التبويبات
     // =========================================================================
     function renderAll() {
+      saveLocalBackup();
       const months = getAvailableMonths();
       const bankSel = document.getElementById('banks-month-select');
       if (bankSel) {
@@ -3035,7 +3066,7 @@
       syncSubCategoriesForMain(editMainEl, editSubEl, tx.subCategory || null);
       document.getElementById('edit-amount').value = tx.amount || 0;
       document.getElementById('edit-method').value = tx.method || 'نقداً (الكاش)';
-      document.getElementById('edit-counterparty').value = tx.counterparty || 'نفسه / شخصي';
+      document.getElementById('edit-counterparty').value = tx.counterparty || 'أنا';
       document.getElementById('edit-status').value = tx.status || 'مكتمل (تم)';
 
       const modal = document.getElementById('edit-modal');
@@ -3276,7 +3307,7 @@
         if (!window.cloudBridge.ready) {
           state.transactions.unshift(newTx);
           renderAll();
-          showToast('تم حفظ الحركة في الجلسة الحالية.');
+          showToast('تم حفظ الحركة على الجهاز بنجاح.');
           return;
         }
 
@@ -3285,7 +3316,9 @@
           showToast('✅ تم حفظ الحركة ومزامنتها سحابياً.');
         } catch (err) {
           console.error(err);
-          showToast('تعذر الحفظ في السحابة.', 'danger');
+          state.transactions.unshift(newTx);
+          renderAll();
+          showToast('تم الحفظ محلياً (تعذرت المزامنة السحابية).', 'info');
         }
       });
 
@@ -3480,7 +3513,7 @@
           subCategory: 'عوائد أدوات مالية',
           amount: Number(jodEquiv.toFixed(2)),
           method: payMethod.includes('بنك الاتحاد') ? payMethod : 'بنك الاتحاد (دينار)',
-          counterparty: 'منصة استثمار',
+          counterparty: 'بنك/استثمار',
           status: 'مكتمل (تم)'
         } : null;
 
@@ -3682,10 +3715,14 @@
         }
         activeWorkspaceId = raw;
         try {
+          localStorage.setItem('my_wallet_active_id', activeWorkspaceId);
           const newUrl = new URL(window.location.href);
           newUrl.searchParams.set('wallet', activeWorkspaceId);
           window.history.replaceState({}, '', newUrl.toString());
         } catch (e) {}
+
+        loadLocalBackup();
+        renderAll();
 
         if (window.cloudBridge.switchWorkspace) {
           window.cloudBridge.switchWorkspace(activeWorkspaceId);
@@ -3709,13 +3746,17 @@
     import { getAuth, signInAnonymously, signInWithCustomToken } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
     import { getFirestore, collection, doc, addDoc, updateDoc, deleteDoc, setDoc, onSnapshot } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
 
-    const appId = typeof __app_id !== 'undefined' ? __app_id : 'finance-cloud-tracker';
-    let firebaseConfig = null;
-    try {
-      if (typeof __firebase_config !== 'undefined' && __firebase_config) {
-        firebaseConfig = JSON.parse(__firebase_config);
-      }
-    } catch (e) {}
+    const appId = typeof __app_id !== 'undefined' ? __app_id : 'my-wallet-cloud';
+    const firebaseConfig = {
+      apiKey: "AIzaSyCkFGuMDYUjPve4mxOIjrj27NOAfEuw2LA",
+      authDomain: "my--wallet-8f566.firebaseapp.com",
+      databaseURL: "https://my--wallet-8f566-default-rtdb.firebaseio.com",
+      projectId: "my--wallet-8f566",
+      storageBucket: "my--wallet-8f566.firebasestorage.app",
+      messagingSenderId: "267548204781",
+      appId: "1:267548204781:web:cf7d0d5095e88b7a9bb6e4",
+      measurementId: "G-3GFYCWHZ75"
+    };
 
     let db = null;
     let currentUser = null;
@@ -3743,6 +3784,8 @@
         renderAll();
       }, err => {
         console.error(err);
+        if (statusText) statusText.textContent = 'حفظ تلقائي على الجهاز';
+        if (statusDot) statusDot.className = 'w-2 h-2 rounded-full bg-amber-400';
       });
 
       unsubInv = onSnapshot(getInvCol(wid), snap => {
@@ -3774,11 +3817,6 @@
     async function startCloud() {
       const statusText = document.getElementById('cloud-status-text');
       const statusDot = document.getElementById('cloud-status-dot');
-      if (!firebaseConfig) {
-        if (statusText) statusText.textContent = 'وضع الجلسة الفورية';
-        if (statusDot) statusDot.className = 'w-2 h-2 rounded-full bg-amber-400';
-        return;
-      }
 
       try {
         const app = initializeApp(firebaseConfig);
@@ -3791,7 +3829,10 @@
           await signInAnonymously(auth);
         }
         currentUser = auth.currentUser;
-        if (!currentUser) return;
+        if (!currentUser) {
+          if (statusText) statusText.textContent = 'حفظ تلقائي على الجهاز';
+          return;
+        }
 
         window.cloudBridge = {
           ready: true,
@@ -3811,7 +3852,8 @@
         subscribeWorkspace(activeWorkspaceId);
       } catch (e) {
         console.error(e);
-        if (statusText) statusText.textContent = 'وضع الجلسة الفورية';
+        if (statusText) statusText.textContent = 'حفظ تلقائي على الجهاز';
+        if (statusDot) statusDot.className = 'w-2 h-2 rounded-full bg-amber-400';
       }
     }
 
@@ -3819,4 +3861,3 @@
   </script>
 </body>
 </html>
-```
