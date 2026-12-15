@@ -34,6 +34,7 @@
       overflow-x: hidden;
     }
 
+    /* خلفيات متوهجة ديناميكية حسب التبويب النشط */
     body[data-theme="entry"] {
       background-image:
         radial-gradient(circle at 85% 10%, rgba(16, 185, 129, 0.24), transparent 42%),
@@ -75,6 +76,7 @@
         radial-gradient(circle at 15% 85%, rgba(219, 39, 119, 0.18), transparent 45%);
     }
 
+    /* البطاقات الزجاجية المتوهجة (Glassmorphism + Neon Glow) */
     .glass-card {
       background: linear-gradient(145deg, rgba(16, 20, 42, 0.88), rgba(10, 13, 28, 0.94));
       border: 1px solid rgba(255, 255, 255, 0.12);
@@ -82,16 +84,44 @@
       transition: border-color 0.25s ease, box-shadow 0.25s ease;
     }
 
-    .glow-emerald { border-color: rgba(52, 211, 153, 0.42); box-shadow: 0 0 28px -6px rgba(16, 185, 129, 0.34); }
-    .glow-sky { border-color: rgba(56, 189, 248, 0.42); box-shadow: 0 0 28px -6px rgba(14, 165, 233, 0.34); }
-    .glow-blue { border-color: rgba(96, 165, 250, 0.42); box-shadow: 0 0 28px -6px rgba(59, 130, 246, 0.34); }
-    .glow-amber { border-color: rgba(251, 191, 36, 0.44); box-shadow: 0 0 28px -6px rgba(245, 158, 11, 0.35); }
-    .glow-orange { border-color: rgba(251, 146, 60, 0.46); box-shadow: 0 0 28px -6px rgba(249, 115, 22, 0.36); }
-    .glow-purple { border-color: rgba(192, 132, 252, 0.46); box-shadow: 0 0 28px -6px rgba(168, 85, 247, 0.36); }
-    .glow-cyan { border-color: rgba(34, 211, 238, 0.44); box-shadow: 0 0 28px -6px rgba(6, 182, 212, 0.35); }
-    .glow-pink { border-color: rgba(244, 114, 182, 0.44); box-shadow: 0 0 28px -6px rgba(236, 72, 153, 0.34); }
-    .glow-red { border-color: rgba(248, 113, 113, 0.44); box-shadow: 0 0 28px -6px rgba(239, 68, 68, 0.34); }
+    .glow-emerald {
+      border-color: rgba(52, 211, 153, 0.42);
+      box-shadow: 0 0 28px -6px rgba(16, 185, 129, 0.34);
+    }
+    .glow-sky {
+      border-color: rgba(56, 189, 248, 0.42);
+      box-shadow: 0 0 28px -6px rgba(14, 165, 233, 0.34);
+    }
+    .glow-blue {
+      border-color: rgba(96, 165, 250, 0.42);
+      box-shadow: 0 0 28px -6px rgba(59, 130, 246, 0.34);
+    }
+    .glow-amber {
+      border-color: rgba(251, 191, 36, 0.44);
+      box-shadow: 0 0 28px -6px rgba(245, 158, 11, 0.35);
+    }
+    .glow-orange {
+      border-color: rgba(251, 146, 60, 0.46);
+      box-shadow: 0 0 28px -6px rgba(249, 115, 22, 0.36);
+    }
+    .glow-purple {
+      border-color: rgba(192, 132, 252, 0.46);
+      box-shadow: 0 0 28px -6px rgba(168, 85, 247, 0.36);
+    }
+    .glow-cyan {
+      border-color: rgba(34, 211, 238, 0.44);
+      box-shadow: 0 0 28px -6px rgba(6, 182, 212, 0.35);
+    }
+    .glow-pink {
+      border-color: rgba(244, 114, 182, 0.44);
+      box-shadow: 0 0 28px -6px rgba(236, 72, 153, 0.34);
+    }
+    .glow-red {
+      border-color: rgba(248, 113, 113, 0.44);
+      box-shadow: 0 0 28px -6px rgba(239, 68, 68, 0.34);
+    }
 
+    /* كبسولات النيون المضيئة */
     .neon-pill {
       display: inline-flex;
       align-items: center;
@@ -103,23 +133,78 @@
       border-width: 1px;
       white-space: nowrap;
     }
-    .pill-emerald { background: rgba(16, 185, 129, 0.25); color: #a7f3d0; border-color: rgba(52, 211, 153, 0.8); box-shadow: 0 0 14px rgba(16, 185, 129, 0.45); }
-    .pill-green-bright { background: rgba(34, 197, 94, 0.26); color: #bbf7d0; border-color: rgba(74, 222, 128, 0.82); box-shadow: 0 0 14px rgba(34, 197, 94, 0.45); }
-    .pill-red { background: rgba(239, 68, 68, 0.26); color: #fecaca; border-color: rgba(248, 113, 113, 0.82); box-shadow: 0 0 14px rgba(239, 68, 68, 0.45); }
-    .pill-blue { background: rgba(59, 130, 246, 0.26); color: #bfdbfe; border-color: rgba(96, 165, 250, 0.82); box-shadow: 0 0 14px rgba(59, 130, 246, 0.45); }
-    .pill-cyan { background: rgba(6, 182, 212, 0.26); color: #a5f3fc; border-color: rgba(34, 211, 238, 0.82); box-shadow: 0 0 14px rgba(6, 182, 212, 0.45); }
-    .pill-amber { background: rgba(245, 158, 11, 0.26); color: #fde68a; border-color: rgba(251, 191, 36, 0.82); box-shadow: 0 0 14px rgba(245, 158, 11, 0.45); }
-    .pill-orange { background: rgba(249, 115, 22, 0.28); color: #fed7aa; border-color: rgba(251, 146, 60, 0.85); box-shadow: 0 0 14px rgba(249, 115, 22, 0.48); }
-    .pill-purple { background: rgba(168, 85, 247, 0.30); color: #e9d5ff; border-color: rgba(192, 132, 252, 0.85); box-shadow: 0 0 14px rgba(168, 85, 247, 0.50); }
-    .pill-pink { background: rgba(236, 72, 153, 0.26); color: #fbcfe8; border-color: rgba(244, 114, 182, 0.82); box-shadow: 0 0 14px rgba(236, 72, 153, 0.45); }
+    .pill-emerald {
+      background: rgba(16, 185, 129, 0.25);
+      color: #a7f3d0;
+      border-color: rgba(52, 211, 153, 0.8);
+      box-shadow: 0 0 14px rgba(16, 185, 129, 0.45);
+    }
+    .pill-green-bright {
+      background: rgba(34, 197, 94, 0.26);
+      color: #bbf7d0;
+      border-color: rgba(74, 222, 128, 0.82);
+      box-shadow: 0 0 14px rgba(34, 197, 94, 0.45);
+    }
+    .pill-red {
+      background: rgba(239, 68, 68, 0.26);
+      color: #fecaca;
+      border-color: rgba(248, 113, 113, 0.82);
+      box-shadow: 0 0 14px rgba(239, 68, 68, 0.45);
+    }
+    .pill-blue {
+      background: rgba(59, 130, 246, 0.26);
+      color: #bfdbfe;
+      border-color: rgba(96, 165, 250, 0.82);
+      box-shadow: 0 0 14px rgba(59, 130, 246, 0.45);
+    }
+    .pill-cyan {
+      background: rgba(6, 182, 212, 0.26);
+      color: #a5f3fc;
+      border-color: rgba(34, 211, 238, 0.82);
+      box-shadow: 0 0 14px rgba(6, 182, 212, 0.45);
+    }
+    .pill-amber {
+      background: rgba(245, 158, 11, 0.26);
+      color: #fde68a;
+      border-color: rgba(251, 191, 36, 0.82);
+      box-shadow: 0 0 14px rgba(245, 158, 11, 0.45);
+    }
+    .pill-orange {
+      background: rgba(249, 115, 22, 0.28);
+      color: #fed7aa;
+      border-color: rgba(251, 146, 60, 0.85);
+      box-shadow: 0 0 14px rgba(249, 115, 22, 0.48);
+    }
+    .pill-purple {
+      background: rgba(168, 85, 247, 0.30);
+      color: #e9d5ff;
+      border-color: rgba(192, 132, 252, 0.85);
+      box-shadow: 0 0 14px rgba(168, 85, 247, 0.50);
+    }
+    .pill-pink {
+      background: rgba(236, 72, 153, 0.26);
+      color: #fbcfe8;
+      border-color: rgba(244, 114, 182, 0.82);
+      box-shadow: 0 0 14px rgba(236, 72, 153, 0.45);
+    }
 
-    select option { background-color: #0e1022; color: #f8fafc; }
-    .no-scrollbar::-webkit-scrollbar { display: none; }
-    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    select option {
+      background-color: #0e1022;
+      color: #f8fafc;
+    }
+
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
   </style>
 </head>
 <body data-theme="entry" class="antialiased selection:bg-purple-500/40 selection:text-white">
 
+  <!-- إشعارات منبثقة -->
   <div id="toast-container" class="fixed bottom-5 left-5 z-50 flex flex-col gap-2 pointer-events-none"></div>
 
   <!-- نافذة ربط الأجهزة السحابية -->
@@ -135,10 +220,6 @@
       <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
         بياناتك تُحفظ في السحابة مباشرة مع نسخة احتياطية على الجهاز. لربط اللابتوب والهاتف معاً، انسخ <strong>رابط المزامنة المباشر</strong> أو <strong>رمز المحفظة</strong> وافتحه في الجهاز الآخر:
       </p>
-
-      <div id="cloud-diag-hint" class="p-3 rounded-xl bg-amber-500/10 border border-amber-400/30 text-[11px] text-amber-200 leading-relaxed">
-        حالة اتصال Firebase يتم التحقق منها الآن...
-      </div>
 
       <div class="space-y-2">
         <label class="block text-xs font-bold text-cyan-300">1. رمز المحفظة السحابية الحالي</label>
@@ -268,6 +349,7 @@
         </div>
       </div>
 
+      <!-- شريط التبويبات الثمانية -->
       <nav class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1" aria-label="التبويبات الرئيسية">
         <button type="button" data-tab="entry" onclick="window.switchTab('entry')" class="tab-btn px-3.5 py-2 rounded-xl text-xs font-extrabold border border-emerald-400/60 bg-emerald-500/25 text-emerald-100 shadow-[0_0_16px_rgba(16,185,129,0.35)] whitespace-nowrap transition">
           🟢 مدخل إدخال البيانات
@@ -299,7 +381,9 @@
 
   <main class="max-w-7xl mx-auto px-3 sm:px-6 py-6 space-y-8">
 
-    <!-- 1. تبويب مدخل إدخال البيانات -->
+    <!-- =========================================================================
+         1. تبويب مدخل إدخال البيانات (الأخضر)
+         ========================================================================= -->
     <section id="view-entry" class="sheet-view space-y-5">
       <div class="flex justify-center">
         <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full glass-card glow-emerald text-xs sm:text-sm font-bold text-emerald-200">
@@ -309,6 +393,7 @@
         </div>
       </div>
 
+      <!-- شريط ملخص الأرصدة اللحظي أعلى نموذج الإدخال -->
       <div id="entry-live-balances-bar" class="max-w-4xl mx-auto grid grid-cols-2 lg:grid-cols-4 gap-3"></div>
 
       <form id="entry-form" class="glass-card glow-emerald rounded-3xl max-w-4xl mx-auto p-5 sm:p-8 space-y-5">
@@ -382,6 +467,7 @@
           </button>
         </div>
 
+        <!-- أزرار الإدخال السريع بضغطة واحدة في أسفل مدخل البيانات -->
         <div class="pt-4 border-t border-white/10 space-y-2.5">
           <div class="flex items-center justify-between">
             <span class="text-xs font-extrabold text-emerald-300 flex items-center gap-1.5">⚡ قوالب الإدخال السريع (اضغط لتعبئة الحقول تلقائياً)</span>
@@ -417,7 +503,9 @@
       </form>
     </section>
 
-    <!-- 2. تبويب سجل البيانات -->
+    <!-- =========================================================================
+         2. تبويب سجل البيانات (الأزرق السماوي)
+         ========================================================================= -->
     <section id="view-ledger" class="sheet-view hidden space-y-5">
       <div class="glass-card glow-sky rounded-3xl p-5 sm:p-6 space-y-4">
         <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 border-b border-white/10 pb-4">
@@ -457,7 +545,9 @@
       </div>
     </section>
 
-    <!-- 3. تبويب البنوك والبطاقات -->
+    <!-- =========================================================================
+         3. تبويب البنوك والبطاقات (الأزرق)
+         ========================================================================= -->
     <section id="view-banks" class="sheet-view hidden space-y-6">
       <div class="flex flex-wrap items-center justify-between gap-3">
         <div>
@@ -495,7 +585,9 @@
       </div>
     </section>
 
-    <!-- 4. تبويب تتبع الذمم والديون -->
+    <!-- =========================================================================
+         4. تبويب تتبع الذمم والديون (الأصفر الكهرماني)
+         ========================================================================= -->
     <section id="view-debts" class="sheet-view hidden space-y-6">
       <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
         <div class="glass-card glow-amber rounded-2xl p-5">
@@ -512,6 +604,7 @@
         </div>
       </div>
 
+      <!-- مربع التسديد التلقائي من الأقدم للأحدث (FIFO) خاص بتبويب الديون -->
       <div class="glass-card glow-amber rounded-3xl p-5 sm:p-6 space-y-4">
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-white/10 pb-3">
           <div>
@@ -581,7 +674,9 @@
       </div>
     </section>
 
-    <!-- 5. تبويب استثمارات وأصول -->
+    <!-- =========================================================================
+         5. تبويب استثمارات وأصول (البرتقالي المتوهج)
+         ========================================================================= -->
     <section id="view-investments" class="sheet-view hidden space-y-6">
       <div class="glass-card glow-orange rounded-3xl p-5 sm:p-6 flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div>
@@ -594,11 +689,12 @@
         </div>
       </div>
 
+      <!-- بطاقات مؤشرات المحفظة الأربعة -->
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <div class="glass-card glow-orange rounded-2xl p-5">
           <p class="text-xs font-bold text-slate-300">إجمالي المبلغ المستثمر (شامل الأرباح)</p>
           <p id="inv-kpi-invested" class="text-2xl font-black text-orange-300 mt-1">$0.00</p>
-          <p id="inv-kpi-invested-sub" class="text-[11px] text-slate-400 mt-1">المبلغ المستثمر الصافي (بعد العمولة)</p>
+          <p id="inv-kpi-invested-sub" class="text-[11px] text-slate-400 mt-1">رأس المال: $0.00 | أرباح: $0.00</p>
         </div>
 
         <div class="glass-card glow-amber rounded-2xl p-5">
@@ -620,6 +716,7 @@
         </div>
       </div>
 
+      <!-- بوصلة الانضباط ومتابعة المراحل -->
       <div class="glass-card glow-orange rounded-3xl p-5 sm:p-6 space-y-4">
         <h3 class="text-base font-extrabold text-white">🎯 بوصلة الانضباط: متابعة مراحل الخطة الاستثمارية</h3>
         <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
@@ -667,6 +764,7 @@
         </div>
       </div>
 
+      <!-- نموذج إدخال الحركة الاستثمارية + الرسوم البيانية -->
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
         <form id="inv-tx-form" class="lg:col-span-5 glass-card glow-orange rounded-3xl p-5 sm:p-6 space-y-4 h-fit">
           <div class="flex items-center justify-between border-b border-white/10 pb-3">
@@ -781,6 +879,7 @@
         </div>
       </div>
 
+      <!-- تحليل العمولة + قيمة الصناديق + التوزيع المستهدف -->
       <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
         <div class="glass-card glow-orange rounded-3xl p-5 space-y-2">
           <h3 class="text-base font-extrabold text-white">💸 تحليل أثر العمولة</h3>
@@ -801,6 +900,7 @@
         </div>
       </div>
 
+      <!-- حاسبة الزكاة الشرعية المخصصة للمحفظة الاستثمارية -->
       <div class="glass-card glow-emerald rounded-3xl p-5 sm:p-6 space-y-4">
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-white/10 pb-3">
           <div>
@@ -837,6 +937,7 @@
         </div>
       </div>
 
+      <!-- سجل الحركات الاستثمارية -->
       <div class="glass-card glow-orange rounded-3xl p-5 sm:p-6 space-y-4">
         <h3 class="text-base sm:text-lg font-extrabold text-white">📒 سجل العمليات الاستثمارية</h3>
         <div class="overflow-x-auto rounded-2xl border border-white/10">
@@ -859,7 +960,9 @@
       </div>
     </section>
 
-    <!-- 6. تبويب لوحة التحكم -->
+    <!-- =========================================================================
+         6. تبويب لوحة التحكم (البنفسجي المتوهج)
+         ========================================================================= -->
     <section id="view-dashboard" class="sheet-view hidden space-y-6">
       <div class="glass-card glow-purple rounded-3xl p-5 sm:p-6 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
         <div>
@@ -875,6 +978,7 @@
         </div>
       </div>
 
+      <!-- 1. البطاقات الخمسة الأساسية (فصل السيولة النقدية والبنكية) -->
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
         <div class="glass-card glow-purple rounded-2xl p-4">
           <p class="text-xs font-bold text-slate-300">صافي الثروة الكلي</p>
@@ -907,11 +1011,12 @@
         </div>
       </div>
 
+      <!-- 2. بطاقات مؤشرات المحفظة الأربعة (النسخة المتزامنة في لوحة التحكم) -->
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <div class="glass-card glow-orange rounded-2xl p-5">
           <p class="text-xs font-bold text-slate-300">إجمالي المبلغ المستثمر (شامل الأرباح)</p>
           <p id="dash-inv-invested" class="text-2xl font-black text-orange-300 mt-1">0.00 د.أ</p>
-          <p id="dash-inv-invested-sub" class="text-[11px] text-slate-400 mt-1">المبلغ المستثمر الصافي (بعد العمولة)</p>
+          <p id="dash-inv-invested-sub" class="text-[11px] text-slate-400 mt-1">رأس المال: 0.00 د.أ | أرباح: 0.00 د.أ</p>
         </div>
 
         <div class="glass-card glow-amber rounded-2xl p-5">
@@ -933,6 +1038,7 @@
         </div>
       </div>
 
+      <!-- 3. بوصلة الانضباط لمتابعة المراحل الاستثمارية (في لوحة التحكم) -->
       <div class="glass-card glow-purple rounded-3xl p-5 sm:p-6 space-y-4">
         <h3 class="text-base font-extrabold text-white">🎯 بوصلة الانضباط: متابعة مراحل الخطة الاستثمارية</h3>
         <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
@@ -980,6 +1086,7 @@
         </div>
       </div>
 
+      <!-- 4. منحنى نمو المحفظة + توزيع الأصول الفعلي (في لوحة التحكم) -->
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
         <div class="lg:col-span-7 glass-card glow-purple rounded-3xl p-5 sm:p-6">
           <div class="flex items-center justify-between mb-3">
@@ -1002,6 +1109,7 @@
         </div>
       </div>
 
+      <!-- 5. قسم الإيرادات والمصروفات الشهرية (قائمة اختيار الشهر + رسم بياني جنباً إلى جنب + جداول الشهر) -->
       <div class="glass-card glow-purple rounded-3xl p-5 sm:p-6 space-y-5">
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-white/10 pb-4">
           <div>
@@ -1014,6 +1122,7 @@
           </div>
         </div>
 
+        <!-- الرسم البياني العمودي: الإيرادات والمصروفات جنباً إلى جنب -->
         <div class="bg-black/30 border border-white/10 rounded-2xl p-4">
           <h4 class="text-xs font-bold text-slate-300 mb-3">مقارنة الإيرادات والمصروفات عبر الأشهر (جنباً إلى جنب)</h4>
           <div class="relative w-full h-60">
@@ -1021,6 +1130,7 @@
           </div>
         </div>
 
+        <!-- جداول الإيرادات والمصروفات الخاصة بالشهر المختار -->
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
           <div class="bg-black/40 border border-emerald-400/30 rounded-2xl overflow-hidden">
             <div class="p-3.5 bg-emerald-500/10 border-b border-emerald-400/20 flex items-center justify-between">
@@ -1064,8 +1174,2690 @@
         </div>
       </div>
 
+      <!-- 5.5 التحليل الدائري الشامل: توزيع المصروفات + توزيع الإيرادات + تحليل الديون -->
       <div class="glass-card glow-purple rounded-3xl p-5 sm:p-6 space-y-5">
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-white/10 pb-3">
           <div>
             <h3 class="text-lg font-black text-white">🎯 التحليل الدائري الشامل (المصروفات • الإيرادات • الديون)</h3>
-            <p class="text-xs text-slate-400">تفصيل بصري لنسب الإنفاق ومصاد
+            <p class="text-xs text-slate-400">تفصيل بصري لنسب الإنفاق ومصادر الدخل وميزان الذمم للشهر المختار والوضع العام.</p>
+          </div>
+          <span id="dash-mom-comparison-badge" class="neon-pill pill-cyan">مقارنة الشهر السابق</span>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-5">
+          <!-- 1. توزيع المصروفات -->
+          <div class="bg-black/40 border border-red-400/25 rounded-2xl p-4 space-y-3">
+            <h4 class="text-sm font-extrabold text-red-200 text-center">📤 توزيع المصروفات حسب الفئة</h4>
+            <div class="relative h-44">
+              <canvas id="dash-expense-donut"></canvas>
+            </div>
+            <div id="dash-expense-breakdown" class="space-y-1.5 text-xs"></div>
+          </div>
+
+          <!-- 2. توزيع الإيرادات -->
+          <div class="bg-black/40 border border-emerald-400/25 rounded-2xl p-4 space-y-3">
+            <h4 class="text-sm font-extrabold text-emerald-200 text-center">📥 توزيع الإيرادات حسب المصدر</h4>
+            <div class="relative h-44">
+              <canvas id="dash-income-donut"></canvas>
+            </div>
+            <div id="dash-income-breakdown" class="space-y-1.5 text-xs"></div>
+          </div>
+
+          <!-- 3. تحليل الذمم والديون -->
+          <div class="bg-black/40 border border-amber-400/25 rounded-2xl p-4 space-y-3">
+            <h4 class="text-sm font-extrabold text-amber-200 text-center">⚖️ ميزان الذمم والديون</h4>
+            <div class="relative h-44">
+              <canvas id="dash-debts-donut"></canvas>
+            </div>
+            <div id="dash-debts-breakdown" class="space-y-1.5 text-xs"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 6. محاكي الوصول إلى هدف 2031 وأسعار الصرف -->
+      <div class="glass-card glow-purple rounded-3xl p-5 sm:p-6 space-y-4">
+        <h3 class="text-base sm:text-lg font-extrabold text-white">🔮 محاكي الوصول إلى هدف 2031 (87,500 AED)</h3>
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-center">
+          <div class="lg:col-span-5 space-y-3">
+            <div class="grid grid-cols-2 gap-3">
+              <div>
+                <label class="block text-xs font-bold text-slate-300 mb-1">الدفعة الشهرية ($)</label>
+                <input type="number" id="sim-monthly" step="0.5" min="0" value="13" class="w-full bg-black/50 border border-white/15 focus:border-purple-400 rounded-xl px-3 py-2 text-sm text-white focus:outline-none" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-slate-300 mb-1">العائد السنوي (%)</label>
+                <input type="number" id="sim-return" step="0.1" min="0" value="4.8" class="w-full bg-black/50 border border-white/15 focus:border-purple-400 rounded-xl px-3 py-2 text-sm text-white focus:outline-none" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-slate-400 mb-1">سعر الدولار مقابل الدينار</label>
+                <input type="number" id="rate-usd-jod" step="0.001" min="0.1" value="0.709" class="w-full bg-black/50 border border-white/15 rounded-xl px-3 py-1.5 text-xs text-white focus:outline-none" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-slate-400 mb-1">سعر الدولار مقابل الدرهم</label>
+                <input type="number" id="rate-usd-aed" step="0.0001" min="0.1" value="3.6725" class="w-full bg-black/50 border border-white/15 rounded-xl px-3 py-1.5 text-xs text-white focus:outline-none" />
+              </div>
+            </div>
+            <div id="sim-summary-box" class="p-3.5 rounded-2xl bg-black/50 border border-purple-400/30 text-xs space-y-1.5"></div>
+          </div>
+
+          <div class="lg:col-span-7">
+            <div class="relative w-full h-56">
+              <canvas id="dash-proj-chart"></canvas>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         7. تبويب التقرير الشهري الشامل (الأزرق الفيروزي)
+         ========================================================================= -->
+    <section id="view-report" class="sheet-view hidden space-y-6">
+      <div class="glass-card glow-cyan rounded-3xl p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div>
+          <h2 class="text-xl sm:text-2xl font-black text-white">📑 التقرير المالي الشهري المختصر</h2>
+          <p class="text-xs text-slate-300 mt-1">اختر الشهر لاستخراج ملخص متكامل للإيرادات، المصروفات، السيولة، الذمم، وحالة الاستثمار.</p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2.5">
+          <select id="report-month-select" class="bg-black/60 border border-cyan-400/50 rounded-xl px-4 py-2 text-xs sm:text-sm font-bold text-white focus:outline-none"></select>
+          <button type="button" id="copy-report-btn" class="px-4 py-2 rounded-xl bg-cyan-500/25 hover:bg-cyan-500/35 border border-cyan-400/60 text-cyan-100 text-xs font-extrabold shadow-[0_0_15px_rgba(6,182,212,0.3)] transition">
+            📋 نسخ التقرير نصياً
+          </button>
+        </div>
+      </div>
+
+      <div id="report-content-container" class="space-y-5"></div>
+    </section>
+
+    <!-- =========================================================================
+         8. تبويب القوائم المرجعية (الوردي)
+         ========================================================================= -->
+    <section id="view-reference" class="sheet-view hidden space-y-6">
+      <div class="glass-card glow-pink rounded-3xl p-5 sm:p-6 space-y-5">
+        <div class="border-b border-white/10 pb-3">
+          <h2 class="text-lg sm:text-xl font-black text-white">🩷 القوائم المرجعية والتصنيفات المعتمدة</h2>
+          <p class="text-xs text-slate-400 mt-1">دليل الأنواع، الحسابات، الأطراف، والتصنيفات المعتمدة في النظام.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 text-xs">
+          <div class="bg-black/40 border border-white/10 rounded-2xl p-4 space-y-2.5">
+            <h3 class="font-extrabold text-pink-300">أنواع الحركات المالية</h3>
+            <div id="ref-types-list" class="flex flex-wrap gap-1.5"></div>
+          </div>
+          <div class="bg-black/40 border border-white/10 rounded-2xl p-4 space-y-2.5">
+            <h3 class="font-extrabold text-pink-300">الحسابات ووسائل الدفع</h3>
+            <div id="ref-methods-list" class="flex flex-wrap gap-1.5"></div>
+          </div>
+          <div class="bg-black/40 border border-white/10 rounded-2xl p-4 space-y-2.5">
+            <h3 class="font-extrabold text-pink-300">حالات المعاملات</h3>
+            <div id="ref-statuses-list" class="flex flex-wrap gap-1.5"></div>
+          </div>
+          <div class="bg-black/40 border border-white/10 rounded-2xl p-4 space-y-2.5">
+            <h3 class="font-extrabold text-pink-300">التصنيفات الرئيسية</h3>
+            <div id="ref-main-categories-list" class="flex flex-wrap gap-1.5"></div>
+          </div>
+          <div class="bg-black/40 border border-white/10 rounded-2xl p-4 space-y-2.5">
+            <h3 class="font-extrabold text-pink-300">الأطراف المتعامل معها</h3>
+            <div id="ref-counterparties-list" class="flex flex-wrap gap-1.5"></div>
+          </div>
+          <div class="bg-black/40 border border-white/10 rounded-2xl p-4 space-y-2.5">
+            <h3 class="font-extrabold text-pink-300">التصنيفات الفرعية</h3>
+            <div id="ref-sub-categories-list" class="flex flex-wrap gap-1.5"></div>
+          </div>
+        </div>
+
+        <!-- مركز الاستيراد والتصدير والنسخ الاحتياطي الاحترافي داخل القوائم المرجعية -->
+        <div class="pt-5 border-t border-white/10 space-y-4">
+          <div>
+            <h3 class="text-base sm:text-lg font-black text-pink-200">📦 مركز الاستيراد والتصدير والنسخ الاحتياطي الاحترافي</h3>
+            <p class="text-xs text-slate-400 mt-1">صدّر سجل بياناتك إلى Excel (CSV) أو احتفظ بنسخة احتياطية كاملة (JSON) واستعدها في أي وقت.</p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+            <button type="button" id="export-csv-btn" class="p-4 rounded-2xl bg-emerald-500/15 hover:bg-emerald-500/25 border border-emerald-400/50 text-right space-y-1 transition">
+              <p class="text-sm font-black text-emerald-200">📊 تصدير سجل البيانات (Excel / CSV)</p>
+              <p class="text-[11px] text-slate-300">ملف جدول بيانات متوافق مع إكسل بالعربية.</p>
+            </button>
+
+            <button type="button" id="export-inv-csv-btn" class="p-4 rounded-2xl bg-orange-500/15 hover:bg-orange-500/25 border border-orange-400/50 text-right space-y-1 transition">
+              <p class="text-sm font-black text-orange-200">📈 تصدير سجل الاستثمارات (CSV)</p>
+              <p class="text-[11px] text-slate-300">تنزيل جميع عمليات المحفظة والأصول.</p>
+            </button>
+
+            <button type="button" id="export-json-btn" class="p-4 rounded-2xl bg-cyan-500/15 hover:bg-cyan-500/25 border border-cyan-400/50 text-right space-y-1 transition">
+              <p class="text-sm font-black text-cyan-200">💾 تنزيل نسخة احتياطية كاملة (JSON)</p>
+              <p class="text-[11px] text-slate-300">تحفظ الحركات والاستثمارات والإعدادات معاً.</p>
+            </button>
+
+            <label for="import-json-input" class="cursor-pointer p-4 rounded-2xl bg-pink-500/15 hover:bg-pink-500/25 border border-pink-400/50 text-right space-y-1 transition block">
+              <p class="text-sm font-black text-pink-200">📥 استيراد / استعادة نسخة (JSON)</p>
+              <p class="text-[11px] text-slate-300">اختر ملف النسخة الاحتياطية لدمجه ومزامنته.</p>
+              <input type="file" id="import-json-input" accept=".json" class="hidden" />
+            </label>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================================================================
+       المنطق البرمجي المتكامل
+       ========================================================================= -->
+  <script>
+    const REFERENCE_LISTS = {
+      // العمود A: أنواع المعاملات
+      types: [
+        'مصروف',
+        'إيراد',
+        'إقراض (دين لي)',
+        'استرداد دين نقدي',
+        'استرداد دين عن طريق البنك',
+        'رصيد بداية',
+        'إيداع',
+        'سحب',
+        'تحويل بنكي',
+        'دفع عن طريق الفيزا',
+        'استثمار',
+        'إقراض (كاش)',
+        'إقراض (البنك العربي)',
+        'إقراض (بنك الاتحاد)',
+        'استثمار بنك الاتحاد',
+        'إيداع لبنك الاتحاد',
+        'سحب وتحويل بنك الاتحاد'
+      ],
+      // العمود G: التصنيفات الرئيسية
+      mainCategories: [
+        'مصروفات',
+        'إيرادات',
+        'ديون وذمم',
+        'استثمارات وأصول',
+        'تحويلات وحسابات',
+        'أخرى'
+      ],
+      // خريطة ربط التصنيف الرئيسي بالتصنيفات الفرعية التابعة له فقط
+      categoryGroups: {
+        'مصروفات': [
+          {
+            label: 'الطعام والمقاهي',
+            items: ['سوبرماركت/أغذية', 'مطاعم وتوصيل', 'مقاهي ومشروبات', 'خضار وفواكه']
+          },
+          {
+            label: 'الفواتير والاشتراكات',
+            items: ['شحن طاقة/إنترنت/هاتف', 'إنترنت منزلي', 'كهرباء وماء', 'اشتراكات ترفيهية', 'خدمات سحابية/أدوات']
+          },
+          {
+            label: 'الصحة والعناية',
+            items: ['أدوية وصيدلية', 'عيادات وأطباء', 'رياضة وجيم', 'عناية شخصية وحلاقة']
+          },
+          {
+            label: 'المناسبات والطوارئ',
+            items: ['هدايا ومناسبات', 'صدقات وزكاة', 'مصاريف طارئة', 'ألعاب وإلكترونيات']
+          },
+          {
+            label: 'بنود عامة مختصرة',
+            items: ['تاكسي/تطبيقات نقل', 'ملابس', 'أدوات ومستلزمات دراسية']
+          }
+        ],
+        'إيرادات': [
+          {
+            label: 'العمل والدخل',
+            items: ['راتب أساسي', 'بدلات', 'إضافي (Overtime)', 'مشاريع خاصة', 'مكافآت وتكريم', 'تقديم خدمات/استشارات']
+          },
+          {
+            label: 'الدعم العائلي',
+            items: ['مصروف شخصي/عائلي', 'تحويل من الأهل', 'دعم عائلي']
+          },
+          {
+            label: 'أخرى ومرتجعات',
+            items: ['إرجاع مشتريات (Refund)', 'هدايا نقداً', 'عيديات/مناسبات', 'إيرادات أخرى', 'رصيد بداية']
+          }
+        ],
+        'تحويلات وحسابات': [
+          {
+            label: 'الأمور البنكية والتحويلات',
+            items: ['إيداع بنكي', 'سحب نقدي', 'تحويل بنكي داخلي', 'تحويل لبنك الاتحاد', 'تحويلات عائلية', 'رصيد بداية']
+          }
+        ],
+        'ديون وذمم': [
+          {
+            label: 'الذمم والالتزامات والجمعيات',
+            items: ['مساعدات وإقراض', 'استرداد دين قديم', 'ديون مستردة للآخرين', 'جمعيات شهرية']
+          }
+        ],
+        'استثمارات وأصول': [
+          {
+            label: 'الاستثمار والعوائد والأصول',
+            items: ['أرباح استثمار', 'عوائد أدوات مالية', 'إيجار بيع أصول']
+          }
+        ]
+      },
+      // العمود B: تصنيفات المصروفات
+      expenseSubCategories: [
+        'سوبرماركت/أغذية',
+        'مطاعم وتوصيل',
+        'مقاهي ومشروبات',
+        'خضار وفواكه',
+        'شحن طاقة/إنترنت/هاتف',
+        'إنترنت منزلي',
+        'كهرباء وماء',
+        'اشتراكات ترفيهية',
+        'خدمات سحابية/أدوات',
+        'أدوية وصيدلية',
+        'عيادات وأطباء',
+        'رياضة وجيم',
+        'عناية شخصية وحلاقة',
+        'هدايا ومناسبات',
+        'صدقات وزكاة',
+        'مصاريف طارئة',
+        'ألعاب وإلكترونيات',
+        'تاكسي/تطبيقات نقل',
+        'ملابس',
+        'أدوات ومستلزمات دراسية'
+      ],
+      // العمود C: تصنيفات الإيرادات
+      incomeSubCategories: [
+        'راتب أساسي',
+        'بدلات',
+        'إضافي (Overtime)',
+        'مشاريع خاصة',
+        'مكافآت وتكريم',
+        'تقديم خدمات/استشارات',
+        'مصروف شخصي/عائلي',
+        'تحويل من الأهل',
+        'دعم عائلي',
+        'إرجاع مشتريات (Refund)',
+        'هدايا نقداً',
+        'عيديات/مناسبات',
+        'إيرادات أخرى',
+        'رصيد بداية'
+      ],
+      // العمود H: جميع التصنيفات الفرعية
+      subCategories: [
+        'سوبرماركت/أغذية',
+        'مطاعم وتوصيل',
+        'مقاهي ومشروبات',
+        'خضار وفواكه',
+        'شحن طاقة/إنترنت/هاتف',
+        'إنترنت منزلي',
+        'كهرباء وماء',
+        'اشتراكات ترفيهية',
+        'خدمات سحابية/أدوات',
+        'أدوية وصيدلية',
+        'عيادات وأطباء',
+        'رياضة وجيم',
+        'عناية شخصية وحلاقة',
+        'هدايا ومناسبات',
+        'صدقات وزكاة',
+        'مصاريف طارئة',
+        'ألعاب وإلكترونيات',
+        'تاكسي/تطبيقات نقل',
+        'ملابس',
+        'أدوات ومستلزمات دراسية',
+        'راتب أساسي',
+        'بدلات',
+        'إضافي (Overtime)',
+        'مشاريع خاصة',
+        'مكافآت وتكريم',
+        'تقديم خدمات/استشارات',
+        'مصروف شخصي/عائلي',
+        'تحويل من الأهل',
+        'دعم عائلي',
+        'إرجاع مشتريات (Refund)',
+        'هدايا نقداً',
+        'عيديات/مناسبات',
+        'إيرادات أخرى',
+        'رصيد بداية',
+        'إيداع بنكي',
+        'سحب نقدي',
+        'تحويل بنكي داخلي',
+        'تحويل لبنك الاتحاد',
+        'تحويلات عائلية',
+        'مساعدات وإقراض',
+        'استرداد دين قديم',
+        'ديون مستردة للآخرين',
+        'جمعيات شهرية',
+        'أرباح استثمار',
+        'عوائد أدوات مالية',
+        'إيجار بيع أصول'
+      ],
+      // العمود E: وسائل الدفع والحسابات
+      methods: [
+        'نقداً (الكاش)',
+        'البنك العربي (دينار)',
+        'بنك الاتحاد (دينار)',
+        'بنك الاتحاد (دولار)'
+      ],
+      // العمود F: الأشخاص / الجهات
+      counterparties: [
+        'أنا',
+        'أمي',
+        'أبي',
+        'أخي',
+        'أختي',
+        'أقارب/عائلة',
+        'صديق عمل',
+        'صديق مقرب',
+        'محلات/عملاء',
+        'شركة موردة',
+        'بنك/استثمار',
+        'أخرى'
+      ],
+      // العمود D: حالة المعاملة
+      statuses: [
+        'مكتمل (تم)',
+        'معلق (دين لي)',
+        'معلق (التزام علي)',
+        'معلق (إيراد متوقع)'
+      ]
+    };
+
+    const ASSET_META = {
+      SPSK: { name: 'صندوق الصكوك SPSK', color: '#fbbf24' },
+      SPRE: { name: 'صندوق العقار SPRE', color: '#f97316' },
+      SPUS: { name: 'صندوق SPUS العالمي', color: '#38bdf8' },
+      HLAL: { name: 'صندوق HLAL الشرعي', color: '#22d3ee' },
+      ADNOC: { name: 'أدنوك للتوزيع/الغاز', color: '#10b981' },
+      ADIB: { name: 'مصرف أبوظبي/دبي الإسلامي', color: '#34d399' },
+      TECOM: { name: 'تيكوم / سالك العقارية', color: '#a78bfa' },
+      EMERGENCY: { name: 'صندوق الطوارئ (كاش)', color: '#f472b6' }
+    };
+
+    const PHASE_NAMES = {
+      P1: 'المرحلة 1: الأردن',
+      P2: 'المرحلة 2: الإمارات (طوارئ)',
+      P3: 'المرحلة 3: التوسع 81/19',
+      P4: 'المرحلة 4: الحصاد'
+    };
+
+    const state = {
+      transactions: [],
+      investments: [],
+      rates: {
+        USD_TO_JOD: 0.709,
+        USD_TO_AED: 3.6725
+      },
+      dashCurrency: 'JOD',
+      appCurrentValueUSD: 0,
+      fundValuesUSD: {},
+      targetAllocations: {
+        SPSK: 40,
+        SPRE: 25,
+        SPUS: 20,
+        HLAL: 15
+      },
+      goldPricePerGramUSD: 85
+    };
+
+    window.cloudBridge = {
+      ready: false,
+      addTx: null,
+      updateTx: null,
+      deleteTx: null,
+      addInv: null,
+      deleteInv: null,
+      saveSettings: null,
+      switchWorkspace: null
+    };
+
+    function resolveWorkspaceId() {
+      const params = new URLSearchParams(window.location.search);
+      let wallet = (params.get('wallet') || localStorage.getItem('my_wallet_active_id') || '').trim().replace(/[^a-zA-Z0-9_-]/g, '');
+      if (!wallet) {
+        wallet = 'w_' + Math.random().toString(36).substring(2, 10) + Date.now().toString(36).slice(-4);
+      }
+      try {
+        localStorage.setItem('my_wallet_active_id', wallet);
+        const newUrl = new URL(window.location.href);
+        newUrl.searchParams.set('wallet', wallet);
+        window.history.replaceState({}, '', newUrl.toString());
+      } catch (e) {}
+      return wallet;
+    }
+
+    let activeWorkspaceId = resolveWorkspaceId();
+
+    function saveLocalBackup() {
+      try {
+        localStorage.setItem(`my_wallet_cache_${activeWorkspaceId}`, JSON.stringify({
+          transactions: state.transactions,
+          investments: state.investments,
+          appCurrentValueUSD: state.appCurrentValueUSD,
+          fundValuesUSD: state.fundValuesUSD,
+          targetAllocations: state.targetAllocations,
+          goldPricePerGramUSD: state.goldPricePerGramUSD
+        }));
+      } catch (e) {}
+    }
+
+    function loadLocalBackup() {
+      try {
+        const raw = localStorage.getItem(`my_wallet_cache_${activeWorkspaceId}`);
+        if (!raw) return;
+        const data = JSON.parse(raw);
+        if (Array.isArray(data.transactions)) state.transactions = data.transactions;
+        if (Array.isArray(data.investments)) state.investments = data.investments;
+        if (typeof data.appCurrentValueUSD === 'number') state.appCurrentValueUSD = data.appCurrentValueUSD;
+        if (data.fundValuesUSD) state.fundValuesUSD = data.fundValuesUSD;
+        if (data.targetAllocations) state.targetAllocations = data.targetAllocations;
+        if (typeof data.goldPricePerGramUSD === 'number') state.goldPricePerGramUSD = data.goldPricePerGramUSD;
+      } catch (e) {}
+    }
+
+    loadLocalBackup();
+
+    let pendingDeleteId = null;
+    let invTimelineChart = null;
+    let invDonutChart = null;
+    let dashInvTimelineChart = null;
+    let dashInvDonutChart = null;
+    let dashIncomeExpenseChart = null;
+    let dashProjChart = null;
+    let dashExpenseDonutChart = null;
+    let dashIncomeDonutChart = null;
+    let dashDebtsDonutChart = null;
+
+    function escapeHtml(str) {
+      return String(str ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function formatJOD(val) {
+      const num = Number(val) || 0;
+      return `${num.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 3 })} د.أ`;
+    }
+
+    function toUSDFromJOD(jod) {
+      return (Number(jod) || 0) / (state.rates.USD_TO_JOD || 0.709);
+    }
+
+    function toJODFromUSD(usd) {
+      return (Number(usd) || 0) * (state.rates.USD_TO_JOD || 0.709);
+    }
+
+    function formatInvCurrency(amountUSD, currency = state.dashCurrency, showSign = false) {
+      const usd = Number(amountUSD) || 0;
+      let val = usd;
+      if (currency === 'JOD') val = usd * state.rates.USD_TO_JOD;
+      else if (currency === 'AED') val = usd * state.rates.USD_TO_AED;
+
+      if (Math.abs(val) < 0.005) val = 0;
+      const sign = val < 0 ? '-' : (showSign && val > 0 ? '+' : '');
+      const formatted = Math.abs(val).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+
+      if (currency === 'USD') return `${sign}$${formatted}`;
+      if (currency === 'JOD') return `${sign}${formatted} د.أ`;
+      return `${sign}${formatted} AED`;
+    }
+
+    function formatSlashedDate(isoDate) {
+      if (!isoDate) return '';
+      return String(isoDate).replace(/-/g, '/');
+    }
+
+    function getArabicDayName(isoDate) {
+      if (!isoDate) return '';
+      const d = new Date(isoDate + 'T00:00:00');
+      if (isNaN(d.getTime())) return '';
+      return d.toLocaleDateString('ar-JO', { weekday: 'long' });
+    }
+
+    function formatArabicMonthLabel(ym) {
+      if (!ym || !ym.includes('-')) return ym;
+      const [y, m] = ym.split('-');
+      const d = new Date(Number(y), Number(m) - 1, 1);
+      return d.toLocaleDateString('ar-JO', { year: 'numeric', month: 'long' });
+    }
+
+    function getAvailableMonths() {
+      const set = new Set();
+      const todayYm = new Date().toISOString().slice(0, 7);
+      set.add(todayYm);
+      state.transactions.forEach(t => {
+        if (t.date && t.date.length >= 7) set.add(t.date.slice(0, 7));
+      });
+      return Array.from(set).sort().reverse();
+    }
+
+    function getTypeStyle(type) {
+      if (type === 'مصروف' || type === 'دفع عن طريق الفيزا') return { pillClass: 'pill-red' };
+      if (type === 'إيراد' || type === 'رصيد بداية') return { pillClass: 'pill-green-bright' };
+      if (type.includes('تحويل') || type === 'إيداع' || type === 'سحب' || type === 'إيداع لبنك الاتحاد') return { pillClass: 'pill-blue' };
+      if (type.includes('إقراض') || type.includes('استرداد')) return { pillClass: 'pill-amber' };
+      if (type.includes('استثمار')) return { pillClass: 'pill-orange' };
+      return { pillClass: 'pill-purple' };
+    }
+
+    function getMethodStyle(method) {
+      if (method === 'نقداً (الكاش)') return { pillClass: 'pill-emerald' };
+      if (method === 'البنك العربي (دينار)') return { pillClass: 'pill-blue' };
+      if (method === 'بنك الاتحاد (دينار)') return { pillClass: 'pill-cyan' };
+      return { pillClass: 'pill-amber' };
+    }
+
+    function getStatusStyle(status) {
+      if (status === 'مكتمل (تم)') return { pillClass: 'pill-emerald' };
+      if (status === 'معلق (دين لي)') return { pillClass: 'pill-amber' };
+      if (status === 'معلق (إيراد متوقع)') return { pillClass: 'pill-cyan' };
+      return { pillClass: 'pill-red' };
+    }
+
+    function showToast(msg, variant = 'success') {
+      const container = document.getElementById('toast-container');
+      if (!container) return;
+      const el = document.createElement('div');
+      const styles = {
+        success: 'bg-emerald-950/95 border-emerald-400/60 text-emerald-100 shadow-[0_0_20px_rgba(16,185,129,0.35)]',
+        info: 'bg-cyan-950/95 border-cyan-400/60 text-cyan-100 shadow-[0_0_20px_rgba(6,182,212,0.35)]',
+        danger: 'bg-red-950/95 border-red-400/60 text-red-100 shadow-[0_0_20px_rgba(239,68,68,0.35)]'
+      };
+      el.className = `pointer-events-auto px-4 py-3 rounded-2xl border text-xs font-bold transition-all duration-300 ${styles[variant] || styles.info}`;
+      el.textContent = msg;
+      container.appendChild(el);
+      setTimeout(() => {
+        el.style.opacity = '0';
+        setTimeout(() => el.remove(), 300);
+      }, 3200);
+    }
+
+    function copyTextFallback(text) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast('تم النسخ إلى الحافظة بنجاح.');
+      } catch (e) {
+        showToast('تعذر النسخ التلقائي، انسخ النص يدوياً.', 'danger');
+      }
+      ta.remove();
+    }
+
+    // =========================================================================
+    // المحرك المحاسبي الدقيق للأرصدة والديون (FIFO) والتحويلات والاستثمارات
+    // =========================================================================
+    function computeFinancialEngine(transactions, targetBankMonth = null) {
+      const activeBankYm = targetBankMonth || new Date().toISOString().slice(0, 7);
+      const accounts = {
+        'نقداً (الكاش)': { balance: 0, inflows: 0, outflows: 0 },
+        'البنك العربي (دينار)': { balance: 0, inflows: 0, outflows: 0 },
+        'بنك الاتحاد (دينار)': { balance: 0, inflows: 0, outflows: 0 },
+        'بنك الاتحاد (دولار)': { balance: 0, inflows: 0, outflows: 0 }
+      };
+
+      const addIn = (acc, amt, txYm) => {
+        if (!accounts[acc]) return;
+        accounts[acc].balance += amt;
+        if (txYm === activeBankYm) {
+          accounts[acc].inflows += amt;
+        }
+      };
+      const addOut = (acc, amt, txYm) => {
+        if (!accounts[acc]) return;
+        accounts[acc].balance -= amt;
+        if (txYm === activeBankYm) {
+          accounts[acc].outflows += amt;
+        }
+      };
+
+      const monthlyMap = {};
+      const sortedAsc = [...transactions].sort((a, b) => {
+        const dDiff = new Date(a.date) - new Date(b.date);
+        if (dDiff !== 0) return dDiff;
+        return (Number(a.id) || 0) - (Number(b.id) || 0);
+      });
+
+      sortedAsc.forEach(tx => {
+        const amt = Number(tx.amount) || 0;
+        const type = tx.type || '';
+        const method = tx.method || 'نقداً (الكاش)';
+        const ym = (tx.date || '').slice(0, 7);
+
+        if (ym && !monthlyMap[ym]) {
+          monthlyMap[ym] = { income: 0, expense: 0, incomeItems: [], expenseItems: [] };
+        }
+
+        if (type === 'مصروف' || type === 'دفع عن طريق الفيزا') {
+          addOut(method, amt, ym);
+          if (ym && tx.mainCategory !== 'ديون وذمم') {
+            monthlyMap[ym].expense += amt;
+            monthlyMap[ym].expenseItems.push(tx);
+          }
+        } else if (type === 'إيراد' || type === 'رصيد بداية') {
+          addIn(method, amt, ym);
+          if (ym && type === 'إيراد') {
+            monthlyMap[ym].income += amt;
+            monthlyMap[ym].incomeItems.push(tx);
+          }
+        } else if (type === 'إيداع') {
+          const targetBank = method === 'نقداً (الكاش)' ? 'البنك العربي (دينار)' : method;
+          addOut('نقداً (الكاش)', amt, ym);
+          addIn(targetBank, amt, ym);
+        } else if (type === 'إيداع لبنك الاتحاد') {
+          const targetUnion = method === 'بنك الاتحاد (دولار)' ? 'بنك الاتحاد (دولار)' : 'بنك الاتحاد (دينار)';
+          addOut('نقداً (الكاش)', amt, ym);
+          addIn(targetUnion, amt, ym);
+        } else if (type === 'سحب') {
+          const sourceBank = method === 'نقداً (الكاش)' ? 'البنك العربي (دينار)' : method;
+          addOut(sourceBank, amt, ym);
+          addIn('نقداً (الكاش)', amt, ym);
+        } else if (type === 'تحويل بنكي' || type === 'سحب وتحويل بنك الاتحاد') {
+          addOut('البنك العربي (دينار)', amt, ym);
+          addIn('بنك الاتحاد (دينار)', amt, ym);
+        } else if (type === 'إقراض (دين لي)') {
+          addOut(method, amt, ym);
+        } else if (type === 'إقراض (كاش)') {
+          addOut('نقداً (الكاش)', amt, ym);
+        } else if (type === 'إقراض (البنك العربي)') {
+          addOut('البنك العربي (دينار)', amt, ym);
+        } else if (type === 'إقراض (بنك الاتحاد)') {
+          addOut('بنك الاتحاد (دينار)', amt, ym);
+        } else if (type === 'استرداد دين نقدي') {
+          addIn('نقداً (الكاش)', amt, ym);
+        } else if (type === 'استرداد دين عن طريق البنك') {
+          const targetBank = method === 'نقداً (الكاش)' ? 'البنك العربي (دينار)' : method;
+          addIn(targetBank, amt, ym);
+        } else if (type === 'استثمار' || type === 'استثمار بنك الاتحاد') {
+          const unionAcc = method === 'بنك الاتحاد (دولار)' ? 'بنك الاتحاد (دولار)' : 'بنك الاتحاد (دينار)';
+          addOut(unionAcc, amt, ym);
+        }
+      });
+
+      // المحرك الدقيق للديون والذمم بنظام FIFO (الأقدم يُسدد أولاً)
+      const debtRecords = sortedAsc
+        .filter(tx =>
+          tx.mainCategory === 'ديون وذمم' ||
+          tx.status === 'معلق (دين لي)' ||
+          tx.status === 'معلق (التزام علي)' ||
+          tx.type.includes('إقراض') ||
+          tx.type.includes('استرداد')
+        )
+        .map(tx => {
+          const amt = Number(tx.amount) || 0;
+          const isRepayment =
+            tx.type.includes('استرداد') ||
+            tx.subCategory === 'استرداد دين قديم' ||
+            tx.subCategory === 'ديون مستردة للآخرين';
+
+          let direction = 'NONE';
+          if (!isRepayment) {
+            if (tx.status === 'معلق (دين لي)' || tx.type.includes('إقراض')) direction = 'RECEIVABLE';
+            else if (tx.status === 'معلق (التزام علي)') direction = 'PAYABLE';
+          } else {
+            if (tx.type.includes('استرداد') || tx.subCategory === 'استرداد دين قديم') direction = 'REPAY_RECEIVABLE';
+            else direction = 'REPAY_PAYABLE';
+          }
+
+          return {
+            ...tx,
+            _direction: direction,
+            _remaining: direction === 'RECEIVABLE' || direction === 'PAYABLE'
+              ? (tx.status === 'مكتمل (تم)' ? 0 : amt)
+              : 0,
+            _computedStatus: tx.status
+          };
+        });
+
+      debtRecords.forEach(rec => {
+        const payAmt = Number(rec.amount) || 0;
+        if (rec._direction === 'REPAY_RECEIVABLE') {
+          let left = payAmt;
+          for (const open of debtRecords) {
+            if (left <= 0.001) break;
+            if (open._direction === 'RECEIVABLE' && open.counterparty === rec.counterparty && open._remaining > 0.001) {
+              const applied = Math.min(open._remaining, left);
+              open._remaining = Number((open._remaining - applied).toFixed(2));
+              left = Number((left - applied).toFixed(2));
+              open._computedStatus = open._remaining <= 0.001 ? 'مكتمل (تم)' : 'معلق (دين لي)';
+            }
+          }
+        } else if (rec._direction === 'REPAY_PAYABLE') {
+          let left = payAmt;
+          for (const open of debtRecords) {
+            if (left <= 0.001) break;
+            if (open._direction === 'PAYABLE' && open.counterparty === rec.counterparty && open._remaining > 0.001) {
+              const applied = Math.min(open._remaining, left);
+              open._remaining = Number((open._remaining - applied).toFixed(2));
+              left = Number((left - applied).toFixed(2));
+              open._computedStatus = open._remaining <= 0.001 ? 'مكتمل (تم)' : 'معلق (التزام علي)';
+            }
+          }
+        }
+      });
+
+      let totalReceivables = 0;
+      let totalPayables = 0;
+      const personBalances = {};
+
+      debtRecords.forEach(rec => {
+        const cp = rec.counterparty || 'أخرى';
+        if (rec._direction === 'RECEIVABLE' && rec._remaining > 0.001) {
+          totalReceivables += rec._remaining;
+          personBalances[cp] = (personBalances[cp] || 0) + rec._remaining;
+        } else if (rec._direction === 'PAYABLE' && rec._remaining > 0.001) {
+          totalPayables += rec._remaining;
+          personBalances[cp] = (personBalances[cp] || 0) - rec._remaining;
+        }
+      });
+
+      const cashLiquid = accounts['نقداً (الكاش)'].balance;
+      const bankLiquid =
+        accounts['البنك العربي (دينار)'].balance +
+        accounts['بنك الاتحاد (دينار)'].balance +
+        accounts['بنك الاتحاد (دولار)'].balance;
+
+      let invTotalNetUSD = 0;
+      let invProfitPartUSD = 0;
+      let invDividendsUSD = 0;
+      let invFeesUSD = 0;
+      let invP1USD = 0;
+      let invEmergencyUSD = 0;
+      const assetHoldingsUSD = {};
+      const timelineLabels = [];
+      const timelineValuesUSD = [];
+      let runningInvUSD = 0;
+
+      const sortedInv = [...state.investments].sort((a, b) => new Date(a.date) - new Date(b.date));
+      sortedInv.forEach(item => {
+        const gross = Number(item.amountUSD) || 0;
+        const fee = Number(item.feeUSD) || 0;
+        const net = Math.max(0, gross - fee);
+        const prof = Math.min(Number(item.profitUSD) || 0, net);
+        invFeesUSD += fee;
+
+        if (!assetHoldingsUSD[item.asset]) assetHoldingsUSD[item.asset] = 0;
+
+        if (item.type === 'DEPOSIT') {
+          assetHoldingsUSD[item.asset] += net;
+          runningInvUSD += net;
+          invTotalNetUSD += net;
+          invProfitPartUSD += prof;
+          if (item.phase === 'P1') invP1USD += net;
+          if (item.asset === 'EMERGENCY') invEmergencyUSD += net;
+        } else if (item.type === 'DIVIDEND') {
+          assetHoldingsUSD[item.asset] += net;
+          runningInvUSD += net;
+          invTotalNetUSD += net;
+          invDividendsUSD += net;
+          if (item.phase === 'P1') invP1USD += net;
+        } else if (item.type === 'SELL') {
+          assetHoldingsUSD[item.asset] = Math.max(0, assetHoldingsUSD[item.asset] - gross);
+          runningInvUSD = Math.max(0, runningInvUSD - gross);
+          invTotalNetUSD = Math.max(0, invTotalNetUSD - gross);
+          if (item.asset === 'EMERGENCY') invEmergencyUSD = Math.max(0, invEmergencyUSD - gross);
+        }
+
+        timelineLabels.push(formatSlashedDate(item.date));
+        timelineValuesUSD.push(Number(runningInvUSD.toFixed(2)));
+      });
+
+      const invTotalJOD = toJODFromUSD(invTotalNetUSD);
+      const netWorthJOD = cashLiquid + bankLiquid + invTotalJOD + totalReceivables - totalPayables;
+
+      return {
+        accounts,
+        cashLiquid,
+        bankLiquid,
+        totalReceivables,
+        totalPayables,
+        personBalances,
+        debtRecords,
+        monthlyMap,
+        netWorthJOD,
+        investmentStats: {
+          invTotalNetUSD,
+          invProfitPartUSD,
+          invDividendsUSD,
+          invFeesUSD,
+          invP1USD,
+          invEmergencyUSD,
+          assetHoldingsUSD,
+          timelineLabels,
+          timelineValuesUSD
+        }
+      };
+    }
+
+    // =========================================================================
+    // تعبئة القوائم المنسدلة والأتمتة الذكية
+    // =========================================================================
+    function buildSubCategoryOptionsHtml(mainCategory) {
+      const groups = REFERENCE_LISTS.categoryGroups[mainCategory];
+      if (groups && groups.length > 0) {
+        return groups
+          .map(
+            g =>
+              `<optgroup label="── ${escapeHtml(g.label)} ──">${g.items
+                .map(item => `<option value="${escapeHtml(item)}">${escapeHtml(item)}</option>`)
+                .join('')}</optgroup>`
+          )
+          .join('');
+      }
+      return REFERENCE_LISTS.subCategories
+        .map(s => `<option value="${escapeHtml(s)}">${escapeHtml(s)}</option>`)
+        .join('');
+    }
+
+    function syncSubCategoriesForMain(mainSelectEl, subSelectEl, preferredValue = null) {
+      const mainCat = mainSelectEl.value;
+      const currentVal = preferredValue !== null ? preferredValue : subSelectEl.value;
+      subSelectEl.innerHTML = buildSubCategoryOptionsHtml(mainCat);
+      const validValues = Array.from(subSelectEl.options).map(o => o.value);
+      if (currentVal && validValues.includes(currentVal)) {
+        subSelectEl.value = currentVal;
+      }
+    }
+
+    function populateSelects() {
+      const typesHtml = REFERENCE_LISTS.types.map(t => `<option value="${t}">${t}</option>`).join('');
+      const mainCatsHtml = REFERENCE_LISTS.mainCategories.map(c => `<option value="${c}">${c}</option>`).join('');
+      const methodsHtml = REFERENCE_LISTS.methods.map(m => `<option value="${m}">${m}</option>`).join('');
+      const cpsHtml = REFERENCE_LISTS.counterparties.map(p => `<option value="${p}">${p}</option>`).join('');
+      const statusesHtml = REFERENCE_LISTS.statuses.map(s => `<option value="${s}">${s}</option>`).join('');
+
+      document.getElementById('entry-type').innerHTML = typesHtml;
+      document.getElementById('entry-main-category').innerHTML = mainCatsHtml;
+      syncSubCategoriesForMain(document.getElementById('entry-main-category'), document.getElementById('entry-sub-category'));
+      document.getElementById('entry-method').innerHTML = methodsHtml;
+      document.getElementById('entry-counterparty').innerHTML = cpsHtml;
+      document.getElementById('entry-status').innerHTML = statusesHtml;
+      document.getElementById('inv-payment-method').innerHTML = methodsHtml;
+
+      document.getElementById('fifo-person-select').innerHTML = cpsHtml;
+      document.getElementById('fifo-method-select').innerHTML = methodsHtml;
+
+      document.getElementById('edit-type').innerHTML = typesHtml;
+      document.getElementById('edit-main-category').innerHTML = mainCatsHtml;
+      syncSubCategoriesForMain(document.getElementById('edit-main-category'), document.getElementById('edit-sub-category'));
+      document.getElementById('edit-method').innerHTML = methodsHtml;
+      document.getElementById('edit-counterparty').innerHTML = cpsHtml;
+      document.getElementById('edit-status').innerHTML = statusesHtml;
+
+      document.getElementById('ledger-filter-type').innerHTML = `<option value="ALL">كل أنواع الحركات</option>` + typesHtml;
+      document.getElementById('ledger-filter-status').innerHTML = `<option value="ALL">كل الحالات</option>` + statusesHtml;
+
+      document.getElementById('ref-types-list').innerHTML = REFERENCE_LISTS.types.map(t => `<span class="neon-pill ${getTypeStyle(t).pillClass}">${t}</span>`).join('');
+      document.getElementById('ref-methods-list').innerHTML = REFERENCE_LISTS.methods.map(m => `<span class="neon-pill ${getMethodStyle(m).pillClass}">${m}</span>`).join('');
+      document.getElementById('ref-statuses-list').innerHTML = REFERENCE_LISTS.statuses.map(s => `<span class="neon-pill ${getStatusStyle(s).pillClass}">${s}</span>`).join('');
+      document.getElementById('ref-main-categories-list').innerHTML = REFERENCE_LISTS.mainCategories.map(c => `<span class="neon-pill pill-orange">${c}</span>`).join('');
+      document.getElementById('ref-counterparties-list').innerHTML = REFERENCE_LISTS.counterparties.map(p => `<span class="neon-pill pill-amber">${p}</span>`).join('');
+      document.getElementById('ref-sub-categories-list').innerHTML = REFERENCE_LISTS.subCategories.map(s => `<span class="neon-pill pill-cyan">${s}</span>`).join('');
+    }
+
+    function applySmartEntryAutomation() {
+      const selectedType = document.getElementById('entry-type').value;
+      const mainCatSelect = document.getElementById('entry-main-category');
+      const subCatSelect = document.getElementById('entry-sub-category');
+      const statusSelect = document.getElementById('entry-status');
+      const methodSelect = document.getElementById('entry-method');
+      const hintBox = document.getElementById('entry-automation-hint');
+
+      let preferredSub = null;
+      let hintText = 'سيتم تسجيل الحركة ومزامنتها.';
+
+      if (selectedType === 'مصروف' || selectedType === 'دفع عن طريق الفيزا') {
+        mainCatSelect.value = 'مصروفات';
+        statusSelect.value = 'مكتمل (تم)';
+        hintText = 'سيُخصم المبلغ من الحساب المحدد ويُضاف لمصروفات الشهر.';
+      } else if (selectedType === 'إيراد' || selectedType === 'رصيد بداية') {
+        mainCatSelect.value = 'إيرادات';
+        statusSelect.value = 'مكتمل (تم)';
+        if (selectedType === 'رصيد بداية') preferredSub = 'رصيد بداية';
+        hintText = 'سيُضاف المبلغ إلى رصيد الحساب المحدد.';
+      } else if (selectedType === 'إيداع') {
+        mainCatSelect.value = 'تحويلات وحسابات';
+        statusSelect.value = 'مكتمل (تم)';
+        preferredSub = 'إيداع بنكي';
+        if (methodSelect.value === 'نقداً (الكاش)') methodSelect.value = 'البنك العربي (دينار)';
+        hintText = 'إيداع بنكي: يخفض السيولة النقدية (الكاش) ويزيد الحساب البنكي المختار.';
+      } else if (selectedType === 'إيداع لبنك الاتحاد') {
+        mainCatSelect.value = 'تحويلات وحسابات';
+        statusSelect.value = 'مكتمل (تم)';
+        preferredSub = 'تحويل لبنك الاتحاد';
+        methodSelect.value = 'بنك الاتحاد (دينار)';
+        hintText = 'إيداع لبنك الاتحاد: يخفض السيولة النقدية (الكاش) ويزيد بنك الاتحاد.';
+      } else if (selectedType === 'سحب') {
+        mainCatSelect.value = 'تحويلات وحسابات';
+        statusSelect.value = 'مكتمل (تم)';
+        preferredSub = 'سحب نقدي';
+        if (methodSelect.value === 'نقداً (الكاش)') methodSelect.value = 'البنك العربي (دينار)';
+        hintText = 'سحب نقدي: يخفض الحساب البنكي المختار ويزيد السيولة النقدية (الكاش).';
+      } else if (selectedType === 'تحويل بنكي' || selectedType === 'سحب وتحويل بنك الاتحاد') {
+        mainCatSelect.value = 'تحويلات وحسابات';
+        statusSelect.value = 'مكتمل (تم)';
+        preferredSub = selectedType === 'سحب وتحويل بنك الاتحاد' ? 'تحويل لبنك الاتحاد' : 'تحويل بنكي داخلي';
+        methodSelect.value = 'بنك الاتحاد (دينار)';
+        hintText = 'تحويل بنكي: يخفض رصيد البنك العربي ويزيد رصيد بنك الاتحاد.';
+      } else if (selectedType.includes('إقراض')) {
+        mainCatSelect.value = 'ديون وذمم';
+        statusSelect.value = 'معلق (دين لي)';
+        preferredSub = 'مساعدات وإقراض';
+        if (selectedType === 'إقراض (كاش)') methodSelect.value = 'نقداً (الكاش)';
+        else if (selectedType === 'إقراض (البنك العربي)') methodSelect.value = 'البنك العربي (دينار)';
+        else if (selectedType === 'إقراض (بنك الاتحاد)') methodSelect.value = 'بنك الاتحاد (دينار)';
+        hintText = 'إقراض: يُخصم من الحساب ويُسجل كدين مستحق لك عند الطرف الآخر.';
+      } else if (selectedType.includes('استرداد')) {
+        mainCatSelect.value = 'ديون وذمم';
+        statusSelect.value = 'مكتمل (تم)';
+        preferredSub = 'استرداد دين قديم';
+        if (selectedType === 'استرداد دين نقدي') methodSelect.value = 'نقداً (الكاش)';
+        hintText = 'استرداد دين: يزيد السيولة ويُغلق أقدم دين معلق لهذا الطرف تلقائياً (FIFO).';
+      } else if (selectedType.includes('استثمار')) {
+        mainCatSelect.value = 'استثمارات وأصول';
+        statusSelect.value = 'مكتمل (تم)';
+        preferredSub = 'عوائد أدوات مالية';
+        if (methodSelect.value !== 'بنك الاتحاد (دولار)') methodSelect.value = 'بنك الاتحاد (دينار)';
+        hintText = 'استثمار: يخفض سيولة بنك الاتحاد ويُحوّل المبلغ للمحفظة الاستثمارية.';
+      }
+
+      syncSubCategoriesForMain(mainCatSelect, subCatSelect, preferredSub);
+      if (hintBox) hintBox.textContent = hintText;
+    }
+
+    function updateEntryDynamicFusion(runAutomation = false) {
+      if (runAutomation) applySmartEntryAutomation();
+      const dateInput = document.getElementById('entry-date');
+      const dayBadge = document.getElementById('entry-day-badge');
+      const formattedDate = document.getElementById('entry-formatted-date');
+      const val = dateInput.value;
+      if (val) {
+        dayBadge.textContent = getArabicDayName(val);
+        formattedDate.textContent = formatSlashedDate(val);
+      }
+    }
+
+    // =========================================================================
+    // دوال العرض والتحديث لكافة التبويبات
+    // =========================================================================
+    function renderAll() {
+      saveLocalBackup();
+      const months = getAvailableMonths();
+      const bankSel = document.getElementById('banks-month-select');
+      if (bankSel) {
+        const prevBankMonth = bankSel.value;
+        bankSel.innerHTML = months.map(m => `<option value="${m}">${formatArabicMonthLabel(m)} (${m})</option>`).join('');
+        if (months.includes(prevBankMonth)) bankSel.value = prevBankMonth;
+      }
+      const selectedBankMonth = bankSel?.value || months[0];
+      const metrics = computeFinancialEngine(state.transactions, selectedBankMonth);
+
+      renderEntryLiveBalances(metrics);
+      renderLedger();
+      renderBanks(metrics, selectedBankMonth);
+      renderDebts(metrics);
+      renderInvestments(metrics);
+      renderDashboard(metrics);
+      renderReport(metrics);
+    }
+
+    function renderEntryLiveBalances(metrics) {
+      const bar = document.getElementById('entry-live-balances-bar');
+      if (!bar) return;
+
+      const items = [
+        { key: 'نقداً (الكاش)', label: 'نقداً (الكاش)', glow: 'glow-emerald', color: 'text-emerald-300', isUSD: false },
+        { key: 'البنك العربي (دينار)', label: 'البنك العربي', glow: 'glow-blue', color: 'text-blue-300', isUSD: false },
+        { key: 'بنك الاتحاد (دينار)', label: 'بنك الاتحاد (د.أ)', glow: 'glow-cyan', color: 'text-cyan-300', isUSD: false },
+        { key: 'بنك الاتحاد (دولار)', label: 'بنك الاتحاد ($)', glow: 'glow-amber', color: 'text-amber-300', isUSD: true }
+      ];
+
+      bar.innerHTML = items.map(item => {
+        const balJOD = metrics.accounts[item.key]?.balance || 0;
+        const valText = item.isUSD
+          ? `$${toUSDFromJOD(balJOD).toFixed(2)} <span class="text-[10px] text-slate-400 font-normal">(${balJOD.toFixed(3)} د.أ)</span>`
+          : formatJOD(balJOD);
+
+        return `
+          <div class="glass-card ${item.glow} rounded-2xl px-3.5 py-2.5 flex items-center justify-between gap-2">
+            <div>
+              <p class="text-[11px] font-bold text-slate-300">${item.label}</p>
+              <p class="text-sm sm:text-base font-black ${item.color}">${valText}</p>
+            </div>
+            <span class="w-2.5 h-2.5 rounded-full bg-current ${item.color} shadow-[0_0_8px_currentColor]"></span>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function renderLedger() {
+      const tbody = document.getElementById('ledger-table-body');
+      const query = (document.getElementById('ledger-search').value || '').trim().toLowerCase();
+      const typeFilter = document.getElementById('ledger-filter-type').value;
+      const statusFilter = document.getElementById('ledger-filter-status').value;
+
+      const filtered = [...state.transactions]
+        .sort((a, b) => new Date(b.date) - new Date(a.date))
+        .filter(tx => {
+          if (typeFilter !== 'ALL' && tx.type !== typeFilter) return false;
+          if (statusFilter !== 'ALL' && tx.status !== statusFilter) return false;
+          if (query) {
+            const hay = `${tx.date} ${tx.type} ${tx.description} ${tx.mainCategory} ${tx.subCategory} ${tx.counterparty} ${tx.method}`.toLowerCase();
+            if (!hay.includes(query)) return false;
+          }
+          return true;
+        });
+
+      if (filtered.length === 0) {
+        tbody.innerHTML = `<tr><td colspan="9" class="py-8 text-center text-slate-400">لا توجد حركات مسجلة حالياً. ابدأ بإضافة أول حركة من تبويب (مدخل إدخال البيانات).</td></tr>`;
+        return;
+      }
+
+      tbody.innerHTML = filtered.map(r => {
+        const tStyle = getTypeStyle(r.type);
+        const mStyle = getMethodStyle(r.method);
+        const sStyle = getStatusStyle(r.status);
+        const uid = escapeHtml(r.docId || r.id);
+
+        return `
+          <tr class="hover:bg-white/[0.03] transition">
+            <td class="py-3 px-3.5 font-mono text-xs text-slate-300 whitespace-nowrap">${formatSlashedDate(r.date)}</td>
+            <td class="py-3 px-3.5"><span class="neon-pill ${tStyle.pillClass}">${escapeHtml(r.type)}</span></td>
+            <td class="py-3 px-3.5 font-bold text-white">${escapeHtml(r.description)}</td>
+            <td class="py-3 px-3.5 text-xs text-slate-300">${escapeHtml(r.mainCategory)} / <span class="text-sky-300">${escapeHtml(r.subCategory)}</span></td>
+            <td class="py-3 px-3.5 font-black text-white whitespace-nowrap">${formatJOD(r.amount)}</td>
+            <td class="py-3 px-3.5"><span class="neon-pill ${mStyle.pillClass}">${escapeHtml(r.method)}</span></td>
+            <td class="py-3 px-3.5 text-xs font-bold text-slate-200">${escapeHtml(r.counterparty)}</td>
+            <td class="py-3 px-3.5"><span class="neon-pill ${sStyle.pillClass}">${escapeHtml(r.status)}</span></td>
+            <td class="py-3 px-3.5 text-center whitespace-nowrap">
+              <div class="inline-flex items-center gap-1.5">
+                <button type="button" onclick="window.openEditModal('${uid}')" class="px-2.5 py-1 rounded-lg bg-sky-500/20 hover:bg-sky-500/35 border border-sky-400/50 text-sky-200 text-xs font-bold transition">تعديل</button>
+                <button type="button" onclick="window.confirmDeleteTransaction('${uid}')" class="px-2.5 py-1 rounded-lg bg-red-500/20 hover:bg-red-500/35 border border-red-400/50 text-red-200 text-xs font-bold transition">حذف</button>
+              </div>
+            </td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    function renderBanks(metrics, selectedMonth) {
+      const activeYm = selectedMonth || new Date().toISOString().slice(0, 7);
+      const monthLabel = formatArabicMonthLabel(activeYm);
+      const historyBadge = document.getElementById('banks-history-badge');
+      if (historyBadge) historyBadge.textContent = `حركات ${monthLabel}`;
+
+      const cardsGrid = document.getElementById('banks-cards-grid');
+      const cardConfigs = [
+        { key: 'نقداً (الكاش)', glow: 'glow-emerald', text: 'text-emerald-300' },
+        { key: 'البنك العربي (دينار)', glow: 'glow-blue', text: 'text-blue-300' },
+        { key: 'بنك الاتحاد (دينار)', glow: 'glow-cyan', text: 'text-cyan-300' },
+        { key: 'بنك الاتحاد (دولار)', glow: 'glow-amber', text: 'text-amber-300' }
+      ];
+
+      cardsGrid.innerHTML = cardConfigs.map(cfg => {
+        const info = metrics.accounts[cfg.key] || { balance: 0, inflows: 0, outflows: 0 };
+        const isUnionUSD = cfg.key === 'بنك الاتحاد (دولار)';
+        const usdBal = toUSDFromJOD(info.balance);
+        const mainText = isUnionUSD
+          ? `$${usdBal.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`
+          : formatJOD(info.balance);
+        const subText = isUnionUSD
+          ? `<p class="text-xs font-bold text-slate-300 mt-0.5">يعادل ${formatJOD(info.balance)}</p>`
+          : '';
+
+        const inflowDisplay = isUnionUSD
+          ? `+$${toUSDFromJOD(info.inflows).toFixed(2)}`
+          : `+${Number(info.inflows.toFixed(3))}`;
+        const outflowDisplay = isUnionUSD
+          ? `-$${toUSDFromJOD(info.outflows).toFixed(2)}`
+          : `-${Number(info.outflows.toFixed(3))}`;
+
+        return `
+          <div class="glass-card ${cfg.glow} rounded-2xl p-5 space-y-3">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-extrabold text-slate-200">${cfg.key}</span>
+              <span class="neon-pill pill-green-bright">نشط</span>
+            </div>
+            <div>
+              <p class="text-2xl font-black ${cfg.text}">${mainText}</p>
+              ${subText}
+            </div>
+            <div class="pt-2 border-t border-white/10 space-y-1">
+              <div class="flex items-center justify-between text-[10px] text-slate-400">
+                <span>حركة شهر ${monthLabel}</span>
+                <span>يتصفر شهرياً</span>
+              </div>
+              <div class="flex items-center justify-between text-xs font-bold">
+                <span class="text-emerald-300">وارد: ${inflowDisplay}</span>
+                <span class="text-red-300">صادر: ${outflowDisplay}</span>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      const bankTxs = [...state.transactions]
+        .filter(t => (t.date || '').startsWith(activeYm))
+        .filter(t => t.type.includes('إيداع') || t.type === 'سحب' || t.type.includes('تحويل') || t.method !== 'نقداً (الكاش)')
+        .sort((a, b) => new Date(b.date) - new Date(a.date));
+
+      document.getElementById('banks-history-body').innerHTML = bankTxs.map(r => `
+        <tr class="hover:bg-white/[0.03]">
+          <td class="py-3 px-3.5 font-mono text-xs text-slate-300">${formatSlashedDate(r.date)}</td>
+          <td class="py-3 px-3.5"><span class="neon-pill ${getMethodStyle(r.method).pillClass}">${escapeHtml(r.method)}</span></td>
+          <td class="py-3 px-3.5"><span class="neon-pill ${getTypeStyle(r.type).pillClass}">${escapeHtml(r.type)}</span></td>
+          <td class="py-3 px-3.5 text-white font-semibold">${escapeHtml(r.description)}</td>
+          <td class="py-3 px-3.5 font-black text-white">${formatJOD(r.amount)}</td>
+        </tr>
+      `).join('') || `<tr><td colspan="5" class="py-6 text-center text-slate-400">لا توجد حركات مسجلة في شهر ${monthLabel} (العدادات مصفّرة).</td></tr>`;
+    }
+
+    function renderDebts(metrics) {
+      document.getElementById('debts-receivable-total').textContent = formatJOD(metrics.totalReceivables);
+      document.getElementById('debts-payable-total').textContent = formatJOD(metrics.totalPayables);
+      const net = metrics.totalReceivables - metrics.totalPayables;
+      const netEl = document.getElementById('debts-net-total');
+      netEl.textContent = formatJOD(net);
+      netEl.className = `text-2xl font-black mt-1 ${net >= 0 ? 'text-emerald-300' : 'text-red-300'}`;
+
+      const personEntries = Object.entries(metrics.personBalances).filter(([_, v]) => Math.abs(v) > 0.005);
+      document.getElementById('debts-by-person-list').innerHTML = personEntries.map(([person, bal]) => `
+        <div class="flex items-center justify-between p-3 rounded-xl bg-black/40 border border-white/10">
+          <span class="font-bold text-white">${escapeHtml(person)}</span>
+          <span class="neon-pill ${bal >= 0 ? 'pill-amber' : 'pill-red'}">${bal >= 0 ? `لي: ${formatJOD(bal)}` : `علي: ${formatJOD(Math.abs(bal))}`}</span>
+        </div>
+      `).join('') || `<p class="text-slate-400">لا توجد ذمم معلقة حالياً.</p>`;
+
+      const debtTxs = [...metrics.debtRecords].sort((a, b) => new Date(b.date) - new Date(a.date));
+
+      document.getElementById('debts-table-body').innerHTML = debtTxs.map(r => {
+        const isPending = (r._direction === 'RECEIVABLE' || r._direction === 'PAYABLE') && r._remaining > 0.001;
+        const uid = escapeHtml(r.docId || r.id);
+        const statusDisplay = r._computedStatus || r.status;
+        const remainingDisplay = (r._direction === 'RECEIVABLE' || r._direction === 'PAYABLE')
+          ? formatJOD(r._remaining)
+          : '—';
+
+        const settleBtn = isPending
+          ? `<button type="button" onclick="window.settleDebtTransaction('${uid}')" class="px-2.5 py-1 rounded-lg text-xs font-extrabold bg-emerald-500/25 hover:bg-emerald-500/35 text-emerald-200 border border-emerald-400/60 shadow-[0_0_12px_rgba(16,185,129,0.3)] transition">تسوية / سداد</button>`
+          : `<span class="text-xs text-slate-400">مسددة</span>`;
+
+        return `
+          <tr class="hover:bg-white/[0.03]">
+            <td class="py-3 px-3.5 font-mono text-xs text-slate-300">${formatSlashedDate(r.date)}</td>
+            <td class="py-3 px-3.5 font-bold text-white">${escapeHtml(r.counterparty)}</td>
+            <td class="py-3 px-3.5"><span class="neon-pill ${getTypeStyle(r.type).pillClass}">${escapeHtml(r.type)}</span></td>
+            <td class="py-3 px-3.5 text-slate-200">${escapeHtml(r.description)}</td>
+            <td class="py-3 px-3.5 font-bold text-slate-300">${formatJOD(r.amount)}</td>
+            <td class="py-3 px-3.5 font-black ${isPending ? 'text-amber-300' : 'text-emerald-300'}">${remainingDisplay}</td>
+            <td class="py-3 px-3.5"><span class="neon-pill ${getStatusStyle(statusDisplay).pillClass}">${escapeHtml(statusDisplay)}</span></td>
+            <td class="py-3 px-3.5 text-center whitespace-nowrap">${settleBtn}</td>
+          </tr>
+        `;
+      }).join('') || `<tr><td colspan="8" class="py-6 text-center text-slate-400">لا توجد سجلات ذمم.</td></tr>`;
+    }
+
+    function renderInvestments(metrics) {
+      const s = metrics.investmentStats;
+      document.getElementById('inv-count-badge').textContent = `${state.investments.length} حركات استثمارية`;
+
+      const currentValUSD = state.appCurrentValueUSD > 0 ? state.appCurrentValueUSD : s.invTotalNetUSD;
+      const totalPLUSD = s.invDividendsUSD + (state.appCurrentValueUSD > 0 ? (state.appCurrentValueUSD - s.invTotalNetUSD) : 0);
+      const passiveAnnualUSD = s.invTotalNetUSD * 0.048;
+
+      document.getElementById('inv-kpi-invested').textContent = `$${s.invTotalNetUSD.toFixed(2)}`;
+      document.getElementById('inv-kpi-invested-sub').textContent = `رأس المال: $${Math.max(0, s.invTotalNetUSD - s.invProfitPartUSD).toFixed(2)} | أرباح: $${s.invProfitPartUSD.toFixed(2)}`;
+
+      document.getElementById('inv-kpi-current').textContent = `$${currentValUSD.toFixed(2)}`;
+      const plEl = document.getElementById('inv-kpi-pl');
+      plEl.textContent = `${totalPLUSD >= 0 ? '+' : '-'}$${Math.abs(totalPLUSD).toFixed(2)}`;
+      plEl.className = `text-2xl font-black mt-1 ${totalPLUSD >= 0 ? 'text-emerald-300' : 'text-red-300'}`;
+      document.getElementById('inv-kpi-fees-sub').textContent = `عمولات مدفوعة: $${s.invFeesUSD.toFixed(2)}`;
+
+      document.getElementById('inv-kpi-passive').textContent = `$${passiveAnnualUSD.toFixed(2)} / سنة`;
+      document.getElementById('inv-kpi-passive-sub').textContent = `≈ $${(passiveAnnualUSD / 12).toFixed(2)} شهرياً`;
+
+      const p1Pct = Math.min(100, Math.round((s.invP1USD / 130) * 100));
+      document.getElementById('inv-p1-pct').textContent = `${p1Pct}%`;
+      document.getElementById('inv-p1-bar').style.width = `${p1Pct}%`;
+      document.getElementById('inv-p1-cur').textContent = `المستثمر: $${s.invP1USD.toFixed(2)}`;
+
+      const emAED = s.invEmergencyUSD * state.rates.USD_TO_AED;
+      const p2Pct = Math.min(100, Math.round((emAED / 8000) * 100));
+      document.getElementById('inv-p2-pct').textContent = `${p2Pct}%`;
+      document.getElementById('inv-p2-bar').style.width = `${p2Pct}%`;
+      document.getElementById('inv-p2-cur').textContent = `الرصيد: ${Math.round(emAED).toLocaleString()} AED`;
+
+      const totAED = s.invTotalNetUSD * state.rates.USD_TO_AED;
+      const p5Pct = Math.min(100, Number(((totAED / 87500) * 100).toFixed(1)));
+      document.getElementById('inv-p5-pct').textContent = `${p5Pct}%`;
+      document.getElementById('inv-p5-bar').style.width = `${p5Pct}%`;
+      document.getElementById('inv-p5-cur').textContent = `الإجمالي: ${Math.round(totAED).toLocaleString()} AED`;
+
+      const grossTotal = s.invTotalNetUSD + s.invFeesUSD;
+      const feeRatio = grossTotal > 0 ? ((s.invFeesUSD / grossTotal) * 100).toFixed(2) : '0.00';
+      document.getElementById('inv-fee-impact-box').innerHTML = `
+        <div class="p-3 rounded-xl bg-black/40 border border-white/10 flex justify-between">
+          <span class="text-slate-300">إجمالي العمولات المقتطعة:</span>
+          <span class="font-black text-red-300">$${s.invFeesUSD.toFixed(2)} (${feeRatio}%)</span>
+        </div>
+        <div class="p-3 rounded-xl bg-black/40 border border-white/10 flex justify-between">
+          <span class="text-slate-300">صافي المبلغ العامل في السوق:</span>
+          <span class="font-black text-emerald-300">$${s.invTotalNetUSD.toFixed(2)}</span>
+        </div>
+      `;
+
+      // قيمة كل صندوق (من تطبيقك)
+      const trackedFunds = ['SPSK', 'SPRE', 'SPUS', 'HLAL', 'ADNOC', 'ADIB', 'TECOM', 'EMERGENCY'];
+      const activeFunds = trackedFunds.filter(code => (s.assetHoldingsUSD[code] || 0) > 0 || (state.fundValuesUSD[code] || 0) > 0);
+      const displayFunds = activeFunds.length > 0 ? activeFunds : ['SPSK', 'SPRE', 'SPUS', 'HLAL'];
+
+      document.getElementById('inv-fund-values-box').innerHTML = displayFunds.map(code => {
+        const invested = s.assetHoldingsUSD[code] || 0;
+        const market = state.fundValuesUSD[code] || 0;
+        const diff = market > 0 ? market - invested : 0;
+        return `
+          <div class="p-2.5 rounded-xl bg-black/40 border border-white/10 flex items-center justify-between gap-2">
+            <div>
+              <p class="font-bold text-white">${escapeHtml(code)}</p>
+              <p class="text-[11px] text-slate-400">مستثمر: $${invested.toFixed(2)}</p>
+            </div>
+            <div class="flex items-center gap-2">
+              <input type="number" step="0.01" min="0" value="${market || ''}" placeholder="$0.00" onchange="window.updateFundValue('${code}', this.value)" class="w-24 bg-black/60 border border-white/15 focus:border-orange-400 rounded-lg px-2 py-1 text-xs font-bold text-white text-left focus:outline-none" />
+              ${market > 0 ? `<span class="text-[11px] font-bold ${diff >= 0 ? 'text-emerald-300' : 'text-red-300'}">${diff >= 0 ? '+' : ''}${diff.toFixed(1)}</span>` : ''}
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      // التوزيع المستهدف ومقارنته بالفعلي
+      const targetCodes = Object.keys(state.targetAllocations);
+      const totalPortfolioUSD = s.invTotalNetUSD || 0;
+      document.getElementById('inv-target-alloc-box').innerHTML = targetCodes.map(code => {
+        const targetPct = Number(state.targetAllocations[code]) || 0;
+        const actualUSD = s.assetHoldingsUSD[code] || 0;
+        const actualPct = totalPortfolioUSD > 0 ? Math.round((actualUSD / totalPortfolioUSD) * 100) : 0;
+        return `
+          <div class="p-2.5 rounded-xl bg-black/40 border border-white/10 flex items-center justify-between gap-2">
+            <div>
+              <p class="font-bold text-white">${escapeHtml(code)}</p>
+              <p class="text-[11px] text-slate-400">الفعلي: <span class="text-orange-300 font-bold">${actualPct}%</span></p>
+            </div>
+            <div class="flex items-center gap-1.5">
+              <input type="number" step="1" min="0" max="100" value="${targetPct}" onchange="window.updateTargetAlloc('${code}', this.value)" class="w-16 bg-black/60 border border-white/15 focus:border-orange-400 rounded-lg px-2 py-1 text-xs font-bold text-white text-center focus:outline-none" />
+              <span class="text-slate-400 font-bold">%</span>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      // جدول الحركات الاستثمارية
+      document.getElementById('inv-ledger-body').innerHTML = [...state.investments]
+        .sort((a, b) => new Date(b.date) - new Date(a.date))
+        .map(item => {
+          const netUSD = Math.max(0, (Number(item.amountUSD) || 0) - (Number(item.feeUSD) || 0));
+          const uid = escapeHtml(item.docId || item.id);
+          return `
+            <tr class="hover:bg-white/[0.03]">
+              <td class="py-3 px-3.5 font-mono text-xs text-slate-300">${formatSlashedDate(item.date)}</td>
+              <td class="py-3 px-3.5 font-bold text-orange-200">${item.type === 'DEPOSIT' ? '📥 إيداع' : item.type === 'DIVIDEND' ? '💵 توزيعات' : '🔄 بيع'}</td>
+              <td class="py-3 px-3.5 text-slate-300">${PHASE_NAMES[item.phase] || item.phase}</td>
+              <td class="py-3 px-3.5 font-extrabold text-white">${escapeHtml(item.asset)}</td>
+              <td class="py-3 px-3.5 font-black text-emerald-300">$${netUSD.toFixed(2)}</td>
+              <td class="py-3 px-3.5 text-slate-300">${formatJOD(toJODFromUSD(netUSD))}</td>
+              <td class="py-3 px-3.5 text-slate-400">${escapeHtml(item.notes || '—')}</td>
+              <td class="py-3 px-3.5 text-center">
+                <button type="button" onclick="window.deleteInvestmentItem('${uid}')" class="px-2.5 py-1 rounded-lg bg-red-500/20 hover:bg-red-500/35 border border-red-400/50 text-red-200 text-xs font-bold">حذف</button>
+              </td>
+            </tr>
+          `;
+        }).join('') || `<tr><td colspan="8" class="py-6 text-center text-slate-400">لا توجد حركات استثمارية مسجلة بعد.</td></tr>`;
+
+      // حساب زكاة المحفظة الاستثمارية
+      renderInvestmentZakat(currentValUSD);
+
+      // رسوم تبويب الاستثمارات
+      renderInvestmentCharts('inv-timeline-chart', 'inv-donut-chart', 'inv-asset-breakdown', s, 'USD', true);
+    }
+
+    function renderInvestmentZakat(portfolioMarketUSD) {
+      const goldInput = document.getElementById('zakat-gold-price-input');
+      const goldPrice = parseFloat(goldInput?.value) || state.goldPricePerGramUSD || 85;
+      state.goldPricePerGramUSD = goldPrice;
+
+      const nisabUSD = goldPrice * 85;
+      const reachedNisab = portfolioMarketUSD >= nisabUSD && portfolioMarketUSD > 0;
+      const zakatDueUSD = reachedNisab ? portfolioMarketUSD * 0.025 : 0;
+
+      const badge = document.getElementById('inv-zakat-status-badge');
+      if (badge) {
+        badge.className = `neon-pill ${reachedNisab ? 'pill-amber' : 'pill-emerald'}`;
+        badge.textContent = reachedNisab ? 'بلغت النصاب (تجب الزكاة عند الحول)' : 'دون النصاب الشرعي حالياً';
+      }
+
+      document.getElementById('inv-zakat-nisab-text').textContent = `نصاب 85غ ذهب: $${nisabUSD.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
+      document.getElementById('inv-zakat-base-usd').textContent = `$${portfolioMarketUSD.toFixed(2)}`;
+      document.getElementById('inv-zakat-base-jod').textContent = `يعادل ${formatJOD(toJODFromUSD(portfolioMarketUSD))}`;
+      document.getElementById('inv-zakat-due-usd').textContent = `$${zakatDueUSD.toFixed(2)}`;
+      document.getElementById('inv-zakat-due-jod').textContent = `يعادل ${formatJOD(toJODFromUSD(zakatDueUSD))} (2.5% سنوياً)`;
+      document.getElementById('inv-zakat-monthly-usd').textContent = `$${(zakatDueUSD / 12).toFixed(2)} / شهر`;
+    }
+
+    function renderInvestmentCharts(lineCanvasId, donutCanvasId, listId, s, displayCurrency, isInvTab) {
+      if (typeof Chart === 'undefined') return;
+      const lineEl = document.getElementById(lineCanvasId);
+      const donutEl = document.getElementById(donutCanvasId);
+      const listEl = document.getElementById(listId);
+      if (!lineEl || !donutEl || !listEl) return;
+
+      const factor = displayCurrency === 'JOD' ? state.rates.USD_TO_JOD : displayCurrency === 'AED' ? state.rates.USD_TO_AED : 1;
+      const lineData = s.timelineValuesUSD.map(v => Number((v * factor).toFixed(2)));
+
+      if (isInvTab && invTimelineChart) invTimelineChart.destroy();
+      if (!isInvTab && dashInvTimelineChart) dashInvTimelineChart.destroy();
+
+      const lineChart = new Chart(lineEl.getContext('2d'), {
+        type: 'line',
+        data: {
+          labels: s.timelineLabels.length ? s.timelineLabels : ['البداية'],
+          datasets: [{
+            label: `نمو المحفظة (${displayCurrency})`,
+            data: lineData.length ? lineData : [0],
+            borderColor: isInvTab ? '#fb923c' : '#c084fc',
+            backgroundColor: isInvTab ? 'rgba(249, 115, 22, 0.18)' : 'rgba(168, 85, 247, 0.18)',
+            borderWidth: 3,
+            fill: true,
+            tension: 0.35
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: { legend: { labels: { color: '#e2e8f0', font: { family: 'Cairo', weight: 'bold' } } } },
+          scales: {
+            x: { ticks: { color: '#94a3b8', font: { family: 'Cairo' } }, grid: { color: 'rgba(255,255,255,0.05)' } },
+            y: { beginAtZero: true, ticks: { color: '#94a3b8', font: { family: 'Cairo' } }, grid: { color: 'rgba(255,255,255,0.05)' } }
+          }
+        }
+      });
+
+      if (isInvTab) invTimelineChart = lineChart;
+      else dashInvTimelineChart = lineChart;
+
+      const activeEntries = Object.entries(s.assetHoldingsUSD).filter(([_, val]) => val > 0.01);
+      const totalUSD = activeEntries.reduce((acc, [_, val]) => acc + val, 0);
+
+      if (isInvTab && invDonutChart) invDonutChart.destroy();
+      if (!isInvTab && dashInvDonutChart) dashInvDonutChart.destroy();
+
+      const donutChart = new Chart(donutEl.getContext('2d'), {
+        type: 'doughnut',
+        data: {
+          labels: activeEntries.length ? activeEntries.map(([k]) => ASSET_META[k]?.name || k) : ['لا توجد أصول'],
+          datasets: [{
+            data: activeEntries.length ? activeEntries.map(([_, v]) => Number((v * factor).toFixed(2))) : [1],
+            backgroundColor: activeEntries.length ? activeEntries.map(([k]) => ASSET_META[k]?.color || '#fb923c') : ['#1e293b'],
+            borderColor: '#0a0d1c',
+            borderWidth: 2
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          cutout: '64%',
+          plugins: { legend: { display: false } }
+        }
+      });
+
+      if (isInvTab) invDonutChart = donutChart;
+      else dashInvDonutChart = donutChart;
+
+      if (activeEntries.length === 0) {
+        listEl.innerHTML = `<p class="text-slate-400">لا توجد أصول نشطة بعد.</p>`;
+      } else {
+        listEl.innerHTML = activeEntries.map(([code, usdVal]) => {
+          const pct = totalUSD > 0 ? Math.round((usdVal / totalUSD) * 100) : 0;
+          const meta = ASSET_META[code] || { name: code, color: '#fb923c' };
+          return `
+            <div class="flex items-center justify-between p-2 rounded-xl bg-black/40 border border-white/10">
+              <div class="flex items-center gap-2">
+                <span class="w-2.5 h-2.5 rounded-full" style="background:${meta.color}"></span>
+                <span class="font-bold text-slate-200">${meta.name}</span>
+              </div>
+              <span class="font-black text-white">${formatInvCurrency(usdVal, displayCurrency)} <span class="text-purple-300">(${pct}%)</span></span>
+            </div>
+          `;
+        }).join('');
+      }
+    }
+
+    function renderDashboard(metrics) {
+      const curr = state.dashCurrency;
+      const s = metrics.investmentStats;
+
+      document.getElementById('dash-net-worth').textContent = formatJOD(metrics.netWorthJOD);
+      document.getElementById('dash-cash-liquid').textContent = formatJOD(metrics.cashLiquid);
+      document.getElementById('dash-bank-liquid').textContent = formatJOD(metrics.bankLiquid);
+      document.getElementById('dash-receivables').textContent = formatJOD(metrics.totalReceivables);
+      document.getElementById('dash-payables').textContent = formatJOD(metrics.totalPayables);
+
+      const currentValUSD = state.appCurrentValueUSD > 0 ? state.appCurrentValueUSD : s.invTotalNetUSD;
+      const totalPLUSD = s.invDividendsUSD + (state.appCurrentValueUSD > 0 ? (state.appCurrentValueUSD - s.invTotalNetUSD) : 0);
+      const passiveAnnualUSD = s.invTotalNetUSD * 0.048;
+
+      document.getElementById('dash-inv-invested').textContent = formatInvCurrency(s.invTotalNetUSD, curr);
+      document.getElementById('dash-inv-invested-sub').textContent = `رأس المال: ${formatInvCurrency(Math.max(0, s.invTotalNetUSD - s.invProfitPartUSD), curr)} | أرباح: ${formatInvCurrency(s.invProfitPartUSD, curr)}`;
+      document.getElementById('dash-inv-current').textContent = formatInvCurrency(currentValUSD, curr);
+
+      const dashPlEl = document.getElementById('dash-inv-pl');
+      dashPlEl.textContent = formatInvCurrency(totalPLUSD, curr, true);
+      dashPlEl.className = `text-2xl font-black mt-1 ${totalPLUSD >= 0 ? 'text-emerald-300' : 'text-red-300'}`;
+      document.getElementById('dash-inv-fees-sub').textContent = `عمولات مدفوعة: ${formatInvCurrency(s.invFeesUSD, curr)}`;
+
+      document.getElementById('dash-inv-passive').textContent = `${formatInvCurrency(passiveAnnualUSD, curr)} / سنة`;
+      document.getElementById('dash-inv-passive-sub').textContent = `≈ ${formatInvCurrency(passiveAnnualUSD / 12, curr)} شهرياً`;
+
+      const p1Pct = Math.min(100, Math.round((s.invP1USD / 130) * 100));
+      document.getElementById('dash-p1-pct').textContent = `${p1Pct}%`;
+      document.getElementById('dash-p1-bar').style.width = `${p1Pct}%`;
+      document.getElementById('dash-p1-cur').textContent = `المستثمر: $${s.invP1USD.toFixed(2)}`;
+
+      const emAED = s.invEmergencyUSD * state.rates.USD_TO_AED;
+      const p2Pct = Math.min(100, Math.round((emAED / 8000) * 100));
+      document.getElementById('dash-p2-pct').textContent = `${p2Pct}%`;
+      document.getElementById('dash-p2-bar').style.width = `${p2Pct}%`;
+      document.getElementById('dash-p2-cur').textContent = `الرصيد: ${Math.round(emAED).toLocaleString()} AED`;
+
+      const totAED = s.invTotalNetUSD * state.rates.USD_TO_AED;
+      const p5Pct = Math.min(100, Number(((totAED / 87500) * 100).toFixed(1)));
+      document.getElementById('dash-p5-pct').textContent = `${p5Pct}%`;
+      document.getElementById('dash-p5-bar').style.width = `${p5Pct}%`;
+      document.getElementById('dash-p5-cur').textContent = `الإجمالي: ${Math.round(totAED).toLocaleString()} AED`;
+
+      renderInvestmentCharts('dash-inv-timeline-chart', 'dash-inv-donut-chart', 'dash-inv-asset-breakdown', s, curr, false);
+
+      const months = getAvailableMonths();
+      const monthSel = document.getElementById('dash-month-select');
+      const prevMonth = monthSel.value;
+      monthSel.innerHTML = months.map(m => `<option value="${m}">${formatArabicMonthLabel(m)} (${m})</option>`).join('');
+      if (months.includes(prevMonth)) monthSel.value = prevMonth;
+
+      const selectedMonth = monthSel.value || months[0];
+      const mData = metrics.monthlyMap[selectedMonth] || { income: 0, expense: 0, incomeItems: [], expenseItems: [] };
+
+      document.getElementById('dash-month-income-total').textContent = formatJOD(mData.income);
+      document.getElementById('dash-month-expense-total').textContent = formatJOD(mData.expense);
+
+      document.getElementById('dash-month-income-body').innerHTML = mData.incomeItems.map(r => `
+        <tr>
+          <td class="py-2 px-3 font-mono text-slate-300">${formatSlashedDate(r.date)}</td>
+          <td class="py-2 px-3 font-bold text-white">${escapeHtml(r.description)}</td>
+          <td class="py-2 px-3 text-slate-300">${escapeHtml(r.method)}</td>
+          <td class="py-2 px-3 font-black text-emerald-300">${formatJOD(r.amount)}</td>
+        </tr>
+      `).join('') || `<tr><td colspan="4" class="py-4 text-center text-slate-400">لا توجد إيرادات مسجلة في هذا الشهر.</td></tr>`;
+
+      document.getElementById('dash-month-expense-body').innerHTML = mData.expenseItems.map(r => `
+        <tr>
+          <td class="py-2 px-3 font-mono text-slate-300">${formatSlashedDate(r.date)}</td>
+          <td class="py-2 px-3 font-bold text-white">${escapeHtml(r.description)}</td>
+          <td class="py-2 px-3 text-slate-300">${escapeHtml(r.method)}</td>
+          <td class="py-2 px-3 font-black text-red-300">${formatJOD(r.amount)}</td>
+        </tr>
+      `).join('') || `<tr><td colspan="4" class="py-4 text-center text-slate-400">لا توجد مصروفات مسجلة في هذا الشهر.</td></tr>`;
+
+      if (typeof Chart !== 'undefined') {
+        const orderedMonths = [...months].reverse();
+        const incSeries = orderedMonths.map(m => Number((metrics.monthlyMap[m]?.income || 0).toFixed(2)));
+        const expSeries = orderedMonths.map(m => Number((metrics.monthlyMap[m]?.expense || 0).toFixed(2)));
+
+        if (dashIncomeExpenseChart) dashIncomeExpenseChart.destroy();
+        const ieCtx = document.getElementById('dash-income-expense-chart').getContext('2d');
+        dashIncomeExpenseChart = new Chart(ieCtx, {
+          type: 'bar',
+          data: {
+            labels: orderedMonths.map(m => formatArabicMonthLabel(m)),
+            datasets: [
+              {
+                label: 'الإيرادات (د.أ)',
+                data: incSeries,
+                backgroundColor: 'rgba(16, 185, 129, 0.85)',
+                borderColor: '#34d399',
+                borderWidth: 1,
+                borderRadius: 6
+              },
+              {
+                label: 'المصروفات (د.أ)',
+                data: expSeries,
+                backgroundColor: 'rgba(239, 68, 68, 0.85)',
+                borderColor: '#f87171',
+                borderWidth: 1,
+                borderRadius: 6
+              }
+            ]
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: {
+              legend: { labels: { color: '#f8fafc', font: { family: 'Cairo', weight: 'bold' } } }
+            },
+            scales: {
+              x: { ticks: { color: '#cbd5e1', font: { family: 'Cairo' } }, grid: { color: 'rgba(255,255,255,0.05)' } },
+              y: { beginAtZero: true, ticks: { color: '#cbd5e1', font: { family: 'Cairo' } }, grid: { color: 'rgba(255,255,255,0.05)' } }
+            }
+          }
+        });
+      }
+
+      renderDashboardCategoryAnalytics(metrics, selectedMonth, months);
+      renderProjectionSimulator(s.invTotalNetUSD);
+    }
+
+    function renderDashboardCategoryAnalytics(metrics, selectedMonth, months) {
+      const mData = metrics.monthlyMap[selectedMonth] || { income: 0, expense: 0, incomeItems: [], expenseItems: [] };
+
+      // مقارنة الشهر السابق
+      const currIdx = months.indexOf(selectedMonth);
+      const prevMonthKey = currIdx !== -1 && months[currIdx + 1] ? months[currIdx + 1] : null;
+      const momBadge = document.getElementById('dash-mom-comparison-badge');
+      if (momBadge) {
+        if (prevMonthKey && metrics.monthlyMap[prevMonthKey]) {
+          const prevExp = metrics.monthlyMap[prevMonthKey].expense || 0;
+          if (prevExp > 0) {
+            const diffPct = (((mData.expense - prevExp) / prevExp) * 100).toFixed(1);
+            if (mData.expense <= prevExp) {
+              momBadge.className = 'neon-pill pill-emerald';
+              momBadge.textContent = `📉 مصاريفك أقل بـ ${Math.abs(diffPct)}% من الشهر السابق`;
+            } else {
+              momBadge.className = 'neon-pill pill-red';
+              momBadge.textContent = `📈 مصاريفك أعلى بـ ${diffPct}% من الشهر السابق`;
+            }
+          } else {
+            momBadge.className = 'neon-pill pill-cyan';
+            momBadge.textContent = `لا توجد مصروفات مسجلة في ${formatArabicMonthLabel(prevMonthKey)}`;
+          }
+        } else {
+          momBadge.className = 'neon-pill pill-cyan';
+          momBadge.textContent = 'أول شهر مسجل';
+        }
+      }
+
+      // 1. تجميع المصروفات حسب التصنيف الفرعي
+      const expGroups = {};
+      mData.expenseItems.forEach(item => {
+        const k = item.subCategory || 'أخرى';
+        expGroups[k] = (expGroups[k] || 0) + (Number(item.amount) || 0);
+      });
+      const expEntries = Object.entries(expGroups).sort((a, b) => b[1] - a[1]);
+      const palette = ['#f87171', '#fb923c', '#fbbf24', '#38bdf8', '#c084fc', '#f472b6', '#34d399'];
+
+      if (typeof Chart !== 'undefined') {
+        if (dashExpenseDonutChart) dashExpenseDonutChart.destroy();
+        dashExpenseDonutChart = new Chart(document.getElementById('dash-expense-donut').getContext('2d'), {
+          type: 'doughnut',
+          data: {
+            labels: expEntries.length ? expEntries.map(([k]) => k) : ['لا توجد مصروفات'],
+            datasets: [{
+              data: expEntries.length ? expEntries.map(([_, v]) => Number(v.toFixed(2))) : [1],
+              backgroundColor: expEntries.length ? expEntries.map((_, i) => palette[i % palette.length]) : ['#1e293b'],
+              borderColor: '#0a0d1c',
+              borderWidth: 2
+            }]
+          },
+          options: { responsive: true, maintainAspectRatio: false, cutout: '62%', plugins: { legend: { display: false } } }
+        });
+      }
+
+      document.getElementById('dash-expense-breakdown').innerHTML = expEntries.slice(0, 5).map(([k, v], i) => {
+        const pct = mData.expense > 0 ? Math.round((v / mData.expense) * 100) : 0;
+        return `
+          <div class="flex items-center justify-between px-2.5 py-1.5 rounded-lg bg-white/[0.03]">
+            <span class="flex items-center gap-1.5 text-slate-200"><span class="w-2 h-2 rounded-full" style="background:${palette[i % palette.length]}"></span>${escapeHtml(k)}</span>
+            <span class="font-bold text-red-300">${formatJOD(v)} (${pct}%)</span>
+          </div>
+        `;
+      }).join('') || `<p class="text-center text-slate-400 py-2">لا توجد مصروفات في هذا الشهر.</p>`;
+
+      // 2. تجميع الإيرادات حسب التصنيف الفرعي
+      const incGroups = {};
+      mData.incomeItems.forEach(item => {
+        const k = item.subCategory || 'أخرى';
+        incGroups[k] = (incGroups[k] || 0) + (Number(item.amount) || 0);
+      });
+      const incEntries = Object.entries(incGroups).sort((a, b) => b[1] - a[1]);
+      const incPalette = ['#34d399', '#22d3ee', '#38bdf8', '#a78bfa', '#fbbf24'];
+
+      if (typeof Chart !== 'undefined') {
+        if (dashIncomeDonutChart) dashIncomeDonutChart.destroy();
+        dashIncomeDonutChart = new Chart(document.getElementById('dash-income-donut').getContext('2d'), {
+          type: 'doughnut',
+          data: {
+            labels: incEntries.length ? incEntries.map(([k]) => k) : ['لا توجد إيرادات'],
+            datasets: [{
+              data: incEntries.length ? incEntries.map(([_, v]) => Number(v.toFixed(2))) : [1],
+              backgroundColor: incEntries.length ? incEntries.map((_, i) => incPalette[i % incPalette.length]) : ['#1e293b'],
+              borderColor: '#0a0d1c',
+              borderWidth: 2
+            }]
+          },
+          options: { responsive: true, maintainAspectRatio: false, cutout: '62%', plugins: { legend: { display: false } } }
+        });
+      }
+
+      document.getElementById('dash-income-breakdown').innerHTML = incEntries.slice(0, 5).map(([k, v], i) => {
+        const pct = mData.income > 0 ? Math.round((v / mData.income) * 100) : 0;
+        return `
+          <div class="flex items-center justify-between px-2.5 py-1.5 rounded-lg bg-white/[0.03]">
+            <span class="flex items-center gap-1.5 text-slate-200"><span class="w-2 h-2 rounded-full" style="background:${incPalette[i % incPalette.length]}"></span>${escapeHtml(k)}</span>
+            <span class="font-bold text-emerald-300">${formatJOD(v)} (${pct}%)</span>
+          </div>
+        `;
+      }).join('') || `<p class="text-center text-slate-400 py-2">لا توجد إيرادات في هذا الشهر.</p>`;
+
+      // 3. تحليل الذمم والديون (لي vs علي)
+      const rec = metrics.totalReceivables;
+      const pay = metrics.totalPayables;
+      const hasDebts = rec > 0.005 || pay > 0.005;
+
+      if (typeof Chart !== 'undefined') {
+        if (dashDebtsDonutChart) dashDebtsDonutChart.destroy();
+        dashDebtsDonutChart = new Chart(document.getElementById('dash-debts-donut').getContext('2d'), {
+          type: 'doughnut',
+          data: {
+            labels: hasDebts ? ['ديون لي (عند الآخرين)', 'التزامات علي'] : ['لا توجد ذمم معلقة'],
+            datasets: [{
+              data: hasDebts ? [Number(rec.toFixed(2)), Number(pay.toFixed(2))] : [1],
+              backgroundColor: hasDebts ? ['#fbbf24', '#f87171'] : ['#1e293b'],
+              borderColor: '#0a0d1c',
+              borderWidth: 2
+            }]
+          },
+          options: { responsive: true, maintainAspectRatio: false, cutout: '62%', plugins: { legend: { display: false } } }
+        });
+      }
+
+      const netDebts = rec - pay;
+      document.getElementById('dash-debts-breakdown').innerHTML = `
+        <div class="flex items-center justify-between px-2.5 py-1.5 rounded-lg bg-white/[0.03]">
+          <span class="flex items-center gap-1.5 text-slate-200"><span class="w-2 h-2 rounded-full bg-amber-400"></span>ديون لي (عند الآخرين)</span>
+          <span class="font-bold text-amber-300">${formatJOD(rec)}</span>
+        </div>
+        <div class="flex items-center justify-between px-2.5 py-1.5 rounded-lg bg-white/[0.03]">
+          <span class="flex items-center gap-1.5 text-slate-200"><span class="w-2 h-2 rounded-full bg-red-400"></span>التزامات علي</span>
+          <span class="font-bold text-red-300">${formatJOD(pay)}</span>
+        </div>
+        <div class="flex items-center justify-between px-2.5 py-1.5 rounded-lg bg-white/[0.06] border border-white/10">
+          <span class="font-bold text-white">صافي الذمم</span>
+          <span class="font-black ${netDebts >= 0 ? 'text-emerald-300' : 'text-red-300'}">${formatJOD(netDebts)}</span>
+        </div>
+      `;
+    }
+
+    function renderProjectionSimulator(currentUSD) {
+      const monthly = parseFloat(document.getElementById('sim-monthly').value) || 0;
+      const annualRate = (parseFloat(document.getElementById('sim-return').value) || 0) / 100;
+      const monthlyRate = annualRate / 12;
+
+      const years = ['2026', '2027', '2028', '2029', '2030', '2031'];
+      const balancesAED = [];
+      let balUSD = currentUSD;
+
+      for (let y = 0; y < years.length; y++) {
+        for (let m = 0; m < 12; m++) {
+          balUSD = balUSD * (1 + monthlyRate) + monthly;
+        }
+        balancesAED.push(Math.round(balUSD * state.rates.USD_TO_AED));
+      }
+
+      const finalAED = balancesAED[balancesAED.length - 1] || 0;
+      const pctGoal = Math.min(100, ((finalAED / 87500) * 100).toFixed(1));
+
+      document.getElementById('sim-summary-box').innerHTML = `
+        <div class="flex justify-between"><span class="text-slate-300">الرصيد المتوقع نهاية 2031:</span><span class="font-black text-purple-200">${finalAED.toLocaleString()} AED</span></div>
+        <div class="flex justify-between"><span class="text-slate-300">نسبة تحقيق هدف 87,500 AED:</span><span class="font-black text-emerald-300">${pctGoal}%</span></div>
+      `;
+
+      if (typeof Chart === 'undefined') return;
+      if (dashProjChart) dashProjChart.destroy();
+      const ctx = document.getElementById('dash-proj-chart').getContext('2d');
+      dashProjChart = new Chart(ctx, {
+        type: 'line',
+        data: {
+          labels: years,
+          datasets: [{
+            label: 'النمو التراكمي المتوقع (AED)',
+            data: balancesAED,
+            borderColor: '#a855f7',
+            backgroundColor: 'rgba(168, 85, 247, 0.2)',
+            borderWidth: 3,
+            fill: true,
+            tension: 0.35
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: { legend: { labels: { color: '#f8fafc', font: { family: 'Cairo', weight: 'bold' } } } },
+          scales: {
+            x: { ticks: { color: '#cbd5e1', font: { family: 'Cairo' } }, grid: { color: 'rgba(255,255,255,0.05)' } },
+            y: { beginAtZero: true, ticks: { color: '#cbd5e1', font: { family: 'Cairo' } }, grid: { color: 'rgba(255,255,255,0.05)' } }
+          }
+        }
+      });
+    }
+
+    function renderReport(metrics) {
+      const months = getAvailableMonths();
+      const repSel = document.getElementById('report-month-select');
+      const prev = repSel.value;
+      repSel.innerHTML = months.map(m => `<option value="${m}">${formatArabicMonthLabel(m)} (${m})</option>`).join('');
+      if (months.includes(prev)) repSel.value = prev;
+
+      const selectedMonth = repSel.value || months[0];
+      const mData = metrics.monthlyMap[selectedMonth] || { income: 0, expense: 0, incomeItems: [], expenseItems: [] };
+      const netFlow = mData.income - mData.expense;
+      const s = metrics.investmentStats;
+
+      document.getElementById('report-content-container').innerHTML = `
+        <div class="glass-card glow-cyan rounded-3xl p-6 space-y-6" id="printable-report-box">
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-white/10 pb-4">
+            <div>
+              <span class="neon-pill pill-cyan">ملخص رسمي</span>
+              <h3 class="text-xl font-black text-white mt-2">التقرير المالي لشهر ${formatArabicMonthLabel(selectedMonth)}</h3>
+            </div>
+            <div class="text-left text-xs text-slate-400">
+              <p>رمز المحفظة: <span class="font-mono text-cyan-300">${activeWorkspaceId}</span></p>
+              <p>تاريخ الاستخراج: ${formatSlashedDate(new Date().toISOString().slice(0, 10))}</p>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <div class="bg-black/40 border border-emerald-400/30 rounded-2xl p-4">
+              <p class="text-xs text-slate-300">إجمالي إيرادات الشهر</p>
+              <p class="text-xl font-black text-emerald-300 mt-1">${formatJOD(mData.income)}</p>
+            </div>
+            <div class="bg-black/40 border border-red-400/30 rounded-2xl p-4">
+              <p class="text-xs text-slate-300">إجمالي مصروفات الشهر</p>
+              <p class="text-xl font-black text-red-300 mt-1">${formatJOD(mData.expense)}</p>
+            </div>
+            <div class="bg-black/40 border border-cyan-400/30 rounded-2xl p-4">
+              <p class="text-xs text-slate-300">صافي التدفق الشهري</p>
+              <p class="text-xl font-black ${netFlow >= 0 ? 'text-cyan-300' : 'text-red-300'} mt-1">${netFlow >= 0 ? '+' : ''}${formatJOD(netFlow)}</p>
+            </div>
+            <div class="bg-black/40 border border-purple-400/30 rounded-2xl p-4">
+              <p class="text-xs text-slate-300">صافي الثروة الكلي الحالي</p>
+              <p class="text-xl font-black text-purple-200 mt-1">${formatJOD(metrics.netWorthJOD)}</p>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-5 text-xs">
+            <div class="bg-black/40 border border-white/10 rounded-2xl p-4 space-y-2.5">
+              <h4 class="text-sm font-extrabold text-cyan-300 border-b border-white/10 pb-2">تفصيل السيولة والبنوك الحالية</h4>
+              <div class="flex justify-between"><span>السيولة النقدية (الكاش):</span><span class="font-bold text-emerald-300">${formatJOD(metrics.cashLiquid)}</span></div>
+              <div class="flex justify-between"><span>البنك العربي (دينار):</span><span class="font-bold text-blue-300">${formatJOD(metrics.accounts['البنك العربي (دينار)'].balance)}</span></div>
+              <div class="flex justify-between"><span>بنك الاتحاد (دينار):</span><span class="font-bold text-cyan-300">${formatJOD(metrics.accounts['بنك الاتحاد (دينار)'].balance)}</span></div>
+              <div class="flex justify-between"><span>بنك الاتحاد (دولار):</span><span class="font-bold text-amber-300">$${toUSDFromJOD(metrics.accounts['بنك الاتحاد (دولار)'].balance).toFixed(2)} (${formatJOD(metrics.accounts['بنك الاتحاد (دولار)'].balance)})</span></div>
+            </div>
+
+            <div class="bg-black/40 border border-white/10 rounded-2xl p-4 space-y-2.5">
+              <h4 class="text-sm font-extrabold text-orange-300 border-b border-white/10 pb-2">ملخص الذمم والمحفظة الاستثمارية</h4>
+              <div class="flex justify-between"><span>الديون التي لي (عند الآخرين):</span><span class="font-bold text-amber-300">${formatJOD(metrics.totalReceivables)}</span></div>
+              <div class="flex justify-between"><span>الالتزامات التي علي:</span><span class="font-bold text-red-300">${formatJOD(metrics.totalPayables)}</span></div>
+              <div class="flex justify-between"><span>صافي المحفظة الاستثمارية:</span><span class="font-bold text-orange-300">$${s.invTotalNetUSD.toFixed(2)} (${formatJOD(toJODFromUSD(s.invTotalNetUSD))})</span></div>
+              <div class="flex justify-between"><span>التدفق السلبي السنوي المتوقع:</span><span class="font-bold text-emerald-300">$${(s.invTotalNetUSD * 0.048).toFixed(2)} / سنة</span></div>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // التنقل بين التبويبات الثمانية والإجراءات التفاعلية
+    // =========================================================================
+    window.switchTab = function (tabKey) {
+      document.body.setAttribute('data-theme', tabKey);
+
+      document.querySelectorAll('.sheet-view').forEach(sec => sec.classList.add('hidden'));
+      const activeSec = document.getElementById(`view-${tabKey}`);
+      if (activeSec) activeSec.classList.remove('hidden');
+
+      const tabColors = {
+        entry: 'border-emerald-400/60 bg-emerald-500/25 text-emerald-100 shadow-[0_0_16px_rgba(16,185,129,0.35)]',
+        ledger: 'border-sky-400/60 bg-sky-500/25 text-sky-100 shadow-[0_0_16px_rgba(14,165,233,0.35)]',
+        banks: 'border-blue-400/60 bg-blue-500/25 text-blue-100 shadow-[0_0_16px_rgba(59,130,246,0.35)]',
+        debts: 'border-amber-400/60 bg-amber-500/25 text-amber-100 shadow-[0_0_16px_rgba(245,158,11,0.35)]',
+        investments: 'border-orange-400/60 bg-orange-500/25 text-orange-100 shadow-[0_0_16px_rgba(249,115,22,0.35)]',
+        dashboard: 'border-purple-400/60 bg-purple-500/25 text-purple-100 shadow-[0_0_16px_rgba(168,85,247,0.35)]',
+        report: 'border-cyan-400/60 bg-cyan-500/25 text-cyan-100 shadow-[0_0_16px_rgba(6,182,212,0.35)]',
+        reference: 'border-pink-400/60 bg-pink-500/25 text-pink-100 shadow-[0_0_16px_rgba(236,72,153,0.35)]'
+      };
+
+      document.querySelectorAll('.tab-btn').forEach(btn => {
+        const key = btn.getAttribute('data-tab');
+        btn.className = `tab-btn px-3.5 py-2 rounded-xl text-xs font-extrabold border whitespace-nowrap transition ${
+          key === tabKey ? tabColors[key] : 'border-white/10 bg-white/[0.04] text-slate-300 hover:text-white'
+        }`;
+      });
+
+      try {
+        renderAll();
+      } catch (err) {
+        console.error('خطأ أثناء تحديث العرض:', err);
+      }
+    };
+
+    window.confirmDeleteTransaction = function (identifier) {
+      pendingDeleteId = identifier;
+      const modal = document.getElementById('confirm-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    };
+
+    window.openEditModal = function (identifier) {
+      const tx = state.transactions.find(r => String(r.docId || r.id) === String(identifier));
+      if (!tx) return;
+
+      document.getElementById('edit-doc-id').value = tx.docId || '';
+      document.getElementById('edit-row-id').value = tx.id || '';
+      document.getElementById('edit-date').value = tx.date || '';
+      document.getElementById('edit-type').value = tx.type || 'مصروف';
+      document.getElementById('edit-description').value = tx.description || '';
+      const editMainEl = document.getElementById('edit-main-category');
+      const editSubEl = document.getElementById('edit-sub-category');
+      editMainEl.value = tx.mainCategory || 'مصروفات';
+      syncSubCategoriesForMain(editMainEl, editSubEl, tx.subCategory || null);
+      document.getElementById('edit-amount').value = tx.amount || 0;
+      document.getElementById('edit-method').value = tx.method || 'نقداً (الكاش)';
+      document.getElementById('edit-counterparty').value = tx.counterparty || 'أنا';
+      document.getElementById('edit-status').value = tx.status || 'مكتمل (تم)';
+
+      const modal = document.getElementById('edit-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    };
+
+    window.settleDebtTransaction = async function (identifier) {
+      const metrics = computeFinancialEngine(state.transactions);
+      const tx = metrics.debtRecords.find(r => String(r.docId || r.id) === String(identifier));
+      if (!tx) return;
+
+      const todayStr = document.getElementById('entry-date').value || new Date().toISOString().slice(0, 10);
+      const isReceivable = tx._direction === 'RECEIVABLE';
+      const settleAmt = tx._remaining > 0.001 ? tx._remaining : (Number(tx.amount) || 0);
+      const nextId = state.transactions.reduce((max, r) => Math.max(max, Number(r.id) || 0), 0) + 1;
+
+      const settlementTx = {
+        id: nextId,
+        date: todayStr,
+        type: isReceivable ? (tx.method === 'نقداً (الكاش)' ? 'استرداد دين نقدي' : 'استرداد دين عن طريق البنك') : 'مصروف',
+        description: `تسوية وسداد: ${tx.description || tx.counterparty}`,
+        mainCategory: 'ديون وذمم',
+        subCategory: isReceivable ? 'استرداد دين قديم' : 'ديون مستردة للآخرين',
+        amount: Number(settleAmt.toFixed(2)),
+        method: tx.method || 'نقداً (الكاش)',
+        status: 'مكتمل (تم)',
+        counterparty: tx.counterparty || 'أخرى'
+      };
+
+      if (!window.cloudBridge.ready || !tx.docId) {
+        const orig = state.transactions.find(r => String(r.docId || r.id) === String(identifier));
+        if (orig) orig.status = 'مكتمل (تم)';
+        state.transactions.unshift(settlementTx);
+        renderAll();
+        showToast(`✅ تمت تسوية الذمة مع (${tx.counterparty}) وتحديث السيولة تلقائياً.`);
+        return;
+      }
+
+      try {
+        await window.cloudBridge.updateTx(tx.docId, { status: 'مكتمل (تم)' });
+        await window.cloudBridge.addTx(settlementTx);
+        showToast(`✅ تمت تسوية الذمة مع (${tx.counterparty}) ومزامنتها سحابياً.`);
+      } catch (err) {
+        console.error('خطأ تسوية الذمة:', err);
+        showToast('تعذر إتمام التسوية سحابياً.', 'danger');
+      }
+    };
+
+    window.updateFundValue = function (code, val) {
+      state.fundValuesUSD[code] = parseFloat(val) || 0;
+      if (window.cloudBridge.saveSettings) window.cloudBridge.saveSettings();
+      renderInvestments(computeFinancialEngine(state.transactions));
+    };
+
+    window.updateTargetAlloc = function (code, val) {
+      state.targetAllocations[code] = Math.max(0, Math.min(100, parseFloat(val) || 0));
+      if (window.cloudBridge.saveSettings) window.cloudBridge.saveSettings();
+    };
+
+    window.deleteInvestmentItem = async function (identifier) {
+      const item = state.investments.find(r => String(r.docId || r.id) === String(identifier));
+      if (!item) return;
+
+      if (!window.cloudBridge.ready || !item.docId) {
+        state.investments = state.investments.filter(r => String(r.docId || r.id) !== String(identifier));
+        renderAll();
+        showToast('تم حذف الحركة الاستثمارية.');
+        return;
+      }
+
+      try {
+        await window.cloudBridge.deleteInv(item.docId);
+        showToast('تم حذف الحركة الاستثمارية من السحابة.');
+      } catch (e) {
+        showToast('تعذر الحذف من السحابة.', 'danger');
+      }
+    };
+
+    // تطبيق قوالب الإدخال السريع بضغطة واحدة
+    window.applyQuickTemplate = function (tplKey) {
+      const templates = {
+        COFFEE: {
+          type: 'مصروف',
+          mainCategory: 'مصروفات',
+          subCategory: 'مقاهي ومشروبات',
+          description: 'قهوة ومشروبات',
+          method: 'نقداً (الكاش)',
+          counterparty: 'محلات/عملاء'
+        },
+        FOOD: {
+          type: 'مصروف',
+          mainCategory: 'مصروفات',
+          subCategory: 'مطاعم وتوصيل',
+          description: 'وجبة مطعم / توصيل',
+          method: 'نقداً (الكاش)',
+          counterparty: 'محلات/عملاء'
+        },
+        GROCERY: {
+          type: 'مصروف',
+          mainCategory: 'مصروفات',
+          subCategory: 'سوبرماركت/أغذية',
+          description: 'مشتريات سوبرماركت وأغذية',
+          method: 'نقداً (الكاش)',
+          counterparty: 'محلات/عملاء'
+        },
+        INCOME: {
+          type: 'إيراد',
+          mainCategory: 'إيرادات',
+          subCategory: 'راتب أساسي',
+          description: 'إيراد / دخل جديد',
+          method: 'نقداً (الكاش)',
+          counterparty: 'أنا'
+        },
+        BILL: {
+          type: 'مصروف',
+          mainCategory: 'مصروفات',
+          subCategory: 'شحن طاقة/إنترنت/هاتف',
+          description: 'شحن رصيد / إنترنت',
+          method: 'البنك العربي (دينار)',
+          counterparty: 'شركة موردة'
+        },
+        INVEST_UNION: {
+          type: 'استثمار بنك الاتحاد',
+          mainCategory: 'استثمارات وأصول',
+          subCategory: 'عوائد أدوات مالية',
+          description: 'دفعة استثمارية عبر بنك الاتحاد',
+          method: 'بنك الاتحاد (دينار)',
+          counterparty: 'بنك/استثمار'
+        }
+      };
+
+      const tpl = templates[tplKey];
+      if (!tpl) return;
+
+      document.getElementById('entry-type').value = tpl.type;
+      applySmartEntryAutomation();
+      document.getElementById('entry-main-category').value = tpl.mainCategory;
+      syncSubCategoriesForMain(document.getElementById('entry-main-category'), document.getElementById('entry-sub-category'), tpl.subCategory);
+      document.getElementById('entry-description').value = tpl.description;
+      document.getElementById('entry-method').value = tpl.method;
+      document.getElementById('entry-counterparty').value = tpl.counterparty;
+
+      const amtInput = document.getElementById('entry-amount');
+      amtInput.focus();
+      showToast(`⚡ تم تجهيز قالب (${tpl.description})، أدخل المبلغ واضغط حفظ.`);
+    };
+
+    function downloadTextFile(filename, content, mimeType) {
+      const blob = new Blob([content], { type: mimeType });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = filename;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      URL.revokeObjectURL(url);
+    }
+
+    function updateInvLivePreview() {
+      const amt = parseFloat(document.getElementById('inv-amount').value) || 0;
+      const fee = parseFloat(document.getElementById('inv-fee').value) || 0;
+      const curr = document.getElementById('inv-currency').value;
+      const net = Math.max(0, amt - fee);
+
+      let usd = net;
+      if (curr === 'JOD') usd = net / state.rates.USD_TO_JOD;
+      else if (curr === 'AED') usd = net / state.rates.USD_TO_AED;
+
+      const jod = usd * state.rates.USD_TO_JOD;
+      const aed = usd * state.rates.USD_TO_AED;
+      document.getElementById('inv-live-preview-text').textContent = `$${usd.toFixed(2)} | ${jod.toFixed(2)} JOD | ${aed.toFixed(2)} AED`;
+    }
+
+    function bootApp() {
+      if (window.__financeAppBooted) return;
+      window.__financeAppBooted = true;
+
+      document.querySelectorAll('.tab-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const tab = btn.getAttribute('data-tab');
+          if (tab) window.switchTab(tab);
+        });
+      });
+
+      const todayIso = new Date().toISOString().slice(0, 10);
+      const entryDateEl = document.getElementById('entry-date');
+      const invDateEl = document.getElementById('inv-date');
+      const liveDateEl = document.getElementById('header-live-date');
+
+      if (entryDateEl) entryDateEl.value = todayIso;
+      if (invDateEl) invDateEl.value = todayIso;
+      if (liveDateEl) liveDateEl.textContent = `${getArabicDayName(todayIso)}، ${formatSlashedDate(todayIso)}`;
+
+      populateSelects();
+      updateEntryDynamicFusion(true);
+      updateInvLivePreview();
+      window.switchTab('entry');
+
+      document.getElementById('entry-type').addEventListener('change', () => updateEntryDynamicFusion(true));
+      document.getElementById('entry-main-category').addEventListener('change', () => {
+        syncSubCategoriesForMain(
+          document.getElementById('entry-main-category'),
+          document.getElementById('entry-sub-category')
+        );
+      });
+      document.getElementById('edit-main-category').addEventListener('change', () => {
+        syncSubCategoriesForMain(
+          document.getElementById('edit-main-category'),
+          document.getElementById('edit-sub-category')
+        );
+      });
+      document.getElementById('entry-date').addEventListener('change', () => updateEntryDynamicFusion(false));
+
+      document.getElementById('entry-form').addEventListener('submit', async e => {
+        e.preventDefault();
+        const amount = parseFloat(document.getElementById('entry-amount').value);
+        if (!amount || amount <= 0) return;
+
+        const nextId = state.transactions.reduce((max, r) => Math.max(max, Number(r.id) || 0), 0) + 1;
+        const newTx = {
+          id: nextId,
+          date: document.getElementById('entry-date').value,
+          type: document.getElementById('entry-type').value,
+          description: document.getElementById('entry-description').value.trim(),
+          mainCategory: document.getElementById('entry-main-category').value,
+          subCategory: document.getElementById('entry-sub-category').value,
+          amount,
+          method: document.getElementById('entry-method').value,
+          counterparty: document.getElementById('entry-counterparty').value,
+          status: document.getElementById('entry-status').value
+        };
+
+        document.getElementById('entry-amount').value = '';
+        document.getElementById('entry-description').value = '';
+
+        if (!window.cloudBridge.ready) {
+          state.transactions.unshift(newTx);
+          renderAll();
+          showToast('تم حفظ الحركة على الجهاز بنجاح.');
+          return;
+        }
+
+        try {
+          await window.cloudBridge.addTx(newTx);
+          showToast('✅ تم حفظ الحركة ومزامنتها سحابياً.');
+        } catch (err) {
+          console.error(err);
+          state.transactions.unshift(newTx);
+          renderAll();
+          showToast('تم الحفظ محلياً (تعذرت المزامنة السحابية).', 'info');
+        }
+      });
+
+      document.getElementById('debt-fifo-settle-form').addEventListener('submit', async e => {
+        e.preventDefault();
+        const person = document.getElementById('fifo-person-select').value;
+        const direction = document.getElementById('fifo-direction-select').value;
+        const payAmt = parseFloat(document.getElementById('fifo-amount-input').value) || 0;
+        const method = document.getElementById('fifo-method-select').value;
+        const todayStr = document.getElementById('entry-date').value || new Date().toISOString().slice(0, 10);
+
+        if (payAmt <= 0) return;
+
+        const metrics = computeFinancialEngine(state.transactions);
+        const matchingOpen = metrics.debtRecords.filter(r => r._direction === direction && r.counterparty === person && r._remaining > 0.001);
+
+        let leftToAllocate = payAmt;
+        const docsToMarkCompleted = [];
+
+        for (const item of matchingOpen) {
+          if (leftToAllocate <= 0.001) break;
+          if (leftToAllocate >= item._remaining - 0.001) {
+            leftToAllocate = Number((leftToAllocate - item._remaining).toFixed(2));
+            if (item.docId) docsToMarkCompleted.push(item.docId);
+            else {
+              const localOrig = state.transactions.find(r => String(r.id) === String(item.id));
+              if (localOrig) localOrig.status = 'مكتمل (تم)';
+            }
+          } else {
+            leftToAllocate = 0;
+          }
+        }
+
+        const nextId = state.transactions.reduce((max, r) => Math.max(max, Number(r.id) || 0), 0) + 1;
+        const isReceivable = direction === 'RECEIVABLE';
+        const fifoTx = {
+          id: nextId,
+          date: todayStr,
+          type: isReceivable ? (method === 'نقداً (الكاش)' ? 'استرداد دين نقدي' : 'استرداد دين عن طريق البنك') : 'مصروف',
+          description: `تسوية ذمم (${person}) - تسديد من الأقدم`,
+          mainCategory: 'ديون وذمم',
+          subCategory: isReceivable ? 'استرداد دين قديم' : 'ديون مستردة للآخرين',
+          amount: Number(payAmt.toFixed(2)),
+          method,
+          counterparty: person,
+          status: 'مكتمل (تم)'
+        };
+
+        document.getElementById('fifo-amount-input').value = '';
+
+        if (!window.cloudBridge.ready) {
+          state.transactions.unshift(fifoTx);
+          renderAll();
+          showToast(`✅ تم تسديد ${formatJOD(payAmt)} لـ (${person}) من الأقدم للأحدث.`);
+          return;
+        }
+
+        try {
+          for (const dId of docsToMarkCompleted) {
+            await window.cloudBridge.updateTx(dId, { status: 'مكتمل (تم)' });
+          }
+          await window.cloudBridge.addTx(fifoTx);
+          showToast(`✅ تم تسديد ${formatJOD(payAmt)} لـ (${person}) من الأقدم للأحدث ومزامنتها.`);
+        } catch (err) {
+          showToast('تعذر إتمام التسوية في السحابة.', 'danger');
+        }
+      });
+
+      document.getElementById('edit-form').addEventListener('submit', async e => {
+        e.preventDefault();
+        const docId = document.getElementById('edit-doc-id').value;
+        const rowId = document.getElementById('edit-row-id').value;
+        const updated = {
+          date: document.getElementById('edit-date').value,
+          type: document.getElementById('edit-type').value,
+          description: document.getElementById('edit-description').value.trim(),
+          mainCategory: document.getElementById('edit-main-category').value,
+          subCategory: document.getElementById('edit-sub-category').value,
+          amount: parseFloat(document.getElementById('edit-amount').value) || 0,
+          method: document.getElementById('edit-method').value,
+          counterparty: document.getElementById('edit-counterparty').value,
+          status: document.getElementById('edit-status').value
+        };
+
+        document.getElementById('edit-modal').classList.add('hidden');
+        document.getElementById('edit-modal').classList.remove('flex');
+
+        if (!window.cloudBridge.ready || !docId) {
+          const idx = state.transactions.findIndex(r => String(r.docId || r.id) === String(docId || rowId));
+          if (idx !== -1) state.transactions[idx] = { ...state.transactions[idx], ...updated };
+          renderAll();
+          showToast('تم تعديل الحركة بنجاح.');
+          return;
+        }
+
+        try {
+          await window.cloudBridge.updateTx(docId, updated);
+          showToast('✅ تم تحديث الحركة ومزامنتها سحابياً.');
+        } catch (err) {
+          showToast('تعذر تحديث الحركة في السحابة.', 'danger');
+        }
+      });
+
+      document.getElementById('close-edit-modal').addEventListener('click', () => {
+        document.getElementById('edit-modal').classList.add('hidden');
+        document.getElementById('edit-modal').classList.remove('flex');
+      });
+
+      document.getElementById('confirm-cancel-btn').addEventListener('click', () => {
+        pendingDeleteId = null;
+        document.getElementById('confirm-modal').classList.add('hidden');
+        document.getElementById('confirm-modal').classList.remove('flex');
+      });
+
+      document.getElementById('confirm-delete-btn').addEventListener('click', async () => {
+        if (!pendingDeleteId) return;
+        const target = state.transactions.find(r => String(r.docId || r.id) === String(pendingDeleteId));
+        document.getElementById('confirm-modal').classList.add('hidden');
+        document.getElementById('confirm-modal').classList.remove('flex');
+        pendingDeleteId = null;
+
+        if (!target) return;
+        if (!window.cloudBridge.ready || !target.docId) {
+          state.transactions = state.transactions.filter(r => String(r.docId || r.id) !== String(target.docId || target.id));
+          renderAll();
+          showToast('تم حذف الحركة.');
+          return;
+        }
+
+        try {
+          await window.cloudBridge.deleteTx(target.docId);
+          showToast('🗑️ تم حذف الحركة من السحابة.');
+        } catch (err) {
+          showToast('تعذر حذف الحركة من السحابة.', 'danger');
+        }
+      });
+
+      ['ledger-search', 'ledger-filter-type', 'ledger-filter-status'].forEach(id => {
+        document.getElementById(id).addEventListener('input', renderLedger);
+        document.getElementById(id).addEventListener('change', renderLedger);
+      });
+
+      ['inv-amount', 'inv-fee', 'inv-currency'].forEach(id => {
+        document.getElementById(id).addEventListener('input', updateInvLivePreview);
+        document.getElementById(id).addEventListener('change', updateInvLivePreview);
+      });
+
+      document.getElementById('inv-tx-form').addEventListener('submit', async e => {
+        e.preventDefault();
+        const rawAmt = parseFloat(document.getElementById('inv-amount').value) || 0;
+        const rawFee = parseFloat(document.getElementById('inv-fee').value) || 0;
+        const rawProf = parseFloat(document.getElementById('inv-profit').value) || 0;
+        const curr = document.getElementById('inv-currency').value;
+        if (rawAmt <= 0) return;
+
+        const factorToUSD = curr === 'JOD' ? (1 / state.rates.USD_TO_JOD) : curr === 'AED' ? (1 / state.rates.USD_TO_AED) : 1;
+        const amountUSD = rawAmt * factorToUSD;
+        const feeUSD = rawFee * factorToUSD;
+        const profitUSD = rawProf * factorToUSD;
+
+        const invType = document.getElementById('inv-type').value;
+        const invAsset = document.getElementById('inv-asset').value;
+        const invDate = document.getElementById('inv-date').value;
+        const invNotes = document.getElementById('inv-notes').value.trim();
+        const payMethod = document.getElementById('inv-payment-method').value;
+
+        const newInv = {
+          id: Date.now(),
+          date: invDate,
+          type: invType,
+          phase: document.getElementById('inv-phase').value,
+          asset: invAsset,
+          amountUSD,
+          feeUSD,
+          profitUSD,
+          notes: invNotes
+        };
+
+        document.getElementById('inv-amount').value = '';
+        document.getElementById('inv-fee').value = '0';
+        document.getElementById('inv-profit').value = '0';
+        document.getElementById('inv-notes').value = '';
+        updateInvLivePreview();
+
+        const jodEquiv = toJODFromUSD(amountUSD);
+        const linkedLedgerTx = invType === 'DEPOSIT' ? {
+          id: state.transactions.reduce((max, r) => Math.max(max, Number(r.id) || 0), 0) + 1,
+          date: invDate,
+          type: 'استثمار بنك الاتحاد',
+          description: `ضخ استثماري في ${invAsset}${invNotes ? ' - ' + invNotes : ''}`,
+          mainCategory: 'استثمارات وأصول',
+          subCategory: 'عوائد أدوات مالية',
+          amount: Number(jodEquiv.toFixed(2)),
+          method: payMethod.includes('بنك الاتحاد') ? payMethod : 'بنك الاتحاد (دينار)',
+          counterparty: 'بنك/استثمار',
+          status: 'مكتمل (تم)'
+        } : null;
+
+        if (!window.cloudBridge.ready) {
+          state.investments.unshift(newInv);
+          if (linkedLedgerTx) state.transactions.unshift(linkedLedgerTx);
+          renderAll();
+          showToast('تم تسجيل الحركة الاستثمارية.');
+          return;
+        }
+
+        try {
+          await window.cloudBridge.addInv(newInv);
+          if (linkedLedgerTx) await window.cloudBridge.addTx(linkedLedgerTx);
+          showToast('✅ تم حفظ الحركة الاستثمارية وتحديث سيولة بنك الاتحاد.');
+        } catch (err) {
+          showToast('تعذر حفظ الحركة الاستثمارية في السحابة.', 'danger');
+        }
+      });
+
+      const syncAppValue = val => {
+        const num = parseFloat(val) || 0;
+        state.appCurrentValueUSD = num;
+        document.getElementById('inv-app-value-input').value = num || '';
+        document.getElementById('dash-app-value-input').value = num || '';
+        if (window.cloudBridge.saveSettings) window.cloudBridge.saveSettings();
+        renderAll();
+      };
+      document.getElementById('inv-app-value-input').addEventListener('change', e => syncAppValue(e.target.value));
+      document.getElementById('dash-app-value-input').addEventListener('change', e => syncAppValue(e.target.value));
+
+      // تحديث سعر الذهب في حاسبة زكاة الاستثمارات
+      const zakatGoldEl = document.getElementById('zakat-gold-price-input');
+      if (zakatGoldEl) {
+        zakatGoldEl.addEventListener('input', () => renderAll());
+      }
+
+      // أزرار الاستيراد والتصدير الاحترافي في القوائم المرجعية
+      const formatCsvCell = val => {
+        const clean = String(val ?? '').replace(/\r?\n|\r/g, ' ').replace(/"/g, '""');
+        return `"${clean}"`;
+      };
+
+      const exportCsvBtn = document.getElementById('export-csv-btn');
+      if (exportCsvBtn) {
+        exportCsvBtn.addEventListener('click', () => {
+          const headers = ['التاريخ', 'نوع المعاملة', 'البيان', 'التصنيف الرئيسي', 'التصنيف الفرعي', 'المبلغ (د.أ)', 'وسيلة الدفع', 'الطرف الآخر', 'الحالة'];
+          const rows = state.transactions.map(r => [
+            r.date, r.type, r.description, r.mainCategory, r.subCategory, Number(r.amount || 0).toFixed(2), r.method, r.counterparty, r.status
+          ].map(formatCsvCell).join(','));
+          const csv = '\uFEFF' + [headers.map(formatCsvCell).join(','), ...rows].join('\r\n');
+          downloadTextFile(`سجل_البيانات_${new Date().toISOString().slice(0, 10)}.csv`, csv, 'text/csv;charset=utf-8;');
+          showToast('📊 تم تصدير سجل البيانات إلى ملف Excel/CSV بنجاح.');
+        });
+      }
+
+      const exportInvCsvBtn = document.getElementById('export-inv-csv-btn');
+      if (exportInvCsvBtn) {
+        exportInvCsvBtn.addEventListener('click', () => {
+          const headers = ['التاريخ', 'نوع الحركة', 'المرحلة', 'الأصل', 'المبلغ الإجمالي ($)', 'العمولة ($)', 'الأرباح ($)', 'ملاحظات'];
+          const rows = state.investments.map(r => [
+            r.date, r.type, r.phase, r.asset, Number(r.amountUSD || 0).toFixed(2), Number(r.feeUSD || 0).toFixed(2), Number(r.profitUSD || 0).toFixed(2), r.notes || ''
+          ].map(formatCsvCell).join(','));
+          const csv = '\uFEFF' + [headers.map(formatCsvCell).join(','), ...rows].join('\r\n');
+          downloadTextFile(`سجل_الاستثمارات_${new Date().toISOString().slice(0, 10)}.csv`, csv, 'text/csv;charset=utf-8;');
+          showToast('📈 تم تصدير سجل الاستثمارات إلى ملف CSV بنجاح.');
+        });
+      }
+
+      const exportJsonBtn = document.getElementById('export-json-btn');
+      if (exportJsonBtn) {
+        exportJsonBtn.addEventListener('click', () => {
+          const backup = {
+            exportedAt: new Date().toISOString(),
+            workspaceId: activeWorkspaceId,
+            transactions: state.transactions,
+            investments: state.investments,
+            settings: {
+              appCurrentValueUSD: state.appCurrentValueUSD,
+              fundValuesUSD: state.fundValuesUSD,
+              targetAllocations: state.targetAllocations,
+              goldPricePerGramUSD: state.goldPricePerGramUSD
+            }
+          };
+          downloadTextFile(`نسخة_احتياطية_مالية_${new Date().toISOString().slice(0, 10)}.json`, JSON.stringify(backup, null, 2), 'application/json');
+          showToast('💾 تم تنزيل النسخة الاحتياطية الكاملة بنجاح.');
+        });
+      }
+
+      const importJsonInput = document.getElementById('import-json-input');
+      if (importJsonInput) {
+        importJsonInput.addEventListener('change', e => {
+          const file = e.target.files?.[0];
+          if (!file) return;
+          const reader = new FileReader();
+          reader.onload = async ev => {
+            try {
+              const parsed = JSON.parse(ev.target.result);
+              const txs = Array.isArray(parsed.transactions) ? parsed.transactions : [];
+              const invs = Array.isArray(parsed.investments) ? parsed.investments : [];
+
+              if (parsed.settings) {
+                if (typeof parsed.settings.appCurrentValueUSD === 'number') state.appCurrentValueUSD = parsed.settings.appCurrentValueUSD;
+                if (parsed.settings.fundValuesUSD) state.fundValuesUSD = parsed.settings.fundValuesUSD;
+                if (parsed.settings.targetAllocations) state.targetAllocations = parsed.settings.targetAllocations;
+              }
+
+              if (!window.cloudBridge.ready) {
+                txs.forEach(t => { const { docId, ...clean } = t; state.transactions.push(clean); });
+                invs.forEach(i => { const { docId, ...clean } = i; state.investments.push(clean); });
+                renderAll();
+                showToast(`✅ تم استيراد ${txs.length} حركة و ${invs.length} استثمار بنجاح.`);
+              } else {
+                for (const t of txs) {
+                  const { docId, ...clean } = t;
+                  await window.cloudBridge.addTx(clean);
+                }
+                for (const i of invs) {
+                  const { docId, ...clean } = i;
+                  await window.cloudBridge.addInv(clean);
+                }
+                if (window.cloudBridge.saveSettings) await window.cloudBridge.saveSettings();
+                showToast(`✅ تمت استعادة ومزامنة ${txs.length} حركة و ${invs.length} استثمار في السحابة.`);
+              }
+            } catch (err) {
+              console.error(err);
+              showToast('ملف النسخة الاحتياطية غير صالح.', 'danger');
+            }
+            importJsonInput.value = '';
+          };
+          reader.readAsText(file);
+        });
+      }
+
+      document.querySelectorAll('.dash-curr-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.dashCurrency = btn.getAttribute('data-dash-curr');
+          document.querySelectorAll('.dash-curr-btn').forEach(b => {
+            const active = b === btn;
+            b.className = `dash-curr-btn px-3 py-1.5 rounded-xl text-xs font-extrabold ${active ? 'bg-purple-500 text-white' : 'text-slate-300 hover:text-white'}`;
+          });
+          renderAll();
+        });
+      });
+
+      document.getElementById('dash-month-select').addEventListener('change', () => renderDashboard(computeFinancialEngine(state.transactions)));
+      document.getElementById('report-month-select').addEventListener('change', () => renderReport(computeFinancialEngine(state.transactions)));
+      document.getElementById('banks-month-select').addEventListener('change', () => {
+        const ym = document.getElementById('banks-month-select').value;
+        renderBanks(computeFinancialEngine(state.transactions, ym), ym);
+      });
+
+      ['sim-monthly', 'sim-return', 'rate-usd-jod', 'rate-usd-aed'].forEach(id => {
+        document.getElementById(id).addEventListener('input', () => {
+          state.rates.USD_TO_JOD = parseFloat(document.getElementById('rate-usd-jod').value) || 0.709;
+          state.rates.USD_TO_AED = parseFloat(document.getElementById('rate-usd-aed').value) || 3.6725;
+          renderAll();
+        });
+      });
+
+      document.getElementById('copy-report-btn').addEventListener('click', () => {
+        const box = document.getElementById('printable-report-box');
+        if (box) copyTextFallback(box.innerText);
+      });
+
+      document.getElementById('open-sync-modal-btn').addEventListener('click', () => {
+        document.getElementById('current-wallet-id').value = activeWorkspaceId;
+        try {
+          const url = new URL(window.location.href);
+          url.searchParams.set('wallet', activeWorkspaceId);
+          document.getElementById('direct-sync-link').value = url.toString();
+        } catch (e) {
+          document.getElementById('direct-sync-link').value = window.location.href;
+        }
+
+        const modal = document.getElementById('sync-modal');
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+      });
+
+      document.getElementById('close-sync-modal').addEventListener('click', () => {
+        document.getElementById('sync-modal').classList.add('hidden');
+        document.getElementById('sync-modal').classList.remove('flex');
+      });
+
+      document.getElementById('copy-wallet-id-btn').addEventListener('click', () => {
+        copyTextFallback(document.getElementById('current-wallet-id').value);
+      });
+
+      document.getElementById('copy-sync-link-btn').addEventListener('click', () => {
+        copyTextFallback(document.getElementById('direct-sync-link').value);
+      });
+
+      document.getElementById('join-wallet-btn').addEventListener('click', () => {
+        const raw = document.getElementById('join-wallet-input').value.trim().replace(/[^a-zA-Z0-9_-]/g, '');
+        if (!raw) {
+          showToast('يرجى إدخال رمز محفظة صحيح.', 'danger');
+          return;
+        }
+        activeWorkspaceId = raw;
+        try {
+          localStorage.setItem('my_wallet_active_id', activeWorkspaceId);
+          const newUrl = new URL(window.location.href);
+          newUrl.searchParams.set('wallet', activeWorkspaceId);
+          window.history.replaceState({}, '', newUrl.toString());
+        } catch (e) {}
+
+        loadLocalBackup();
+        renderAll();
+
+        if (window.cloudBridge.switchWorkspace) {
+          window.cloudBridge.switchWorkspace(activeWorkspaceId);
+        }
+        document.getElementById('sync-modal').classList.add('hidden');
+        document.getElementById('sync-modal').classList.remove('flex');
+        showToast(`✅ تم الربط بالمحفظة (${activeWorkspaceId}) بنجاح.`);
+      });
+    }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', bootApp);
+    } else {
+      bootApp();
+    }
+  </script>
+
+  <!-- وحدة المزامنة السحابية المستقلة -->
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+    import { getAuth, signInAnonymously, signInWithCustomToken } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+    import { getFirestore, collection, doc, addDoc, updateDoc, deleteDoc, setDoc, onSnapshot } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+    const appId = typeof __app_id !== 'undefined' ? __app_id : 'my-wallet-cloud';
+    const firebaseConfig = {
+      apiKey: "AIzaSyCkFGuMDYUjPve4mxOIjrj27NOAfEuw2LA",
+      authDomain: "my--wallet-8f566.firebaseapp.com",
+      databaseURL: "https://my--wallet-8f566-default-rtdb.firebaseio.com",
+      projectId: "my--wallet-8f566",
+      storageBucket: "my--wallet-8f566.firebasestorage.app",
+      messagingSenderId: "267548204781",
+      appId: "1:267548204781:web:cf7d0d5095e88b7a9bb6e4",
+      measurementId: "G-3GFYCWHZ75"
+    };
+
+    let db = null;
+    let currentUser = null;
+    let unsubLedger = null;
+    let unsubInv = null;
+    let unsubSettings = null;
+
+    function getTxCol(wid) { return collection(db, 'artifacts', appId, 'public', 'data', `ledger_${wid}`); }
+    function getInvCol(wid) { return collection(db, 'artifacts', appId, 'public', 'data', `investments_${wid}`); }
+    function getSetDoc(wid) { return doc(db, 'artifacts', appId, 'public', 'data', `settings_${wid}`, 'main'); }
+
+    function subscribeWorkspace(wid) {
+      if (!db || !currentUser) return;
+      if (unsubLedger) unsubLedger();
+      if (unsubInv) unsubInv();
+      if (unsubSettings) unsubSettings();
+
+      const statusText = document.getElementById('cloud-status-text');
+      const statusDot = document.getElementById('cloud-status-dot');
+
+      unsubLedger = onSnapshot(getTxCol(wid), snap => {
+        state.transactions = snap.docs.map(d => ({ docId: d.id, ...d.data() }));
+        if (statusText) statusText.textContent = 'مزامنة سحابية نشطة';
+        if (statusDot) statusDot.className = 'w-2 h-2 rounded-full bg-emerald-400';
+        renderAll();
+      }, err => {
+        console.error(err);
+        if (statusText) statusText.textContent = 'حفظ تلقائي على الجهاز';
+        if (statusDot) statusDot.className = 'w-2 h-2 rounded-full bg-amber-400';
+      });
+
+      unsubInv = onSnapshot(getInvCol(wid), snap => {
+        state.investments = snap.docs.map(d => ({ docId: d.id, ...d.data() }));
+        renderAll();
+      }, err => {
+        console.error(err);
+      });
+
+      unsubSettings = onSnapshot(getSetDoc(wid), snap => {
+        if (snap.exists()) {
+          const d = snap.data();
+          if (typeof d.appCurrentValueUSD === 'number') {
+            state.appCurrentValueUSD = d.appCurrentValueUSD;
+            const i1 = document.getElementById('inv-app-value-input');
+            const i2 = document.getElementById('dash-app-value-input');
+            if (i1) i1.value = d.appCurrentValueUSD || '';
+            if (i2) i2.value = d.appCurrentValueUSD || '';
+          }
+          if (d.fundValuesUSD) state.fundValuesUSD = d.fundValuesUSD;
+          if (d.targetAllocations) state.targetAllocations = d.targetAllocations;
+          renderAll();
+        }
+      }, err => {
+        console.error(err);
+      });
+    }
+
+    async function startCloud() {
+      const statusText = document.getElementById('cloud-status-text');
+      const statusDot = document.getElementById('cloud-status-dot');
+
+      try {
+        const app = initializeApp(firebaseConfig);
+        const auth = getAuth(app);
+        db = getFirestore(app);
+
+        if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
+          await signInWithCustomToken(auth, __initial_auth_token);
+        } else {
+          await signInAnonymously(auth);
+        }
+        currentUser = auth.currentUser;
+        if (!currentUser) {
+          if (statusText) statusText.textContent = 'حفظ تلقائي على الجهاز';
+          return;
+        }
+
+        window.cloudBridge = {
+          ready: true,
+          addTx: data => addDoc(getTxCol(activeWorkspaceId), data),
+          updateTx: (docId, data) => updateDoc(doc(db, 'artifacts', appId, 'public', 'data', `ledger_${activeWorkspaceId}`, docId), data),
+          deleteTx: docId => deleteDoc(doc(db, 'artifacts', appId, 'public', 'data', `ledger_${activeWorkspaceId}`, docId)),
+          addInv: data => addDoc(getInvCol(activeWorkspaceId), data),
+          deleteInv: docId => deleteDoc(doc(db, 'artifacts', appId, 'public', 'data', `investments_${activeWorkspaceId}`, docId)),
+          saveSettings: () => setDoc(getSetDoc(activeWorkspaceId), {
+            appCurrentValueUSD: state.appCurrentValueUSD,
+            fundValuesUSD: state.fundValuesUSD,
+            targetAllocations: state.targetAllocations
+          }, { merge: true }),
+          switchWorkspace: wid => subscribeWorkspace(wid)
+        };
+
+        subscribeWorkspace(activeWorkspaceId);
+      } catch (e) {
+        console.error(e);
+        if (statusText) statusText.textContent = 'حفظ تلقائي على الجهاز';
+        if (statusDot) statusDot.className = 'w-2 h-2 rounded-full bg-amber-400';
+      }
+    }
+
+    startCloud();
+  </script>
+</body>
+</html>
