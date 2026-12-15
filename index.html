@@ -649,26 +649,10 @@
         </div>
 
         <div class="lg:col-span-2 glass-card glow-amber rounded-3xl overflow-hidden">
-          <div class="p-4 border-b border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-            <div>
-              <h3 class="text-base font-extrabold text-white">سجل حركة الديون والذمم التفصيلي</h3>
-              <p id="debts-filter-count-summary" class="text-[11px] text-amber-300 font-bold mt-0.5">إجمالي الذمم: 0 | معلقة: 0 | مسددة: 0</p>
-            </div>
-
-            <!-- أزرار فلترة الذمم (الكل / المعلقة / المسددة) مع العداد الرقمي -->
-            <div class="flex flex-wrap items-center gap-1.5" id="debts-status-filter-bar">
-              <button type="button" data-debt-filter="ALL" onclick="window.setDebtStatusFilter('ALL')" class="debt-filter-btn px-3 py-1.5 rounded-xl text-xs font-extrabold bg-amber-500/25 border border-amber-400/70 text-amber-100 transition">
-                الكل (<span id="debt-count-all">0</span>)
-              </button>
-              <button type="button" data-debt-filter="PENDING" onclick="window.setDebtStatusFilter('PENDING')" class="debt-filter-btn px-3 py-1.5 rounded-xl text-xs font-extrabold bg-white/[0.04] border border-white/10 text-slate-300 hover:text-white transition">
-                المعلقة (<span id="debt-count-pending">0</span>)
-              </button>
-              <button type="button" data-debt-filter="SETTLED" onclick="window.setDebtStatusFilter('SETTLED')" class="debt-filter-btn px-3 py-1.5 rounded-xl text-xs font-extrabold bg-white/[0.04] border border-white/10 text-slate-300 hover:text-white transition">
-                المسددة (<span id="debt-count-settled">0</span>)
-              </button>
-            </div>
+          <div class="p-4 border-b border-white/10 flex flex-wrap items-center justify-between gap-2">
+            <h3 class="text-base font-extrabold text-white">سجل حركة الديون والذمم التفصيلي</h3>
+            <span class="text-xs text-amber-300 font-bold">زر (تسوية / سداد) بجانب كل معاملة يغلقها فوراً</span>
           </div>
-
           <div class="overflow-x-auto">
             <table class="w-full text-right text-xs sm:text-sm">
               <thead class="bg-white/[0.04] text-slate-300 border-b border-white/10">
@@ -766,7 +750,7 @@
 
           <div class="bg-black/40 border border-white/10 rounded-2xl p-4 space-y-2">
             <div class="flex justify-between text-xs font-bold">
-              <span class="text-cyan-300">المرحلة 5: الهدف الخماسي الشامل (2026 - 2031)</span>
+              <span class="text-cyan-300">الهدف الخماسي الشامل (2026 - 2031)</span>
               <span id="inv-p5-pct" class="text-white">0%</span>
             </div>
             <div class="w-full bg-white/10 rounded-full h-2.5 overflow-hidden">
@@ -1088,7 +1072,7 @@
 
           <div class="bg-black/40 border border-white/10 rounded-2xl p-4 space-y-2">
             <div class="flex justify-between text-xs font-bold">
-              <span class="text-cyan-300">المرحلة 5: الهدف الخماسي الشامل (2026 - 2031)</span>
+              <span class="text-cyan-300">الهدف الخماسي الشامل (2026 - 2031)</span>
               <span id="dash-p5-pct" class="text-white">0%</span>
             </div>
             <div class="w-full bg-white/10 rounded-full h-2.5 overflow-hidden">
@@ -1125,4 +1109,25 @@
         </div>
       </div>
 
-      <!-- 5. قسم الإيرادات والمصروفات الشهرية (قائمة اختيار الشه
+      <!-- 5. قسم الإيرادات والمصروفات الشهرية (قائمة اختيار الشهر + رسم بياني جنباً إلى جنب + جداول الشهر) -->
+      <div class="glass-card glow-purple rounded-3xl p-5 sm:p-6 space-y-5">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-white/10 pb-4">
+          <div>
+            <h3 class="text-lg font-black text-white">📊 تحليل الإيرادات والمصروفات الشهرية</h3>
+            <p class="text-xs text-slate-400">اختر الشهر لعرض جدول الإيرادات والمصروفات الخاص به ومقارنة الأعمدة جنباً إلى جنب.</p>
+          </div>
+          <div class="flex items-center gap-2">
+            <label for="dash-month-select" class="text-xs font-bold text-purple-200">الشهر المحدد:</label>
+            <select id="dash-month-select" class="bg-black/60 border border-purple-400/50 rounded-xl px-4 py-2 text-xs sm:text-sm font-bold text-white focus:outline-none"></select>
+          </div>
+        </div>
+
+        <!-- الرسم البياني العمودي: الإيرادات والمصروفات جنباً إلى جنب -->
+        <div class="bg-black/30 border border-white/10 rounded-2xl p-4">
+          <h4 class="text-xs font-bold text-slate-300 mb-3">مقارنة الإيرادات والمصروفات عبر الأشهر (جنباً إلى جنب)</h4>
+          <div class="relative w-full h-60">
+            <canvas id="dash-income-expense-chart"></canvas>
+          </div>
+        </div>
+
+        <!-- جداول الإيرادات والمصروفات الخاصة بالشهر ا
