@@ -34,6 +34,7 @@
       overflow-x: hidden;
     }
 
+    /* خلفيات متوهجة ديناميكية حسب التبويب النشط */
     body[data-theme="entry"] {
       background-image:
         radial-gradient(circle at 85% 10%, rgba(16, 185, 129, 0.24), transparent 42%),
@@ -75,6 +76,7 @@
         radial-gradient(circle at 15% 85%, rgba(219, 39, 119, 0.18), transparent 45%);
     }
 
+    /* البطاقات الزجاجية المتوهجة (Glassmorphism + Neon Glow) */
     .glass-card {
       background: linear-gradient(145deg, rgba(16, 20, 42, 0.88), rgba(10, 13, 28, 0.94));
       border: 1px solid rgba(255, 255, 255, 0.12);
@@ -82,16 +84,44 @@
       transition: border-color 0.25s ease, box-shadow 0.25s ease;
     }
 
-    .glow-emerald { border-color: rgba(52, 211, 153, 0.42); box-shadow: 0 0 28px -6px rgba(16, 185, 129, 0.34); }
-    .glow-sky { border-color: rgba(56, 189, 248, 0.42); box-shadow: 0 0 28px -6px rgba(14, 165, 233, 0.34); }
-    .glow-blue { border-color: rgba(96, 165, 250, 0.42); box-shadow: 0 0 28px -6px rgba(59, 130, 246, 0.34); }
-    .glow-amber { border-color: rgba(251, 191, 36, 0.44); box-shadow: 0 0 28px -6px rgba(245, 158, 11, 0.35); }
-    .glow-orange { border-color: rgba(251, 146, 60, 0.46); box-shadow: 0 0 28px -6px rgba(249, 115, 22, 0.36); }
-    .glow-purple { border-color: rgba(192, 132, 252, 0.46); box-shadow: 0 0 28px -6px rgba(168, 85, 247, 0.36); }
-    .glow-cyan { border-color: rgba(34, 211, 238, 0.44); box-shadow: 0 0 28px -6px rgba(6, 182, 212, 0.35); }
-    .glow-pink { border-color: rgba(244, 114, 182, 0.44); box-shadow: 0 0 28px -6px rgba(236, 72, 153, 0.34); }
-    .glow-red { border-color: rgba(248, 113, 113, 0.44); box-shadow: 0 0 28px -6px rgba(239, 68, 68, 0.34); }
+    .glow-emerald {
+      border-color: rgba(52, 211, 153, 0.42);
+      box-shadow: 0 0 28px -6px rgba(16, 185, 129, 0.34);
+    }
+    .glow-sky {
+      border-color: rgba(56, 189, 248, 0.42);
+      box-shadow: 0 0 28px -6px rgba(14, 165, 233, 0.34);
+    }
+    .glow-blue {
+      border-color: rgba(96, 165, 250, 0.42);
+      box-shadow: 0 0 28px -6px rgba(59, 130, 246, 0.34);
+    }
+    .glow-amber {
+      border-color: rgba(251, 191, 36, 0.44);
+      box-shadow: 0 0 28px -6px rgba(245, 158, 11, 0.35);
+    }
+    .glow-orange {
+      border-color: rgba(251, 146, 60, 0.46);
+      box-shadow: 0 0 28px -6px rgba(249, 115, 22, 0.36);
+    }
+    .glow-purple {
+      border-color: rgba(192, 132, 252, 0.46);
+      box-shadow: 0 0 28px -6px rgba(168, 85, 247, 0.36);
+    }
+    .glow-cyan {
+      border-color: rgba(34, 211, 238, 0.44);
+      box-shadow: 0 0 28px -6px rgba(6, 182, 212, 0.35);
+    }
+    .glow-pink {
+      border-color: rgba(244, 114, 182, 0.44);
+      box-shadow: 0 0 28px -6px rgba(236, 72, 153, 0.34);
+    }
+    .glow-red {
+      border-color: rgba(248, 113, 113, 0.44);
+      box-shadow: 0 0 28px -6px rgba(239, 68, 68, 0.34);
+    }
 
+    /* كبسولات النيون المضيئة */
     .neon-pill {
       display: inline-flex;
       align-items: center;
@@ -103,103 +133,178 @@
       border-width: 1px;
       white-space: nowrap;
     }
-    .pill-emerald { background: rgba(16, 185, 129, 0.25); color: #a7f3d0; border-color: rgba(52, 211, 153, 0.8); }
-    .pill-green-bright { background: rgba(34, 197, 94, 0.26); color: #bbf7d0; border-color: rgba(74, 222, 128, 0.82); }
-    .pill-red { background: rgba(239, 68, 68, 0.26); color: #fecaca; border-color: rgba(248, 113, 113, 0.82); }
-    .pill-blue { background: rgba(59, 130, 246, 0.26); color: #bfdbfe; border-color: rgba(96, 165, 250, 0.82); }
-    .pill-cyan { background: rgba(6, 182, 212, 0.26); color: #a5f3fc; border-color: rgba(34, 211, 238, 0.82); }
-    .pill-amber { background: rgba(245, 158, 11, 0.26); color: #fde68a; border-color: rgba(251, 191, 36, 0.82); }
-    .pill-orange { background: rgba(249, 115, 22, 0.28); color: #fed7aa; border-color: rgba(251, 146, 60, 0.85); }
-    .pill-purple { background: rgba(168, 85, 247, 0.30); color: #e9d5ff; border-color: rgba(192, 132, 252, 0.85); }
+    .pill-emerald {
+      background: rgba(16, 185, 129, 0.25);
+      color: #a7f3d0;
+      border-color: rgba(52, 211, 153, 0.8);
+      box-shadow: 0 0 14px rgba(16, 185, 129, 0.45);
+    }
+    .pill-green-bright {
+      background: rgba(34, 197, 94, 0.26);
+      color: #bbf7d0;
+      border-color: rgba(74, 222, 128, 0.82);
+      box-shadow: 0 0 14px rgba(34, 197, 94, 0.45);
+    }
+    .pill-red {
+      background: rgba(239, 68, 68, 0.26);
+      color: #fecaca;
+      border-color: rgba(248, 113, 113, 0.82);
+      box-shadow: 0 0 14px rgba(239, 68, 68, 0.45);
+    }
+    .pill-blue {
+      background: rgba(59, 130, 246, 0.26);
+      color: #bfdbfe;
+      border-color: rgba(96, 165, 250, 0.82);
+      box-shadow: 0 0 14px rgba(59, 130, 246, 0.45);
+    }
+    .pill-cyan {
+      background: rgba(6, 182, 212, 0.26);
+      color: #a5f3fc;
+      border-color: rgba(34, 211, 238, 0.82);
+      box-shadow: 0 0 14px rgba(6, 182, 212, 0.45);
+    }
+    .pill-amber {
+      background: rgba(245, 158, 11, 0.26);
+      color: #fde68a;
+      border-color: rgba(251, 191, 36, 0.82);
+      box-shadow: 0 0 14px rgba(245, 158, 11, 0.45);
+    }
+    .pill-orange {
+      background: rgba(249, 115, 22, 0.28);
+      color: #fed7aa;
+      border-color: rgba(251, 146, 60, 0.85);
+      box-shadow: 0 0 14px rgba(249, 115, 22, 0.48);
+    }
+    .pill-purple {
+      background: rgba(168, 85, 247, 0.30);
+      color: #e9d5ff;
+      border-color: rgba(192, 132, 252, 0.85);
+      box-shadow: 0 0 14px rgba(168, 85, 247, 0.50);
+    }
+    .pill-pink {
+      background: rgba(236, 72, 153, 0.26);
+      color: #fbcfe8;
+      border-color: rgba(244, 114, 182, 0.82);
+      box-shadow: 0 0 14px rgba(236, 72, 153, 0.45);
+    }
 
-    select option { background-color: #0e1022; color: #f8fafc; }
-    .no-scrollbar::-webkit-scrollbar { display: none; }
-    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    select option {
+      background-color: #0e1022;
+      color: #f8fafc;
+    }
+
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
   </style>
 </head>
 <body data-theme="entry" class="antialiased selection:bg-purple-500/40 selection:text-white">
 
+  <!-- إشعارات منبثقة -->
   <div id="toast-container" class="fixed bottom-5 left-5 z-50 flex flex-col gap-2 pointer-events-none"></div>
 
-  <!-- نافذة ربط الأجهزة -->
+  <!-- نافذة ربط الأجهزة السحابية -->
   <div id="sync-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-md p-4">
     <div class="glass-card glow-cyan rounded-3xl max-w-lg w-full p-6 space-y-5">
       <div class="flex items-center justify-between border-b border-white/10 pb-3">
-        <h3 class="text-lg font-black text-cyan-200">☁️ ربط الأجهزة والمزامنة</h3>
+        <h3 class="text-lg font-black text-cyan-200 flex items-center gap-2">
+          <span>☁️ ربط الأجهزة والمزامنة السحابية الفورية</span>
+        </h3>
         <button type="button" id="close-sync-modal" class="px-3 py-1 rounded-xl bg-white/10 hover:bg-white/20 text-xs font-bold text-slate-200">إغلاق</button>
       </div>
+
       <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
-        بياناتك تُحفظ تلقائياً وفورياً على جهازك مع إمكانية تصدير واستيراد نسخة احتياطية كاملة (JSON) أو استخدام رمز محفظة مخصص:
+        بياناتك تُحفظ في السحابة مباشرة مع نسخة احتياطية على الجهاز. لربط اللابتوب والهاتف معاً، انسخ <strong>رابط المزامنة المباشر</strong> أو <strong>رمز المحفظة</strong> وافتحه في الجهاز الآخر:
       </p>
+
       <div class="space-y-2">
-        <label class="block text-xs font-bold text-cyan-300">رمز المحفظة الحالي</label>
+        <label class="block text-xs font-bold text-cyan-300">1. رمز المحفظة السحابية الحالي</label>
         <div class="flex items-center gap-2">
           <input type="text" id="current-wallet-id" readonly class="w-full bg-black/50 border border-cyan-500/40 rounded-xl px-3 py-2 text-xs font-mono text-cyan-200 focus:outline-none" />
           <button type="button" id="copy-wallet-id-btn" class="px-3.5 py-2 rounded-xl bg-cyan-500/25 hover:bg-cyan-500/35 border border-cyan-400/60 text-cyan-100 text-xs font-extrabold whitespace-nowrap">نسخ الرمز</button>
         </div>
       </div>
+
       <div class="space-y-2">
-        <label class="block text-xs font-bold text-emerald-300">رابط المحفظة المباشر</label>
+        <label class="block text-xs font-bold text-emerald-300">2. رابط المزامنة المباشر (افتحه في هاتفك للربط التلقائي)</label>
         <div class="flex items-center gap-2">
           <input type="text" id="direct-sync-link" readonly class="w-full bg-black/50 border border-emerald-500/40 rounded-xl px-3 py-2 text-xs font-mono text-emerald-200 focus:outline-none" />
           <button type="button" id="copy-sync-link-btn" class="px-3.5 py-2 rounded-xl bg-emerald-500/25 hover:bg-emerald-500/35 border border-emerald-400/60 text-emerald-100 text-xs font-extrabold whitespace-nowrap">نسخ الرابط</button>
         </div>
       </div>
+
       <div class="pt-3 border-t border-white/10 space-y-2">
-        <label class="block text-xs font-bold text-amber-300">تبديل أو تعيين رمز محفظة خاص</label>
+        <label class="block text-xs font-bold text-amber-300">3. الربط بمحفظة موجودة أو تعيين رمز خاص بك (للتنقل السهل بين اللابتوب والهاتف)</label>
+        <p class="text-[11px] text-slate-400">يمكنك كتابة اسم مخصص لك (مثل: <span class="font-mono text-amber-200">abdallah2026</span>) في كلا الجهازين لربطهما فوراً دون الحاجة لنسخ روابط طويلة.</p>
         <div class="flex items-center gap-2">
-          <input type="text" id="join-wallet-input" placeholder="مثال: abdallah2026" class="w-full bg-black/50 border border-white/20 focus:border-amber-400 rounded-xl px-3 py-2 text-xs font-mono text-white focus:outline-none" />
-          <button type="button" id="join-wallet-btn" class="px-4 py-2 rounded-xl bg-amber-500/25 hover:bg-amber-500/35 border border-amber-400/60 text-amber-100 text-xs font-extrabold whitespace-nowrap">تفعيل</button>
+          <input type="text" id="join-wallet-input" placeholder="أدخل الرمز المشترك بين الجهازين..." class="w-full bg-black/50 border border-white/20 focus:border-amber-400 rounded-xl px-3 py-2 text-xs font-mono text-white focus:outline-none" />
+          <button type="button" id="join-wallet-btn" class="px-4 py-2 rounded-xl bg-amber-500/25 hover:bg-amber-500/35 border border-amber-400/60 text-amber-100 text-xs font-extrabold whitespace-nowrap">ربط الآن</button>
         </div>
       </div>
     </div>
   </div>
 
-  <!-- نافذة تعديل حركة -->
+  <!-- نافذة تعديل حركة في سجل البيانات -->
   <div id="edit-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-md p-4">
     <div class="glass-card glow-sky rounded-3xl max-w-2xl w-full p-6 space-y-4">
       <div class="flex items-center justify-between border-b border-white/10 pb-3">
         <h3 class="text-lg font-black text-sky-200">✏️ تعديل الحركة المالية</h3>
         <button type="button" id="close-edit-modal" class="px-3 py-1 rounded-xl bg-white/10 hover:bg-white/20 text-xs font-bold text-slate-200">إلغاء</button>
       </div>
+
       <form id="edit-form" class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs sm:text-sm">
+        <input type="hidden" id="edit-doc-id" />
         <input type="hidden" id="edit-row-id" />
+
         <div>
           <label class="block text-xs font-bold text-slate-300 mb-1">التاريخ</label>
           <input type="date" id="edit-date" required class="w-full bg-black/50 border border-white/20 rounded-xl px-3 py-2 text-white focus:border-sky-400 focus:outline-none" />
         </div>
+
         <div>
           <label class="block text-xs font-bold text-slate-300 mb-1">نوع الحركة</label>
           <select id="edit-type" class="w-full bg-black/50 border border-white/20 rounded-xl px-3 py-2 text-white focus:border-sky-400 focus:outline-none"></select>
         </div>
+
         <div class="sm:col-span-2">
           <label class="block text-xs font-bold text-slate-300 mb-1">البيان / الوصف</label>
           <input type="text" id="edit-description" required class="w-full bg-black/50 border border-white/20 rounded-xl px-3 py-2 text-white focus:border-sky-400 focus:outline-none" />
         </div>
+
         <div>
           <label class="block text-xs font-bold text-slate-300 mb-1">التصنيف الرئيسي</label>
           <select id="edit-main-category" class="w-full bg-black/50 border border-white/20 rounded-xl px-3 py-2 text-white focus:border-sky-400 focus:outline-none"></select>
         </div>
+
         <div>
           <label class="block text-xs font-bold text-slate-300 mb-1">التصنيف الفرعي</label>
           <select id="edit-sub-category" class="w-full bg-black/50 border border-white/20 rounded-xl px-3 py-2 text-white focus:border-sky-400 focus:outline-none"></select>
         </div>
+
         <div>
           <label class="block text-xs font-bold text-slate-300 mb-1">المبلغ (د.أ)</label>
           <input type="number" id="edit-amount" step="0.001" min="0.001" required class="w-full bg-black/50 border border-white/20 rounded-xl px-3 py-2 text-white font-bold focus:border-sky-400 focus:outline-none" />
         </div>
+
         <div>
           <label class="block text-xs font-bold text-slate-300 mb-1">وسيلة الدفع / الحساب</label>
           <select id="edit-method" class="w-full bg-black/50 border border-white/20 rounded-xl px-3 py-2 text-white focus:border-sky-400 focus:outline-none"></select>
         </div>
+
         <div>
           <label class="block text-xs font-bold text-slate-300 mb-1">الطرف الآخر</label>
           <select id="edit-counterparty" class="w-full bg-black/50 border border-white/20 rounded-xl px-3 py-2 text-white focus:border-sky-400 focus:outline-none"></select>
         </div>
+
         <div>
           <label class="block text-xs font-bold text-slate-300 mb-1">حالة المعاملة</label>
           <select id="edit-status" class="w-full bg-black/50 border border-white/20 rounded-xl px-3 py-2 text-white focus:border-sky-400 focus:outline-none"></select>
         </div>
+
         <div class="sm:col-span-2 flex justify-end gap-3 pt-2">
           <button type="submit" class="px-6 py-2.5 rounded-xl bg-gradient-to-l from-sky-500 to-blue-600 hover:from-sky-400 hover:to-blue-500 text-white font-black text-xs sm:text-sm shadow-lg">💾 حفظ التعديلات</button>
         </div>
@@ -219,7 +324,7 @@
     </div>
   </div>
 
-  <!-- الشريط العلوي -->
+  <!-- الشريط العلوي والتنقل بين التبويبات الثمانية -->
   <header class="sticky top-0 z-40 bg-[#070914]/90 backdrop-blur-xl border-b border-white/10">
     <div class="max-w-7xl mx-auto px-3 sm:px-6 py-3 space-y-3">
       <div class="flex flex-wrap items-center justify-between gap-3">
@@ -234,40 +339,40 @@
         </div>
 
         <div class="flex items-center gap-2.5">
-          <span id="cloud-status-badge" class="neon-pill pill-emerald">
-            <span class="w-2 h-2 rounded-full bg-emerald-300"></span>
-            <span id="cloud-status-text">حفظ فوري نشط • جاهز</span>
+          <span id="cloud-status-badge" class="neon-pill pill-cyan">
+            <span id="cloud-status-dot" class="w-2 h-2 rounded-full bg-cyan-300 animate-pulse"></span>
+            <span id="cloud-status-text">جاري المزامنة...</span>
           </span>
-          <button type="button" id="open-sync-modal-btn" class="px-3.5 py-1.5 rounded-xl bg-cyan-500/20 hover:bg-cyan-500/30 border border-cyan-400/50 text-cyan-200 text-xs font-extrabold flex items-center gap-1.5 transition">
+          <button type="button" id="open-sync-modal-btn" class="px-3.5 py-1.5 rounded-xl bg-cyan-500/20 hover:bg-cyan-500/30 border border-cyan-400/50 text-cyan-200 text-xs font-extrabold flex items-center gap-1.5 shadow-[0_0_15px_rgba(6,182,212,0.25)] transition">
             <span>☁️ ربط الأجهزة</span>
           </button>
         </div>
       </div>
 
-      <!-- التبويبات الثمانية -->
+      <!-- شريط التبويبات الثمانية -->
       <nav class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1" aria-label="التبويبات الرئيسية">
-        <button type="button" data-tab="entry" class="tab-btn px-3.5 py-2 rounded-xl text-xs font-extrabold border border-emerald-400/60 bg-emerald-500/25 text-emerald-100 whitespace-nowrap transition">
+        <button type="button" data-tab="entry" onclick="window.switchTab('entry')" class="tab-btn px-3.5 py-2 rounded-xl text-xs font-extrabold border border-emerald-400/60 bg-emerald-500/25 text-emerald-100 shadow-[0_0_16px_rgba(16,185,129,0.35)] whitespace-nowrap transition">
           🟢 مدخل إدخال البيانات
         </button>
-        <button type="button" data-tab="ledger" class="tab-btn px-3.5 py-2 rounded-xl text-xs font-extrabold border border-white/10 bg-white/[0.04] text-slate-300 hover:text-white whitespace-nowrap transition">
+        <button type="button" data-tab="ledger" onclick="window.switchTab('ledger')" class="tab-btn px-3.5 py-2 rounded-xl text-xs font-extrabold border border-white/10 bg-white/[0.04] text-slate-300 hover:text-white whitespace-nowrap transition">
           🔵 سجل البيانات
         </button>
-        <button type="button" data-tab="banks" class="tab-btn px-3.5 py-2 rounded-xl text-xs font-extrabold border border-white/10 bg-white/[0.04] text-slate-300 hover:text-white whitespace-nowrap transition">
+        <button type="button" data-tab="banks" onclick="window.switchTab('banks')" class="tab-btn px-3.5 py-2 rounded-xl text-xs font-extrabold border border-white/10 bg-white/[0.04] text-slate-300 hover:text-white whitespace-nowrap transition">
           🏦 البنوك والبطاقات
         </button>
-        <button type="button" data-tab="debts" class="tab-btn px-3.5 py-2 rounded-xl text-xs font-extrabold border border-white/10 bg-white/[0.04] text-slate-300 hover:text-white whitespace-nowrap transition">
+        <button type="button" data-tab="debts" onclick="window.switchTab('debts')" class="tab-btn px-3.5 py-2 rounded-xl text-xs font-extrabold border border-white/10 bg-white/[0.04] text-slate-300 hover:text-white whitespace-nowrap transition">
           🟡 تتبع الذمم والديون
         </button>
-        <button type="button" data-tab="investments" class="tab-btn px-3.5 py-2 rounded-xl text-xs font-extrabold border border-white/10 bg-white/[0.04] text-slate-300 hover:text-white whitespace-nowrap transition">
+        <button type="button" data-tab="investments" onclick="window.switchTab('investments')" class="tab-btn px-3.5 py-2 rounded-xl text-xs font-extrabold border border-white/10 bg-white/[0.04] text-slate-300 hover:text-white whitespace-nowrap transition">
           🟠 استثمارات وأصول
         </button>
-        <button type="button" data-tab="dashboard" class="tab-btn px-3.5 py-2 rounded-xl text-xs font-extrabold border border-white/10 bg-white/[0.04] text-slate-300 hover:text-white whitespace-nowrap transition">
+        <button type="button" data-tab="dashboard" onclick="window.switchTab('dashboard')" class="tab-btn px-3.5 py-2 rounded-xl text-xs font-extrabold border border-white/10 bg-white/[0.04] text-slate-300 hover:text-white whitespace-nowrap transition">
           🟣 لوحة التحكم
         </button>
-        <button type="button" data-tab="report" class="tab-btn px-3.5 py-2 rounded-xl text-xs font-extrabold border border-white/10 bg-white/[0.04] text-slate-300 hover:text-white whitespace-nowrap transition">
+        <button type="button" data-tab="report" onclick="window.switchTab('report')" class="tab-btn px-3.5 py-2 rounded-xl text-xs font-extrabold border border-white/10 bg-white/[0.04] text-slate-300 hover:text-white whitespace-nowrap transition">
           📑 التقرير
         </button>
-        <button type="button" data-tab="reference" class="tab-btn px-3.5 py-2 rounded-xl text-xs font-extrabold border border-white/10 bg-white/[0.04] text-slate-300 hover:text-white whitespace-nowrap transition">
+        <button type="button" data-tab="reference" onclick="window.switchTab('reference')" class="tab-btn px-3.5 py-2 rounded-xl text-xs font-extrabold border border-white/10 bg-white/[0.04] text-slate-300 hover:text-white whitespace-nowrap transition">
           🩷 القوائم المرجعية
         </button>
       </nav>
@@ -276,26 +381,30 @@
 
   <main class="max-w-7xl mx-auto px-3 sm:px-6 py-6 space-y-8">
 
-    <!-- 1. مدخل إدخال البيانات -->
+    <!-- =========================================================================
+         1. تبويب مدخل إدخال البيانات (الأخضر)
+         ========================================================================= -->
     <section id="view-entry" class="sheet-view space-y-5">
       <div class="flex justify-center">
         <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full glass-card glow-emerald text-xs sm:text-sm font-bold text-emerald-200">
           <span class="neon-pill pill-emerald">نموذج الإدخال</span>
           <span>مدخل إدخال البيانات</span>
+          <span class="text-slate-400 hidden sm:inline">| أتمتة ذكية للأرصدة والتصنيفات</span>
         </div>
       </div>
 
+      <!-- شريط ملخص الأرصدة اللحظي أعلى نموذج الإدخال -->
       <div id="entry-live-balances-bar" class="max-w-4xl mx-auto grid grid-cols-2 lg:grid-cols-4 gap-3"></div>
 
       <form id="entry-form" class="glass-card glow-emerald rounded-3xl max-w-4xl mx-auto p-5 sm:p-8 space-y-5">
         <div class="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-white/10">
           <div>
             <h2 class="text-lg sm:text-xl font-black text-white">تسجيل حركة مالية جديدة</h2>
-            <p class="text-xs text-slate-400">اختر نوع الحركة ليتم ضبط التصنيف والحالة تلقائياً وحفظها فوراً.</p>
+            <p class="text-xs text-slate-400">اختر نوع الحركة ليتم ضبط التصنيف والحالة تلقائياً ومزامنتها فوراً.</p>
           </div>
           <div class="flex items-center gap-2">
-            <span id="entry-day-badge" class="neon-pill pill-emerald">الثلاثاء</span>
-            <span id="entry-formatted-date" class="text-xs font-mono text-slate-300 bg-black/40 px-3 py-1 rounded-xl border border-white/10">2026/12/15</span>
+            <span id="entry-day-badge" class="neon-pill pill-emerald">الأحد</span>
+            <span id="entry-formatted-date" class="text-xs font-mono text-slate-300 bg-black/40 px-3 py-1 rounded-xl border border-white/10">2026/12/13</span>
           </div>
         </div>
 
@@ -304,38 +413,47 @@
             <label for="entry-date" class="block text-xs font-bold text-slate-300 mb-1.5">التاريخ</label>
             <input type="date" id="entry-date" required class="w-full bg-black/50 border border-white/15 focus:border-emerald-400 rounded-xl px-3.5 py-2.5 text-sm text-white focus:outline-none" />
           </div>
+
           <div>
             <label for="entry-type" class="block text-xs font-bold text-slate-300 mb-1.5">نوع المعاملة</label>
             <select id="entry-type" required class="w-full bg-black/50 border border-white/15 focus:border-emerald-400 rounded-xl px-3.5 py-2.5 text-sm font-bold text-emerald-200 focus:outline-none"></select>
           </div>
+
           <div>
             <label for="entry-amount" class="block text-xs font-bold text-slate-300 mb-1.5">المبلغ (د.أ)</label>
             <input type="number" id="entry-amount" step="0.001" min="0.001" required placeholder="0.000" class="w-full bg-black/50 border border-white/15 focus:border-emerald-400 rounded-xl px-3.5 py-2.5 text-sm font-black text-white focus:outline-none" />
           </div>
+
           <div class="sm:col-span-2 lg:col-span-3">
             <label for="entry-description" class="block text-xs font-bold text-slate-300 mb-1.5">البيان / تفاصيل الحركة</label>
             <input type="text" id="entry-description" required placeholder="مثال: مصاريف يومية، راتب شهري، تحويل لبنك الاتحاد..." class="w-full bg-black/50 border border-white/15 focus:border-emerald-400 rounded-xl px-3.5 py-2.5 text-sm text-white focus:outline-none" />
           </div>
+
           <div>
-            <label for="entry-main-category" class="block text-xs font-bold text-slate-300 mb-1.5">التصنيف الرئيسي</label>
+            <label for="entry-main-category" class="block text-xs font-bold text-slate-300 mb-1.5">التصنيف الرئيسي (تلقائي / يدوي)</label>
             <select id="entry-main-category" class="w-full bg-black/50 border border-white/15 focus:border-emerald-400 rounded-xl px-3.5 py-2.5 text-sm text-white focus:outline-none"></select>
           </div>
+
           <div>
             <label for="entry-sub-category" class="block text-xs font-bold text-slate-300 mb-1.5">التصنيف الفرعي</label>
             <select id="entry-sub-category" class="w-full bg-black/50 border border-white/15 focus:border-emerald-400 rounded-xl px-3.5 py-2.5 text-sm text-white focus:outline-none"></select>
           </div>
+
           <div>
             <label for="entry-method" class="block text-xs font-bold text-slate-300 mb-1.5">الحساب / وسيلة الدفع</label>
             <select id="entry-method" class="w-full bg-black/50 border border-white/15 focus:border-emerald-400 rounded-xl px-3.5 py-2.5 text-sm text-white focus:outline-none"></select>
           </div>
+
           <div>
             <label for="entry-counterparty" class="block text-xs font-bold text-slate-300 mb-1.5">الطرف الآخر</label>
             <select id="entry-counterparty" class="w-full bg-black/50 border border-white/15 focus:border-emerald-400 rounded-xl px-3.5 py-2.5 text-sm text-white focus:outline-none"></select>
           </div>
+
           <div>
             <label for="entry-status" class="block text-xs font-bold text-slate-300 mb-1.5">حالة المعاملة</label>
             <select id="entry-status" class="w-full bg-black/50 border border-white/15 focus:border-emerald-400 rounded-xl px-3.5 py-2.5 text-sm text-white focus:outline-none"></select>
           </div>
+
           <div class="flex items-end">
             <div id="entry-automation-hint" class="w-full rounded-xl bg-emerald-500/10 border border-emerald-400/30 px-3 py-2 text-[11px] text-emerald-200 leading-relaxed">
               الأثر التلقائي جاهز للحساب.
@@ -344,38 +462,50 @@
         </div>
 
         <div class="pt-2">
-          <button type="submit" class="w-full py-3.5 rounded-2xl bg-gradient-to-l from-emerald-500 to-teal-500 hover:from-emerald-400 hover:to-teal-400 text-slate-950 font-black text-sm sm:text-base shadow-[0_0_25px_rgba(16,185,129,0.45)] transition">
-            ✅ حفظ الحركة
+          <button type="submit" class="w-full py-3.5 rounded-2xl bg-gradient-to-l from-emerald-500 to-teal-500 hover:from-emerald-400 hover:to-teal-400 text-slate-950 font-black text-sm sm:text-base shadow-[0_0_25px_rgba(16,185,129,0.45)] transition transform active:scale-[0.99]">
+            ✅ حفظ الحركة ومزامنتها
           </button>
         </div>
 
+        <!-- أزرار الإدخال السريع بضغطة واحدة في أسفل مدخل البيانات -->
         <div class="pt-4 border-t border-white/10 space-y-2.5">
-          <span class="text-xs font-extrabold text-emerald-300 flex items-center gap-1.5">⚡ قوالب الإدخال السريع</span>
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-extrabold text-emerald-300 flex items-center gap-1.5">⚡ قوالب الإدخال السريع (اضغط لتعبئة الحقول تلقائياً)</span>
+            <span class="text-[11px] text-slate-400">يجهز النوع والتصنيف والحساب ويركز على المبلغ</span>
+          </div>
           <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2" id="quick-templates-grid">
             <button type="button" onclick="window.applyQuickTemplate('COFFEE')" class="p-2.5 rounded-xl bg-white/[0.04] hover:bg-emerald-500/20 border border-white/10 hover:border-emerald-400/50 text-xs font-bold text-slate-200 flex flex-col items-center gap-1 transition">
-              <span class="text-base">☕</span><span>قهوة / مشروب</span>
+              <span class="text-base">☕</span>
+              <span>قهوة / مشروب</span>
             </button>
             <button type="button" onclick="window.applyQuickTemplate('FOOD')" class="p-2.5 rounded-xl bg-white/[0.04] hover:bg-emerald-500/20 border border-white/10 hover:border-emerald-400/50 text-xs font-bold text-slate-200 flex flex-col items-center gap-1 transition">
-              <span class="text-base">🍔</span><span>مطاعم وتوصيل</span>
+              <span class="text-base">🍔</span>
+              <span>مطاعم وتوصيل</span>
             </button>
             <button type="button" onclick="window.applyQuickTemplate('GROCERY')" class="p-2.5 rounded-xl bg-white/[0.04] hover:bg-emerald-500/20 border border-white/10 hover:border-emerald-400/50 text-xs font-bold text-slate-200 flex flex-col items-center gap-1 transition">
-              <span class="text-base">🛒</span><span>سوبرماركت</span>
+              <span class="text-base">🛒</span>
+              <span>سوبرماركت</span>
             </button>
             <button type="button" onclick="window.applyQuickTemplate('INCOME')" class="p-2.5 rounded-xl bg-white/[0.04] hover:bg-emerald-500/20 border border-white/10 hover:border-emerald-400/50 text-xs font-bold text-emerald-200 flex flex-col items-center gap-1 transition">
-              <span class="text-base">💵</span><span>إيراد</span>
+              <span class="text-base">💵</span>
+              <span>إيراد</span>
             </button>
             <button type="button" onclick="window.applyQuickTemplate('BILL')" class="p-2.5 rounded-xl bg-white/[0.04] hover:bg-emerald-500/20 border border-white/10 hover:border-emerald-400/50 text-xs font-bold text-slate-200 flex flex-col items-center gap-1 transition">
-              <span class="text-base">📱</span><span>شحن / فاتورة</span>
+              <span class="text-base">📱</span>
+              <span>شحن / فاتورة</span>
             </button>
             <button type="button" onclick="window.applyQuickTemplate('INVEST_UNION')" class="p-2.5 rounded-xl bg-white/[0.04] hover:bg-orange-500/20 border border-white/10 hover:border-orange-400/50 text-xs font-bold text-orange-200 flex flex-col items-center gap-1 transition">
-              <span class="text-base">📈</span><span>دفعة استثمار</span>
+              <span class="text-base">📈</span>
+              <span>دفعة استثمار</span>
             </button>
           </div>
         </div>
       </form>
     </section>
 
-    <!-- 2. سجل البيانات -->
+    <!-- =========================================================================
+         2. تبويب سجل البيانات (الأزرق السماوي)
+         ========================================================================= -->
     <section id="view-ledger" class="sheet-view hidden space-y-5">
       <div class="glass-card glow-sky rounded-3xl p-5 sm:p-6 space-y-4">
         <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 border-b border-white/10 pb-4">
@@ -384,12 +514,13 @@
               <span class="neon-pill pill-cyan">السجل الشامل</span>
               <span>سجل البيانات والحركات المالية</span>
             </h2>
+            <p class="text-xs text-slate-400 mt-1">بحث فوري، تصفية حسب النوع والحالة، مع خيار التعديل والحذف المتزامن.</p>
           </div>
+
           <div class="flex flex-wrap items-center gap-2.5">
             <input type="text" id="ledger-search" placeholder="🔍 بحث في البيان أو الطرف..." class="bg-black/50 border border-white/15 focus:border-sky-400 rounded-xl px-3.5 py-2 text-xs text-white focus:outline-none" />
             <select id="ledger-filter-type" class="bg-black/50 border border-white/15 focus:border-sky-400 rounded-xl px-3 py-2 text-xs text-slate-200 focus:outline-none"></select>
             <select id="ledger-filter-status" class="bg-black/50 border border-white/15 focus:border-sky-400 rounded-xl px-3 py-2 text-xs text-slate-200 focus:outline-none"></select>
-            <button type="button" id="ledger-reset-filters-btn" class="px-3 py-2 rounded-xl bg-white/[0.06] hover:bg-white/[0.12] border border-white/15 text-xs font-bold text-slate-200 transition">مسح</button>
           </div>
         </div>
 
@@ -414,16 +545,19 @@
       </div>
     </section>
 
-    <!-- 3. البنوك والبطاقات -->
+    <!-- =========================================================================
+         3. تبويب البنوك والبطاقات (الأزرق)
+         ========================================================================= -->
     <section id="view-banks" class="sheet-view hidden space-y-6">
       <div class="flex flex-wrap items-center justify-between gap-3">
         <div>
           <h2 class="text-lg sm:text-xl font-black text-white">🏦 كشف الحسابات النقدية والبنكية والبطاقات</h2>
-          <p class="text-xs text-slate-400">الرصيد الكلي تراكمي دقيق، وعدّاد (الوارد والصادر) حسب الشهر المختار.</p>
+          <p class="text-xs text-slate-400">الرصيد الكلي تراكمي دقيق، بينما تتصفر عدادات (الوارد والصادر) تلقائياً بداية كل شهر.</p>
         </div>
         <div class="flex flex-wrap items-center gap-2">
           <label for="banks-month-select" class="text-xs font-bold text-blue-200">شهر الوارد والصادر:</label>
           <select id="banks-month-select" class="bg-black/60 border border-blue-400/50 rounded-xl px-3.5 py-1.5 text-xs font-bold text-white focus:outline-none"></select>
+          <span class="neon-pill pill-blue">تصفير شهري ذكي</span>
         </div>
       </div>
 
@@ -451,7 +585,9 @@
       </div>
     </section>
 
-    <!-- 4. تتبع الذمم والديون -->
+    <!-- =========================================================================
+         4. تبويب تتبع الذمم والديون (الأصفر الكهرماني)
+         ========================================================================= -->
     <section id="view-debts" class="sheet-view hidden space-y-6">
       <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
         <div class="glass-card glow-amber rounded-2xl p-5">
@@ -468,25 +604,26 @@
         </div>
       </div>
 
+      <!-- مربع التسديد التلقائي من الأقدم للأحدث (FIFO) خاص بتبويب الديون -->
       <div class="glass-card glow-amber rounded-3xl p-5 sm:p-6 space-y-4">
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-white/10 pb-3">
           <div>
             <h3 class="text-base sm:text-lg font-black text-amber-200">⚡ صندوق تسديد وسداد الذمم التلقائي (من الأقدم إلى الأحدث)</h3>
-            <p class="text-xs text-slate-300 mt-0.5">يُسجّل التسوية كعملية منفصلة دون تعديل العمليات السابقة.</p>
+            <p class="text-xs text-slate-300 mt-0.5">اختر الشخص وأدخل المبلغ المسدد؛ سيقوم النظام بإغلاق أقدم دين معلق له أولاً ثم التالي تلقائياً وتحديث السيولة.</p>
           </div>
           <span class="neon-pill pill-amber">FIFO تسوية ذكية</span>
         </div>
 
         <form id="debt-fifo-settle-form" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3 items-end">
           <div>
-            <label class="block text-xs font-bold text-slate-300 mb-1">الطرف الآخر</label>
+            <label class="block text-xs font-bold text-slate-300 mb-1">الطرف الآخر (المدين / الدائن)</label>
             <select id="fifo-person-select" required class="w-full bg-black/50 border border-white/15 focus:border-amber-400 rounded-xl px-3 py-2 text-xs sm:text-sm text-white focus:outline-none"></select>
           </div>
           <div>
             <label class="block text-xs font-bold text-slate-300 mb-1">نوع التسوية</label>
             <select id="fifo-direction-select" class="w-full bg-black/50 border border-white/15 focus:border-amber-400 rounded-xl px-3 py-2 text-xs sm:text-sm text-white focus:outline-none">
-              <option value="RECEIVABLE">📥 استرداد دين لي</option>
-              <option value="PAYABLE">📤 سداد التزام علي</option>
+              <option value="RECEIVABLE">📥 استرداد دين لي (يزيد سيولتي)</option>
+              <option value="PAYABLE">📤 سداد التزام علي (يخفض سيولتي)</option>
             </select>
           </div>
           <div>
@@ -494,11 +631,11 @@
             <input type="number" id="fifo-amount-input" step="0.01" min="0.01" required placeholder="0.00" class="w-full bg-black/50 border border-white/15 focus:border-amber-400 rounded-xl px-3 py-2 text-sm font-black text-white focus:outline-none" />
           </div>
           <div>
-            <label class="block text-xs font-bold text-slate-300 mb-1">الحساب / الوسيلة</label>
+            <label class="block text-xs font-bold text-slate-300 mb-1">الحساب / وسيلة الاستلام أو الدفع</label>
             <select id="fifo-method-select" class="w-full bg-black/50 border border-white/15 focus:border-amber-400 rounded-xl px-3 py-2 text-xs sm:text-sm text-white focus:outline-none"></select>
           </div>
           <div>
-            <button type="submit" class="w-full py-2.5 px-4 rounded-xl bg-gradient-to-l from-amber-500 to-yellow-500 hover:from-amber-400 hover:to-yellow-400 text-slate-950 font-black text-xs sm:text-sm transition">
+            <button type="submit" class="w-full py-2.5 px-4 rounded-xl bg-gradient-to-l from-amber-500 to-yellow-500 hover:from-amber-400 hover:to-yellow-400 text-slate-950 font-black text-xs sm:text-sm shadow-[0_0_18px_rgba(245,158,11,0.4)] transition">
               ✅ تسديد من الأقدم
             </button>
           </div>
@@ -518,10 +655,8 @@
               <p id="debts-filter-count-summary" class="text-[11px] text-amber-300 font-bold mt-0.5">إجمالي الذمم: 0 | معلقة: 0 | مسددة: 0</p>
             </div>
 
+            <!-- أزرار فلترة الذمم (الكل / المعلقة / المسددة) مع العداد الرقمي -->
             <div class="flex flex-wrap items-center gap-1.5" id="debts-status-filter-bar">
-              <select id="debts-party-filter" onchange="window.setDebtPartyFilter(this.value)" class="bg-black/60 border border-amber-400/40 rounded-xl px-2.5 py-1.5 text-xs font-bold text-amber-100 focus:outline-none">
-                <option value="ALL">كل الأطراف</option>
-              </select>
               <button type="button" data-debt-filter="ALL" onclick="window.setDebtStatusFilter('ALL')" class="debt-filter-btn px-3 py-1.5 rounded-xl text-xs font-extrabold bg-amber-500/25 border border-amber-400/70 text-amber-100 transition">
                 الكل (<span id="debt-count-all">0</span>)
               </button>
@@ -555,54 +690,104 @@
       </div>
     </section>
 
-    <!-- 5. استثمارات وأصول -->
+    <!-- =========================================================================
+         5. تبويب استثمارات وأصول (البرتقالي المتوهج)
+         ========================================================================= -->
     <section id="view-investments" class="sheet-view hidden space-y-6">
       <div class="glass-card glow-orange rounded-3xl p-5 sm:p-6 flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div>
           <h2 class="text-xl sm:text-2xl font-black text-white">🟠 استثمارات وأصول ومحفظة التمويل</h2>
-          <p class="text-xs text-slate-300 mt-1">متابعة الضخ الشهري، الانضباط، الأصول، العوائد، والزكاة.</p>
+          <p class="text-xs text-slate-300 mt-1">نموذج إدخال الحركات الاستثمارية، العمولات، الأرباح، والتوزيع المستهدف.</p>
         </div>
-        <span id="inv-count-badge" class="neon-pill pill-orange">0 حركات استثمارية</span>
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="neon-pill pill-emerald">سجل استثماري منضبط</span>
+          <span id="inv-count-badge" class="neon-pill pill-orange">0 حركات استثمارية</span>
+        </div>
       </div>
 
+      <!-- بطاقات مؤشرات المحفظة الأربعة -->
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <div class="glass-card glow-orange rounded-2xl p-5">
-          <p class="text-xs font-bold text-slate-300">إجمالي المبلغ المستثمر</p>
+          <p class="text-xs font-bold text-slate-300">إجمالي المبلغ المستثمر (شامل الأرباح)</p>
           <p id="inv-kpi-invested" class="text-2xl font-black text-orange-300 mt-1">$0.00</p>
-          <p class="text-[11px] text-slate-400 mt-1">الصافي بعد العمولة</p>
+          <p id="inv-kpi-invested-sub" class="text-[11px] text-slate-400 mt-1">المبلغ المستثمر الصافي (بعد العمولة)</p>
         </div>
+
         <div class="glass-card glow-amber rounded-2xl p-5">
-          <p class="text-xs font-bold text-slate-300">القيمة الحالية للمحفظة</p>
+          <p class="text-xs font-bold text-slate-300">القيمة الحالية للمحفظة (من تطبيقك)</p>
           <p id="inv-kpi-current" class="text-2xl font-black text-amber-300 mt-1">$0.00</p>
           <input type="number" id="inv-app-value-input" step="0.01" min="0" placeholder="أدخل القيمة الحالية ($)" class="mt-2 w-full bg-black/50 border border-white/15 focus:border-amber-400 rounded-xl px-3 py-1.5 text-xs text-white focus:outline-none" />
         </div>
+
         <div class="glass-card glow-emerald rounded-2xl p-5">
-          <p class="text-xs font-bold text-slate-300">صافي التوزيعات والأرباح</p>
+          <p class="text-xs font-bold text-slate-300">صافي التوزيعات والأرباح المحققة</p>
           <p id="inv-kpi-pl" class="text-2xl font-black text-emerald-300 mt-1">$0.00</p>
           <p id="inv-kpi-fees-sub" class="text-[11px] text-red-300 mt-1">عمولات مدفوعة: $0.00</p>
         </div>
+
         <div class="glass-card glow-cyan rounded-2xl p-5">
-          <p class="text-xs font-bold text-slate-300">التدفق السلبي التقديري (~4.8%)</p>
+          <p class="text-xs font-bold text-slate-300">التدفق السلبي التقديري (عائد ~4.8%)</p>
           <p id="inv-kpi-passive" class="text-2xl font-black text-cyan-300 mt-1">$0.00 / سنة</p>
           <p id="inv-kpi-passive-sub" class="text-[11px] text-slate-400 mt-1">≈ $0.00 شهرياً</p>
         </div>
       </div>
 
-      <!-- سجل الانضباط الشهري (أغسطس 2026 – أغسطس 2027) داخل تبويب الاستثمارات والأصول فقط -->
+      <!-- بوصلة الانضباط ومتابعة المراحل -->
       <div class="glass-card glow-orange rounded-3xl p-5 sm:p-6 space-y-4">
-        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-white/10 pb-3">
-          <div>
-            <h3 class="text-base sm:text-lg font-black text-white">🗓️ سجل الانضباط الشهري (أغسطس 2026 – أغسطس 2027)</h3>
-            <p id="inv-discipline-summary" class="text-xs text-slate-300 mt-0.5">0 من 13 أشهر منفّذة • سلسلة متتالية: 0 شهر</p>
+        <h3 class="text-base font-extrabold text-white">🎯 بوصلة الانضباط: متابعة مراحل الخطة الاستثمارية</h3>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <div class="bg-black/40 border border-white/10 rounded-2xl p-4 space-y-2">
+            <div class="flex justify-between text-xs font-bold">
+              <span class="text-amber-300">المرحلة 1: التأسيس في الأردن</span>
+              <span id="inv-p1-pct" class="text-white">0%</span>
+            </div>
+            <div class="w-full bg-white/10 rounded-full h-2.5 overflow-hidden">
+              <div id="inv-p1-bar" class="bg-gradient-to-l from-amber-400 to-orange-500 h-2.5 rounded-full transition-all duration-500" style="width: 0%"></div>
+            </div>
+            <div class="flex justify-between text-[11px] text-slate-400">
+              <span id="inv-p1-cur">المستثمر: $0.00</span>
+              <span>الهدف التأسيسي: $130</span>
+            </div>
           </div>
-          <span class="neon-pill pill-emerald">متابعة الضخ الشهري</span>
+
+          <div class="bg-black/40 border border-white/10 rounded-2xl p-4 space-y-2">
+            <div class="flex justify-between text-xs font-bold">
+              <span class="text-emerald-300">المرحلة 2: درع الطوارئ النقدي (الإمارات)</span>
+              <span id="inv-p2-pct" class="text-white">0%</span>
+            </div>
+            <div class="w-full bg-white/10 rounded-full h-2.5 overflow-hidden">
+              <div id="inv-p2-bar" class="bg-emerald-500 h-2.5 rounded-full transition-all duration-500" style="width: 0%"></div>
+            </div>
+            <div class="flex justify-between text-[11px] text-slate-400">
+              <span id="inv-p2-cur">الرصيد: 0 AED</span>
+              <span>الهدف: 8,000 AED</span>
+            </div>
+          </div>
+
+          <div class="bg-black/40 border border-white/10 rounded-2xl p-4 space-y-2">
+            <div class="flex justify-between text-xs font-bold">
+              <span class="text-cyan-300">المرحلة 5: الهدف الخماسي الشامل (2026 - 2031)</span>
+              <span id="inv-p5-pct" class="text-white">0%</span>
+            </div>
+            <div class="w-full bg-white/10 rounded-full h-2.5 overflow-hidden">
+              <div id="inv-p5-bar" class="bg-cyan-500 h-2.5 rounded-full transition-all duration-500" style="width: 0%"></div>
+            </div>
+            <div class="flex justify-between text-[11px] text-slate-400">
+              <span id="inv-p5-cur">الإجمالي: 0 AED</span>
+              <span>الهدف: 87,500 AED</span>
+            </div>
+          </div>
         </div>
-        <div id="inv-discipline-grid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-3"></div>
       </div>
 
+      <!-- نموذج إدخال الحركة الاستثمارية + الرسوم البيانية -->
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
         <form id="inv-tx-form" class="lg:col-span-5 glass-card glow-orange rounded-3xl p-5 sm:p-6 space-y-4 h-fit">
-          <h3 class="text-base sm:text-lg font-black text-white border-b border-white/10 pb-3">تسجيل دفعة أو حركة استثمارية</h3>
+          <div class="flex items-center justify-between border-b border-white/10 pb-3">
+            <h3 class="text-base sm:text-lg font-black text-white">تسجيل دفعة أو حركة استثمارية</h3>
+            <span class="neon-pill pill-orange">إدخال استثماري</span>
+          </div>
+
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
             <div>
               <label class="block text-xs font-bold text-slate-300 mb-1">تاريخ العملية</label>
@@ -624,18 +809,20 @@
               <select id="inv-phase" class="w-full bg-black/50 border border-white/15 focus:border-orange-400 rounded-xl px-3 py-2 text-xs sm:text-sm text-white focus:outline-none">
                 <option value="P1">المرحلة 1: الأردن (التأسيس)</option>
                 <option value="P2">المرحلة 2: الإمارات (طوارئ + أسهم)</option>
-                <option value="P3">المرحلة 3: الإمارات (التوسع)</option>
-                <option value="P4">المرحلة 4: الحصاد</option>
+                <option value="P3">المرحلة 3: الإمارات (التوسع 81/19)</option>
+                <option value="P4">المرحلة 4: الحصاد والتدفق الحر</option>
               </select>
             </div>
             <div>
               <label class="block text-xs font-bold text-slate-300 mb-1">الأصل / الصندوق</label>
               <select id="inv-asset" class="w-full bg-black/50 border border-white/15 focus:border-orange-400 rounded-xl px-3 py-2 text-xs sm:text-sm text-white focus:outline-none">
                 <option value="SPSK">SPSK (صكوك إسلامية)</option>
-                <option value="SPRE">SPRE (عقار شرعي)</option>
+                <option value="SPRE">SPRE (عقار شرعي عالمي)</option>
                 <option value="SPUS">SPUS (أسهم أمريكية شرعية)</option>
-                <option value="HLAL">HLAL (أسهم شرعية)</option>
-                <option value="NVDA">NVDA</option>
+                <option value="HLAL">HLAL (صندوق وول ستريت الشرعي)</option>
+                <option value="ADNOC">أدنوك للتوزيع / الغاز</option>
+                <option value="ADIB">مصرف أبوظبي / دبي الإسلامي</option>
+                <option value="TECOM">مجموعة تيكوم / سالك</option>
                 <option value="EMERGENCY">صندوق الطوارئ النقدي</option>
               </select>
             </div>
@@ -644,7 +831,7 @@
           <div class="grid grid-cols-12 gap-2.5">
             <div class="col-span-5">
               <label class="block text-xs font-bold text-slate-300 mb-1">المبلغ</label>
-              <input type="number" id="inv-amount" step="0.01" min="0.01" required placeholder="15.00" class="w-full bg-black/50 border border-white/15 focus:border-orange-400 rounded-xl px-3 py-2 text-sm font-bold text-white focus:outline-none" />
+              <input type="number" id="inv-amount" step="0.01" min="0.01" required placeholder="13.00" class="w-full bg-black/50 border border-white/15 focus:border-orange-400 rounded-xl px-3 py-2 text-sm font-bold text-white focus:outline-none" />
             </div>
             <div class="col-span-4">
               <label class="block text-xs font-bold text-slate-300 mb-1">العملة</label>
@@ -661,7 +848,7 @@
           </div>
 
           <div>
-            <label class="block text-xs font-bold text-emerald-300 mb-1">منها أرباح</label>
+            <label class="block text-xs font-bold text-emerald-300 mb-1">منها أرباح (جزء من المبلغ الكامل)</label>
             <input type="number" id="inv-profit" step="0.01" min="0" value="0" class="w-full bg-emerald-950/30 border border-emerald-400/40 rounded-xl px-3 py-2 text-sm font-bold text-emerald-200 focus:outline-none" />
           </div>
 
@@ -670,36 +857,103 @@
             <select id="inv-payment-method" class="w-full bg-black/50 border border-white/15 focus:border-orange-400 rounded-xl px-3 py-2 text-xs sm:text-sm text-white focus:outline-none"></select>
           </div>
 
-          <div class="p-3 rounded-xl bg-black/50 border border-orange-400/30 text-xs flex items-center justify-between">
+          <div id="inv-live-preview" class="p-3 rounded-xl bg-black/50 border border-orange-400/30 text-xs flex items-center justify-between">
             <span class="text-slate-300">المعادل الصافي:</span>
             <span id="inv-live-preview-text" class="font-bold text-orange-300">$0.00 | 0.00 JOD | 0.00 AED</span>
           </div>
 
           <div>
-            <label class="block text-xs font-bold text-slate-300 mb-1">ملاحظات</label>
-            <input type="text" id="inv-notes" placeholder="مثال: دفعة شهرية" class="w-full bg-black/50 border border-white/15 focus:border-orange-400 rounded-xl px-3 py-2 text-xs sm:text-sm text-white focus:outline-none" />
+            <label class="block text-xs font-bold text-slate-300 mb-1">ملاحظات (اختياري)</label>
+            <input type="text" id="inv-notes" placeholder="مثال: دفعة شهرية منتظمة" class="w-full bg-black/50 border border-white/15 focus:border-orange-400 rounded-xl px-3 py-2 text-xs sm:text-sm text-white focus:outline-none" />
           </div>
 
-          <button type="submit" class="w-full py-3 rounded-xl bg-gradient-to-l from-orange-500 to-amber-500 hover:from-orange-400 hover:to-amber-400 text-slate-950 font-black text-sm transition">
-            ✅ حفظ الحركة الاستثمارية
+          <button type="submit" class="w-full py-3 rounded-xl bg-gradient-to-l from-orange-500 to-amber-500 hover:from-orange-400 hover:to-amber-400 text-slate-950 font-black text-sm shadow-[0_0_20px_rgba(249,115,22,0.4)] transition">
+            ✅ حفظ الحركة الاستثمارية ومزامنتها
           </button>
         </form>
 
         <div class="lg:col-span-7 flex flex-col gap-6">
           <div class="glass-card glow-orange rounded-3xl p-5 sm:p-6">
-            <h3 class="text-base font-extrabold text-white mb-3">📈 منحنى نمو المحفظة الاستثمارية</h3>
-            <div class="relative w-full h-56"><canvas id="inv-timeline-chart"></canvas></div>
+            <div class="flex items-center justify-between mb-3">
+              <h3 class="text-base font-extrabold text-white">📈 منحنى نمو المحفظة الاستثمارية عبر الزمن</h3>
+              <span class="text-xs text-orange-300 font-bold">تحديث تلقائي</span>
+            </div>
+            <div class="relative w-full h-56">
+              <canvas id="inv-timeline-chart"></canvas>
+            </div>
           </div>
+
           <div class="glass-card glow-orange rounded-3xl p-5 sm:p-6">
-            <h3 class="text-base font-extrabold text-white mb-3">🍩 توزيع الأصول الفعلي</h3>
+            <h3 class="text-base font-extrabold text-white mb-3">🍩 توزيع الأصول الفعلي في المحفظة</h3>
             <div class="grid grid-cols-1 sm:grid-cols-12 gap-4 items-center">
-              <div class="sm:col-span-6 relative h-48"><canvas id="inv-donut-chart"></canvas></div>
+              <div class="sm:col-span-6 relative h-48">
+                <canvas id="inv-donut-chart"></canvas>
+              </div>
               <div id="inv-asset-breakdown" class="sm:col-span-6 space-y-2 text-xs"></div>
             </div>
           </div>
         </div>
       </div>
 
+      <!-- تحليل العمولة + قيمة الصناديق + التوزيع المستهدف -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+        <div class="glass-card glow-orange rounded-3xl p-5 space-y-2">
+          <h3 class="text-base font-extrabold text-white">💸 تحليل أثر العمولة</h3>
+          <p class="text-[11px] text-slate-400">نسبة اقتطاع العمولات من إجمالي الضخ الاستثماري.</p>
+          <div id="inv-fee-impact-box" class="space-y-2 text-xs pt-2"></div>
+        </div>
+
+        <div class="glass-card glow-orange rounded-3xl p-5 space-y-2">
+          <h3 class="text-base font-extrabold text-white">📊 قيمة كل صندوق (من تطبيقك)</h3>
+          <p class="text-[11px] text-slate-400">أدخل القيمة الحالية بالدولار لمقارنتها مع رأس المال المستثمر.</p>
+          <div id="inv-fund-values-box" class="space-y-2 text-xs pt-2"></div>
+        </div>
+
+        <div class="glass-card glow-orange rounded-3xl p-5 space-y-2">
+          <h3 class="text-base font-extrabold text-white">🎯 التوزيع المستهدف</h3>
+          <p class="text-[11px] text-slate-400">حدد النسبة المستهدفة لكل صندوق لمعرفة الانحرافات.</p>
+          <div id="inv-target-alloc-box" class="space-y-2 text-xs pt-2"></div>
+        </div>
+      </div>
+
+      <!-- حاسبة الزكاة الشرعية المخصصة للمحفظة الاستثمارية -->
+      <div class="glass-card glow-emerald rounded-3xl p-5 sm:p-6 space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-white/10 pb-3">
+          <div>
+            <h3 class="text-base sm:text-lg font-black text-emerald-200">🕌 حاسبة الزكاة الشرعية للمحفظة الاستثمارية (2.5%)</h3>
+            <p class="text-xs text-slate-300 mt-0.5">مخصصة لحساب زكاة الأسهم والصكوك والصناديق الشرعية عند بلوغ النصاب وحولان الحول.</p>
+          </div>
+          <span id="inv-zakat-status-badge" class="neon-pill pill-emerald">جاري الحساب...</span>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 items-center text-xs">
+          <div class="bg-black/40 border border-white/10 rounded-2xl p-3.5 space-y-1.5">
+            <label for="zakat-gold-price-input" class="block font-bold text-amber-300">سعر غرام الذهب عيار 24 ($)</label>
+            <input type="number" id="zakat-gold-price-input" step="0.5" min="1" value="85" class="w-full bg-black/60 border border-amber-400/40 rounded-xl px-3 py-1.5 text-sm font-black text-white focus:outline-none" />
+            <p id="inv-zakat-nisab-text" class="text-[11px] text-slate-400">نصاب 85غ ذهب: $7,225.00</p>
+          </div>
+
+          <div class="bg-black/40 border border-white/10 rounded-2xl p-3.5 space-y-1">
+            <p class="text-slate-300 font-bold">وعاء زكاة الاستثمارات الحالي</p>
+            <p id="inv-zakat-base-usd" class="text-xl font-black text-white">$0.00</p>
+            <p id="inv-zakat-base-jod" class="text-[11px] text-slate-400">يعادل 0.00 د.أ</p>
+          </div>
+
+          <div class="bg-black/40 border border-emerald-400/30 rounded-2xl p-3.5 space-y-1">
+            <p class="text-emerald-200 font-bold">مقدار الزكاة السنوية (2.5%)</p>
+            <p id="inv-zakat-due-usd" class="text-xl font-black text-emerald-300">$0.00</p>
+            <p id="inv-zakat-due-jod" class="text-[11px] text-emerald-400/80">يعادل 0.00 د.أ (للتزكية عند الحول)</p>
+          </div>
+
+          <div class="bg-black/40 border border-white/10 rounded-2xl p-3.5 space-y-1">
+            <p class="text-cyan-200 font-bold">التخصيص الشهري المقترح للزكاة</p>
+            <p id="inv-zakat-monthly-usd" class="text-xl font-black text-cyan-300">$0.00 / شهر</p>
+            <p class="text-[11px] text-slate-400">لتسهيل إخراجها دون عبء مفاجئ</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- سجل الحركات الاستثمارية -->
       <div class="glass-card glow-orange rounded-3xl p-5 sm:p-6 space-y-4">
         <h3 class="text-base sm:text-lg font-extrabold text-white">📒 سجل العمليات الاستثمارية</h3>
         <div class="overflow-x-auto rounded-2xl border border-white/10">
@@ -722,391 +976,153 @@
       </div>
     </section>
 
-    <!-- 6. لوحة التحكم -->
+    <!-- =========================================================================
+         6. تبويب لوحة التحكم (البنفسجي المتوهج)
+         ========================================================================= -->
     <section id="view-dashboard" class="sheet-view hidden space-y-6">
       <div class="glass-card glow-purple rounded-3xl p-5 sm:p-6 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
         <div>
-          <h2 class="text-xl sm:text-2xl font-black text-white">🟣 لوحة التحكم والملخص التنفيذي</h2>
-          <p class="text-xs text-slate-300 mt-1">نظرة سريعة على صافي الثروة، السيولة، المحفظة، والإيرادات والمصروفات الشهرية.</p>
+          <h2 class="text-xl sm:text-2xl font-black text-white">🟣 لوحة التحكم والملخص التنفيذي الشامل</h2>
+          <p class="text-xs text-slate-300 mt-1">نظرة شاملة على صافي الثروة، السيولة النقدية والبنكية المنفصلة، المحفظة الاستثمارية، والإيرادات والمصروفات الشهرية.</p>
         </div>
+
         <div class="flex flex-wrap items-center gap-2 bg-black/40 p-2 rounded-2xl border border-purple-400/30">
-          <span class="text-xs font-bold text-purple-200 px-2">عملة المحفظة:</span>
+          <span class="text-xs font-bold text-purple-200 px-2">عملة عرض المحفظة:</span>
           <button type="button" data-dash-curr="JOD" class="dash-curr-btn px-3 py-1.5 rounded-xl text-xs font-extrabold bg-purple-500 text-white">دينار (JOD)</button>
           <button type="button" data-dash-curr="USD" class="dash-curr-btn px-3 py-1.5 rounded-xl text-xs font-extrabold text-slate-300 hover:text-white">دولار ($)</button>
           <button type="button" data-dash-curr="AED" class="dash-curr-btn px-3 py-1.5 rounded-xl text-xs font-extrabold text-slate-300 hover:text-white">درهم (AED)</button>
         </div>
       </div>
 
+      <!-- 1. البطاقات الخمسة الأساسية (فصل السيولة النقدية والبنكية) -->
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
         <div class="glass-card glow-purple rounded-2xl p-4">
           <p class="text-xs font-bold text-slate-300">صافي الثروة الكلي</p>
           <p id="dash-net-worth" class="text-xl sm:text-2xl font-black text-purple-200 mt-1">0.00 د.أ</p>
+          <p class="text-[11px] text-slate-400 mt-1">سيولة + استثمارات + ذمم</p>
         </div>
+
         <div class="glass-card glow-emerald rounded-2xl p-4">
           <p class="text-xs font-bold text-slate-300">السيولة النقدية (الكاش)</p>
           <p id="dash-cash-liquid" class="text-xl sm:text-2xl font-black text-emerald-300 mt-1">0.00 د.أ</p>
+          <p class="text-[11px] text-emerald-400/80 mt-1">نقداً في اليد (منفصل)</p>
         </div>
+
         <div class="glass-card glow-blue rounded-2xl p-4">
           <p class="text-xs font-bold text-slate-300">السيولة البنكية</p>
           <p id="dash-bank-liquid" class="text-xl sm:text-2xl font-black text-blue-300 mt-1">0.00 د.أ</p>
+          <p class="text-[11px] text-blue-400/80 mt-1">العربي + الاتحاد (منفصل)</p>
         </div>
+
         <div class="glass-card glow-amber rounded-2xl p-4">
           <p class="text-xs font-bold text-slate-300">الديون التي لي</p>
           <p id="dash-receivables" class="text-xl sm:text-2xl font-black text-amber-300 mt-1">0.00 د.أ</p>
+          <p class="text-[11px] text-slate-400 mt-1">مستحقة عند الآخرين</p>
         </div>
+
         <div class="glass-card glow-red rounded-2xl p-4">
           <p class="text-xs font-bold text-slate-300">الالتزامات التي علي</p>
           <p id="dash-payables" class="text-xl sm:text-2xl font-black text-red-300 mt-1">0.00 د.أ</p>
+          <p class="text-[11px] text-slate-400 mt-1">ذمم واجبة السداد</p>
         </div>
       </div>
 
-      <div class="glass-card glow-purple rounded-3xl p-5 sm:p-6 space-y-5">
-        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-white/10 pb-4">
-          <div>
-            <h3 class="text-lg font-black text-white">📊 تحليل الإيرادات والمصروفات الشهرية</h3>
-          </div>
-          <div class="flex items-center gap-2">
-            <label for="dash-month-select" class="text-xs font-bold text-purple-200">الشهر المحدد:</label>
-            <select id="dash-month-select" class="bg-black/60 border border-purple-400/50 rounded-xl px-4 py-2 text-xs sm:text-sm font-bold text-white focus:outline-none"></select>
-          </div>
+      <!-- 2. بطاقات مؤشرات المحفظة الأربعة (النسخة المتزامنة في لوحة التحكم) -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="glass-card glow-orange rounded-2xl p-5">
+          <p class="text-xs font-bold text-slate-300">إجمالي المبلغ المستثمر (شامل الأرباح)</p>
+          <p id="dash-inv-invested" class="text-2xl font-black text-orange-300 mt-1">0.00 د.أ</p>
+          <p id="dash-inv-invested-sub" class="text-[11px] text-slate-400 mt-1">المبلغ المستثمر الصافي (بعد العمولة)</p>
         </div>
 
-        <div class="bg-black/30 border border-white/10 rounded-2xl p-4">
-          <div class="relative w-full h-60"><canvas id="dash-income-expense-chart"></canvas></div>
+        <div class="glass-card glow-amber rounded-2xl p-5">
+          <p class="text-xs font-bold text-slate-300">القيمة الحالية للمحفظة (من تطبيقك)</p>
+          <p id="dash-inv-current" class="text-2xl font-black text-amber-300 mt-1">0.00 د.أ</p>
+          <input type="number" id="dash-app-value-input" step="0.01" min="0" placeholder="أدخل القيمة الحالية ($)" class="mt-2 w-full bg-black/50 border border-white/15 focus:border-amber-400 rounded-xl px-3 py-1.5 text-xs text-white focus:outline-none" />
         </div>
 
-        <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
-          <div class="bg-black/40 border border-emerald-400/30 rounded-2xl overflow-hidden">
-            <div class="p-3.5 bg-emerald-500/10 border-b border-emerald-400/20 flex items-center justify-between">
-              <span class="text-sm font-extrabold text-emerald-200">📥 إيرادات الشهر المختار</span>
-              <span id="dash-month-income-total" class="text-sm font-black text-emerald-300">0.00 د.أ</span>
+        <div class="glass-card glow-emerald rounded-2xl p-5">
+          <p class="text-xs font-bold text-slate-300">صافي التوزيعات والأرباح المحققة</p>
+          <p id="dash-inv-pl" class="text-2xl font-black text-emerald-300 mt-1">0.00 د.أ</p>
+          <p id="dash-inv-fees-sub" class="text-[11px] text-red-300 mt-1">عمولات مدفوعة: 0.00 د.أ</p>
+        </div>
+
+        <div class="glass-card glow-cyan rounded-2xl p-5">
+          <p class="text-xs font-bold text-slate-300">التدفق السلبي التقديري (عائد ~4.8%)</p>
+          <p id="dash-inv-passive" class="text-2xl font-black text-cyan-300 mt-1">0.00 د.أ / سنة</p>
+          <p id="dash-inv-passive-sub" class="text-[11px] text-slate-400 mt-1">≈ 0.00 د.أ شهرياً</p>
+        </div>
+      </div>
+
+      <!-- 3. بوصلة الانضباط لمتابعة المراحل الاستثمارية (في لوحة التحكم) -->
+      <div class="glass-card glow-purple rounded-3xl p-5 sm:p-6 space-y-4">
+        <h3 class="text-base font-extrabold text-white">🎯 بوصلة الانضباط: متابعة مراحل الخطة الاستثمارية</h3>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <div class="bg-black/40 border border-white/10 rounded-2xl p-4 space-y-2">
+            <div class="flex justify-between text-xs font-bold">
+              <span class="text-amber-300">المرحلة 1: التأسيس في الأردن</span>
+              <span id="dash-p1-pct" class="text-white">0%</span>
             </div>
-            <div class="overflow-x-auto">
-              <table class="w-full text-right text-xs">
-                <thead class="bg-white/[0.03] text-slate-300 border-b border-white/10">
-                  <tr><th class="py-2.5 px-3">التاريخ</th><th class="py-2.5 px-3">البند</th><th class="py-2.5 px-3">الحساب</th><th class="py-2.5 px-3">المبلغ</th></tr>
-                </thead>
-                <tbody id="dash-month-income-body" class="divide-y divide-white/[0.06]"></tbody>
-              </table>
+            <div class="w-full bg-white/10 rounded-full h-2.5 overflow-hidden">
+              <div id="dash-p1-bar" class="bg-gradient-to-l from-amber-400 to-orange-500 h-2.5 rounded-full transition-all duration-500" style="width: 0%"></div>
+            </div>
+            <div class="flex justify-between text-[11px] text-slate-400">
+              <span id="dash-p1-cur">المستثمر: $0.00</span>
+              <span>الهدف التأسيسي: $130</span>
             </div>
           </div>
 
-          <div class="bg-black/40 border border-red-400/30 rounded-2xl overflow-hidden">
-            <div class="p-3.5 bg-red-500/10 border-b border-red-400/20 flex items-center justify-between">
-              <span class="text-sm font-extrabold text-red-200">📤 مصروفات الشهر المختار</span>
-              <span id="dash-month-expense-total" class="text-sm font-black text-red-300">0.00 د.أ</span>
+          <div class="bg-black/40 border border-white/10 rounded-2xl p-4 space-y-2">
+            <div class="flex justify-between text-xs font-bold">
+              <span class="text-emerald-300">المرحلة 2: درع الطوارئ النقدي (الإمارات)</span>
+              <span id="dash-p2-pct" class="text-white">0%</span>
             </div>
-            <div class="overflow-x-auto">
-              <table class="w-full text-right text-xs">
-                <thead class="bg-white/[0.03] text-slate-300 border-b border-white/10">
-                  <tr><th class="py-2.5 px-3">التاريخ</th><th class="py-2.5 px-3">البند</th><th class="py-2.5 px-3">الحساب</th><th class="py-2.5 px-3">المبلغ</th></tr>
-                </thead>
-                <tbody id="dash-month-expense-body" class="divide-y divide-white/[0.06]"></tbody>
-              </table>
+            <div class="w-full bg-white/10 rounded-full h-2.5 overflow-hidden">
+              <div id="dash-p2-bar" class="bg-emerald-500 h-2.5 rounded-full transition-all duration-500" style="width: 0%"></div>
+            </div>
+            <div class="flex justify-between text-[11px] text-slate-400">
+              <span id="dash-p2-cur">الرصيد: 0 AED</span>
+              <span>الهدف: 8,000 AED</span>
+            </div>
+          </div>
+
+          <div class="bg-black/40 border border-white/10 rounded-2xl p-4 space-y-2">
+            <div class="flex justify-between text-xs font-bold">
+              <span class="text-cyan-300">المرحلة 5: الهدف الخماسي الشامل (2026 - 2031)</span>
+              <span id="dash-p5-pct" class="text-white">0%</span>
+            </div>
+            <div class="w-full bg-white/10 rounded-full h-2.5 overflow-hidden">
+              <div id="dash-p5-bar" class="bg-cyan-500 h-2.5 rounded-full transition-all duration-500" style="width: 0%"></div>
+            </div>
+            <div class="flex justify-between text-[11px] text-slate-400">
+              <span id="dash-p5-cur">الإجمالي: 0 AED</span>
+              <span>الهدف: 87,500 AED</span>
             </div>
           </div>
         </div>
       </div>
-    </section>
 
-    <!-- 7. التقرير -->
-    <section id="view-report" class="sheet-view hidden space-y-6">
-      <div class="glass-card glow-cyan rounded-3xl p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-        <div>
-          <h2 class="text-xl sm:text-2xl font-black text-white">📑 التقرير المالي الشهري</h2>
+      <!-- 4. منحنى نمو المحفظة + توزيع الأصول الفعلي (في لوحة التحكم) -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <div class="lg:col-span-7 glass-card glow-purple rounded-3xl p-5 sm:p-6">
+          <div class="flex items-center justify-between mb-3">
+            <h3 class="text-base font-extrabold text-white">📈 منحنى نمو المحفظة الاستثمارية عبر الزمن</h3>
+            <span class="text-xs text-purple-300 font-bold">تحديث تلقائي</span>
+          </div>
+          <div class="relative w-full h-56">
+            <canvas id="dash-inv-timeline-chart"></canvas>
+          </div>
         </div>
-        <div class="flex flex-wrap items-center gap-2.5">
-          <select id="report-month-select" class="bg-black/60 border border-cyan-400/50 rounded-xl px-4 py-2 text-xs sm:text-sm font-bold text-white focus:outline-none"></select>
-          <button type="button" id="copy-report-btn" class="px-4 py-2 rounded-xl bg-cyan-500/25 hover:bg-cyan-500/35 border border-cyan-400/60 text-cyan-100 text-xs font-extrabold transition">
-            📋 نسخ التقرير
-          </button>
+
+        <div class="lg:col-span-5 glass-card glow-purple rounded-3xl p-5 sm:p-6">
+          <h3 class="text-base font-extrabold text-white mb-3">🍩 توزيع الأصول الفعلي في المحفظة</h3>
+          <div class="grid grid-cols-1 sm:grid-cols-12 gap-4 items-center">
+            <div class="sm:col-span-6 relative h-48">
+              <canvas id="dash-inv-donut-chart"></canvas>
+            </div>
+            <div id="dash-inv-asset-breakdown" class="sm:col-span-6 space-y-2 text-xs"></div>
+          </div>
         </div>
       </div>
-      <div id="report-content-container" class="space-y-5"></div>
-    </section>
 
-    <!-- 8. القوائم المرجعية -->
-    <section id="view-reference" class="sheet-view hidden space-y-6">
-      <div class="glass-card glow-pink rounded-3xl p-5 sm:p-6 space-y-5">
-        <div class="border-b border-white/10 pb-3">
-          <h2 class="text-lg sm:text-xl font-black text-white">🩷 القوائم المرجعية والنسخ الاحتياطي</h2>
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 text-xs">
-          <div class="bg-black/40 border border-white/10 rounded-2xl p-4 space-y-2.5">
-            <h3 class="font-extrabold text-pink-300">أنواع الحركات المالية</h3>
-            <div id="ref-types-list" class="flex flex-wrap gap-1.5"></div>
-          </div>
-          <div class="bg-black/40 border border-white/10 rounded-2xl p-4 space-y-2.5">
-            <h3 class="font-extrabold text-pink-300">الحسابات ووسائل الدفع</h3>
-            <div id="ref-methods-list" class="flex flex-wrap gap-1.5"></div>
-          </div>
-          <div class="bg-black/40 border border-white/10 rounded-2xl p-4 space-y-2.5">
-            <h3 class="font-extrabold text-pink-300">الأطراف المتعامل معها</h3>
-            <div id="ref-counterparties-list" class="flex flex-wrap gap-1.5"></div>
-          </div>
-        </div>
-
-        <div class="pt-5 border-t border-white/10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
-          <button type="button" id="export-csv-btn" class="p-4 rounded-2xl bg-emerald-500/15 hover:bg-emerald-500/25 border border-emerald-400/50 text-right space-y-1 transition">
-            <p class="text-sm font-black text-emerald-200">📊 تصدير البيانات (CSV)</p>
-            <p class="text-[11px] text-slate-300">ملف متوافق مع Excel.</p>
-          </button>
-          <button type="button" id="export-inv-csv-btn" class="p-4 rounded-2xl bg-orange-500/15 hover:bg-orange-500/25 border border-orange-400/50 text-right space-y-1 transition">
-            <p class="text-sm font-black text-orange-200">📈 تصدير الاستثمارات (CSV)</p>
-            <p class="text-[11px] text-slate-300">جميع حركات المحفظة.</p>
-          </button>
-          <button type="button" id="export-json-btn" class="p-4 rounded-2xl bg-cyan-500/15 hover:bg-cyan-500/25 border border-cyan-400/50 text-right space-y-1 transition">
-            <p class="text-sm font-black text-cyan-200">💾 نسخة احتياطية (JSON)</p>
-            <p class="text-[11px] text-slate-300">حفظ كامل للبيانات.</p>
-          </button>
-          <label for="import-json-input" class="cursor-pointer p-4 rounded-2xl bg-pink-500/15 hover:bg-pink-500/25 border border-pink-400/50 text-right space-y-1 transition block">
-            <p class="text-sm font-black text-pink-200">📥 استعادة نسخة (JSON)</p>
-            <p class="text-[11px] text-slate-300">استيراد ملف محفوظ مسبقاً.</p>
-            <input type="file" id="import-json-input" accept=".json" class="hidden" />
-          </label>
-        </div>
-      </div>
-    </section>
-
-  </main>
-
-  <script>
-    const REFERENCE_LISTS = {
-      types: [
-        'مصروف', 'إيراد', 'إقراض (دين لي)', 'استرداد دين نقدي', 'استرداد دين عن طريق البنك',
-        'رصيد بداية', 'إيداع', 'سحب', 'تحويل بنكي', 'دفع عن طريق الفيزا', 'استثمار',
-        'إقراض (كاش)', 'إقراض (البنك العربي)', 'إقراض (بنك الاتحاد)',
-        'استثمار بنك الاتحاد', 'إيداع لبنك الاتحاد', 'سحب وتحويل بنك الاتحاد'
-      ],
-      mainCategories: ['مصروفات', 'إيرادات', 'ديون وذمم', 'استثمارات وأصول', 'تحويلات وحسابات', 'أخرى'],
-      categoryGroups: {
-        'مصروفات': [
-          { label: 'الطعام والمقاهي', items: ['سوبرماركت/أغذية', 'مطاعم وتوصيل', 'مقاهي ومشروبات', 'خضار وفواكه'] },
-          { label: 'الفواتير والاشتراكات', items: ['شحن طاقة/إنترنت/هاتف', 'إنترنت منزلي', 'كهرباء وماء', 'اشتراكات ترفيهية'] },
-          { label: 'أخرى', items: ['تاكسي/تطبيقات نقل', 'ملابس', 'أدوات دراسية', 'مصاريف طارئة'] }
-        ],
-        'إيرادات': [
-          { label: 'الدخل', items: ['راتب أساسي', 'بدلات', 'مشاريع خاصة', 'مصروف شخصي/عائلي', 'تحويل من الأهل', 'إيرادات أخرى', 'رصيد بداية'] }
-        ],
-        'تحويلات وحسابات': [
-          { label: 'الحسابات', items: ['إيداع بنكي', 'سحب نقدي', 'تحويل بنكي داخلي', 'تحويل لبنك الاتحاد', 'رصيد بداية'] }
-        ],
-        'ديون وذمم': [
-          { label: 'الذمم', items: ['مساعدات وإقراض', 'استرداد دين قديم', 'ديون مستردة للآخرين'] }
-        ],
-        'استثمارات وأصول': [
-          { label: 'الاستثمار', items: ['أرباح استثمار', 'عوائد أدوات مالية'] }
-        ]
-      },
-      subCategories: ['سوبرماركت/أغذية', 'مطاعم وتوصيل', 'مقاهي ومشروبات', 'راتب أساسي', 'مصروف شخصي/عائلي', 'إيداع بنكي', 'سحب نقدي', 'تحويل لبنك الاتحاد', 'مساعدات وإقراض', 'استرداد دين قديم', 'عوائد أدوات مالية', 'أخرى'],
-      methods: ['نقداً (الكاش)', 'البنك العربي (دينار)', 'بنك الاتحاد (دينار)', 'بنك الاتحاد (دولار)'],
-      counterparties: ['أنا', 'أمي', 'أبي', 'أخي', 'أقارب/عائلة', 'صديق مقرب', 'محلات/عملاء', 'شركة موردة', 'بنك/استثمار', 'أخرى'],
-      statuses: ['مكتمل (تم)', 'معلق (دين لي)', 'معلق (التزام علي)', 'معلق (إيراد متوقع)']
-    };
-
-    const ASSET_META = {
-      SPSK: { name: 'صندوق الصكوك SPSK', color: '#fbbf24' },
-      SPRE: { name: 'صندوق العقار SPRE', color: '#f97316' },
-      SPUS: { name: 'صندوق SPUS', color: '#38bdf8' },
-      HLAL: { name: 'صندوق HLAL', color: '#22d3ee' },
-      NVDA: { name: 'سهم NVDA', color: '#34d399' },
-      EMERGENCY: { name: 'صندوق الطوارئ (كاش)', color: '#f472b6' }
-    };
-
-    const PHASE_NAMES = {
-      P1: 'المرحلة 1: الأردن',
-      P2: 'المرحلة 2: الإمارات (طوارئ)',
-      P3: 'المرحلة 3: التوسع',
-      P4: 'المرحلة 4: الحصاد'
-    };
-
-    const DISCIPLINE_MONTHS_13 = [
-      { ym: '2026-08', label: 'أغسطس 26' },
-      { ym: '2026-09', label: 'سبتمبر 26' },
-      { ym: '2026-10', label: 'أكتوبر 26' },
-      { ym: '2026-11', label: 'نوفمبر 26' },
-      { ym: '2026-12', label: 'ديسمبر 26' },
-      { ym: '2027-01', label: 'يناير 27' },
-      { ym: '2027-02', label: 'فبراير 27' },
-      { ym: '2027-03', label: 'مارس 27' },
-      { ym: '2027-04', label: 'أبريل 27' },
-      { ym: '2027-05', label: 'مايو 27' },
-      { ym: '2027-06', label: 'يونيو 27' },
-      { ym: '2027-07', label: 'يوليو 27' },
-      { ym: '2027-08', label: 'أغسطس 27' }
-    ];
-
-    const state = {
-      transactions: [],
-      investments: [],
-      rates: { USD_TO_JOD: 0.709, USD_TO_AED: 3.6725 },
-      dashCurrency: 'JOD',
-      debtStatusFilter: 'ALL',
-      debtPartyFilter: 'ALL',
-      appCurrentValueUSD: 0
-    };
-
-    function resolveWorkspaceId() {
-      const params = new URLSearchParams(window.location.search);
-      let wallet = (params.get('wallet') || localStorage.getItem('my_wallet_active_id') || 'abdallah_wallet').trim().replace(/[^a-zA-Z0-9_-]/g, '');
-      if (!wallet) wallet = 'abdallah_wallet';
-      try {
-        localStorage.setItem('my_wallet_active_id', wallet);
-        const u = new URL(window.location.href);
-        u.searchParams.set('wallet', wallet);
-        window.history.replaceState({}, '', u.toString());
-      } catch (e) {}
-      return wallet;
-    }
-
-    let activeWorkspaceId = resolveWorkspaceId();
-
-    function saveLocalBackup() {
-      try {
-        localStorage.setItem(`my_wallet_cache_${activeWorkspaceId}`, JSON.stringify({
-          transactions: state.transactions,
-          investments: state.investments,
-          appCurrentValueUSD: state.appCurrentValueUSD
-        }));
-      } catch (e) {}
-    }
-
-    function loadLocalBackup() {
-      try {
-        const raw = localStorage.getItem(`my_wallet_cache_${activeWorkspaceId}`);
-        if (!raw) return;
-        const d = JSON.parse(raw);
-        if (Array.isArray(d.transactions)) state.transactions = d.transactions;
-        if (Array.isArray(d.investments)) state.investments = d.investments;
-        if (typeof d.appCurrentValueUSD === 'number') state.appCurrentValueUSD = d.appCurrentValueUSD;
-      } catch (e) {}
-    }
-
-    loadLocalBackup();
-
-    let pendingDeleteId = null;
-    let invTimelineChart = null;
-    let invDonutChart = null;
-    let dashIncomeExpenseChart = null;
-
-    function escapeHtml(str) {
-      return String(str ?? '')
-        .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
-        .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
-    }
-
-    function formatJOD(val) {
-      return `${(Number(val) || 0).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 3 })} د.أ`;
-    }
-
-    function toUSDFromJOD(jod) {
-      return (Number(jod) || 0) / (state.rates.USD_TO_JOD || 0.709);
-    }
-
-    function toJODFromUSD(usd) {
-      return (Number(usd) || 0) * (state.rates.USD_TO_JOD || 0.709);
-    }
-
-    function formatSlashedDate(isoDate) {
-      return isoDate ? String(isoDate).replace(/-/g, '/') : '';
-    }
-
-    function getArabicDayName(isoDate) {
-      if (!isoDate) return '';
-      const d = new Date(isoDate + 'T00:00:00');
-      return isNaN(d.getTime()) ? '' : d.toLocaleDateString('ar-JO', { weekday: 'long' });
-    }
-
-    function formatArabicMonthLabel(ym) {
-      if (!ym || !ym.includes('-')) return ym;
-      const [y, m] = ym.split('-');
-      return new Date(Number(y), Number(m) - 1, 1).toLocaleDateString('ar-JO', { year: 'numeric', month: 'long' });
-    }
-
-    function getAvailableMonths() {
-      const set = new Set([new Date().toISOString().slice(0, 7)]);
-      state.transactions.forEach(t => { if (t.date && t.date.length >= 7) set.add(t.date.slice(0, 7)); });
-      return Array.from(set).sort().reverse();
-    }
-
-    function getTypeStyle(type) {
-      if (type === 'مصروف' || type === 'دفع عن طريق الفيزا') return 'pill-red';
-      if (type === 'إيراد' || type === 'رصيد بداية') return 'pill-green-bright';
-      if (type.includes('تحويل') || type === 'إيداع' || type === 'سحب' || type === 'إيداع لبنك الاتحاد') return 'pill-blue';
-      if (type.includes('إقراض') || type.includes('استرداد')) return 'pill-amber';
-      if (type.includes('استثمار')) return 'pill-orange';
-      return 'pill-purple';
-    }
-
-    function getMethodStyle(method) {
-      if (method === 'نقداً (الكاش)') return 'pill-emerald';
-      if (method === 'البنك العربي (دينار)') return 'pill-blue';
-      if (method === 'بنك الاتحاد (دينار)') return 'pill-cyan';
-      return 'pill-amber';
-    }
-
-    function getStatusStyle(status) {
-      if (status === 'مكتمل (تم)') return 'pill-emerald';
-      if (status === 'معلق (دين لي)') return 'pill-amber';
-      if (status === 'معلق (إيراد متوقع)') return 'pill-cyan';
-      return 'pill-red';
-    }
-
-    function showToast(msg, variant = 'success') {
-      const container = document.getElementById('toast-container');
-      if (!container) return;
-      const el = document.createElement('div');
-      const cls = variant === 'danger'
-        ? 'bg-red-950/95 border-red-400/60 text-red-100'
-        : 'bg-emerald-950/95 border-emerald-400/60 text-emerald-100';
-      el.className = `pointer-events-auto px-4 py-3 rounded-2xl border text-xs font-bold transition-all duration-300 ${cls}`;
-      el.textContent = msg;
-      container.appendChild(el);
-      setTimeout(() => { el.style.opacity = '0'; setTimeout(() => el.remove(), 300); }, 2800);
-    }
-
-    function computeFinancialEngine(transactions, targetBankMonth = null) {
-      const activeBankYm = targetBankMonth || new Date().toISOString().slice(0, 7);
-      const accounts = {
-        'نقداً (الكاش)': { balance: 0, inflows: 0, outflows: 0 },
-        'البنك العربي (دينار)': { balance: 0, inflows: 0, outflows: 0 },
-        'بنك الاتحاد (دينار)': { balance: 0, inflows: 0, outflows: 0 },
-        'بنك الاتحاد (دولار)': { balance: 0, inflows: 0, outflows: 0 }
-      };
-
-      const addIn = (acc, amt, txYm) => {
-        if (!accounts[acc]) return;
-        accounts[acc].balance += amt;
-        if (txYm === activeBankYm) accounts[acc].inflows += amt;
-      };
-      const addOut = (acc, amt, txYm) => {
-        if (!accounts[acc]) return;
-        accounts[acc].balance -= amt;
-        if (txYm === activeBankYm) accounts[acc].outflows += amt;
-      };
-
-      const monthlyMap = {};
-      const sortedAsc = [...transactions].sort((a, b) => new Date(a.date) - new Date(b.date) || (Number(a.id) || 0) - (Number(b.id) || 0));
-
-      sortedAsc.forEach(tx => {
-        const amt = Number(tx.amount) || 0;
-        const type = tx.type || '';
-        const method = tx.method || 'نقداً (الكاش)';
-        const ym = (tx.date || '').slice(0, 7);
-
-        if (ym && !monthlyMap[ym]) monthlyMap[ym] = { income: 0, expense: 0, incomeItems: [], expenseItems: [] };
-
-        if (type === 'مصروف' || type === 'دفع عن طريق الفيزا') {
-          addOut(method, amt, ym);
-          if (ym && tx.mainCategory !== 'ديون وذمم') {
-            monthlyMap[ym].expense += amt;
-            monthlyMap[ym].expenseItems.push(tx);
-          }
-        } else if (type === 'إيراد' || type === 'رصيد بداية') {
-          addIn(method, amt, ym);
-          if (ym && type === 'إيراد') {
-            monthlyMap[ym].income += amt;
-            monthlyMap[ym].incomeItems.push(tx);
-          }
-        } else if 
+      <!-- 5. قسم الإيرادات والمصروفات الشهرية (قائمة اختيار الشه
